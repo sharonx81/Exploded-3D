@@ -1,0 +1,497 @@
+[
+ {
+  "id": "a1mini",
+  "brand": "bambu",
+  "name": "A1 mini",
+  "sub": "Combo עם AMS lite",
+  "series": "A",
+  "theme": {
+   "c": "#3d5c56",
+   "e": "#14211f",
+   "a": "#ff7d5c"
+  },
+  "items": 655,
+  "screws": 243,
+  "bytes": 2562879
+ },
+ {
+  "id": "a1",
+  "brand": "bambu",
+  "name": "A1",
+  "sub": "Combo עם AMS lite",
+  "series": "A",
+  "theme": {
+   "c": "#4f6178",
+   "e": "#161c25",
+   "a": "#ffa27e"
+  },
+  "items": 774,
+  "screws": 287,
+  "bytes": 2698287
+ },
+ {
+  "id": "a2l",
+  "brand": "bambu",
+  "name": "A2L",
+  "sub": "Combo עם AMS lite",
+  "series": "A",
+  "theme": {
+   "c": "#72625a",
+   "e": "#211b18",
+   "a": "#efb18e"
+  },
+  "items": 798,
+  "screws": 309,
+  "bytes": 3063809
+ },
+ {
+  "id": "p1p",
+  "brand": "bambu",
+  "name": "P1P",
+  "sub": "שלדה פתוחה, בלי AMS",
+  "series": "P",
+  "theme": {
+   "c": "#6b755f",
+   "e": "#1c2019",
+   "a": "#c9dca0"
+  },
+  "items": 519,
+  "screws": 221,
+  "bytes": 1980876
+ },
+ {
+  "id": "p1s",
+  "brand": "bambu",
+  "name": "P1S",
+  "sub": "Combo עם AMS",
+  "series": "P",
+  "theme": {
+   "c": "#5f7480",
+   "e": "#182026",
+   "a": "#8fd0e6"
+  },
+  "items": 790,
+  "screws": 320,
+  "bytes": 2907478
+ },
+ {
+  "id": "p2s",
+  "brand": "bambu",
+  "name": "P2S",
+  "sub": "Combo עם AMS 2 Pro",
+  "series": "P",
+  "theme": {
+   "c": "#4b6a6e",
+   "e": "#142022",
+   "a": "#8fe0d2"
+  },
+  "items": 993,
+  "screws": 360,
+  "bytes": 3538728
+ },
+ {
+  "id": "p3c",
+  "brand": "bambu",
+  "name": "P3C",
+  "sub": "Combo עם AMS 3P",
+  "series": "P",
+  "theme": {
+   "c": "#6d5566",
+   "e": "#211821",
+   "a": "#f0a8cf"
+  },
+  "items": 1105,
+  "screws": 501,
+  "bytes": 3423909
+ },
+ {
+  "id": "x1",
+  "brand": "bambu",
+  "name": "X1",
+  "sub": "Combo עם AMS",
+  "series": "X",
+  "theme": {
+   "c": "#786a72",
+   "e": "#221c20",
+   "a": "#f2a7a0"
+  },
+  "items": 792,
+  "screws": 325,
+  "bytes": 2900630
+ },
+ {
+  "id": "x1c",
+  "brand": "bambu",
+  "name": "X1 Carbon",
+  "sub": "Combo עם AMS",
+  "series": "X",
+  "theme": {
+   "c": "#6f605a",
+   "e": "#201a18",
+   "a": "#f0a37e"
+  },
+  "items": 789,
+  "screws": 310,
+  "bytes": 2924859
+ },
+ {
+  "id": "x1e",
+  "brand": "bambu",
+  "name": "X1E",
+  "sub": "עם AMS",
+  "series": "X",
+  "theme": {
+   "c": "#596a7a",
+   "e": "#171e26",
+   "a": "#9cc4e6"
+  },
+  "items": 812,
+  "screws": 316,
+  "bytes": 3025060
+ },
+ {
+  "id": "x2d",
+  "brand": "bambu",
+  "name": "X2D",
+  "sub": "Combo עם AMS 2 Pro",
+  "series": "X",
+  "theme": {
+   "c": "#5b5570",
+   "e": "#1b1924",
+   "a": "#c3b1f2"
+  },
+  "items": 1133,
+  "screws": 410,
+  "bytes": 4137124
+ },
+ {
+  "id": "h2s",
+  "brand": "bambu",
+  "name": "H2S",
+  "sub": "נחיר אחד · AMS 2 Pro",
+  "series": "H",
+  "theme": {
+   "c": "#56617a",
+   "e": "#181c28",
+   "a": "#a9bdf5"
+  },
+  "items": 1044,
+  "screws": 360,
+  "bytes": 3999956
+ },
+ {
+  "id": "h2d",
+  "brand": "bambu",
+  "name": "H2D",
+  "sub": "שני נחירים · AMS 2 Pro",
+  "series": "H",
+  "theme": {
+   "c": "#6a6158",
+   "e": "#1f1c19",
+   "a": "#ecc2a0"
+  },
+  "items": 1123,
+  "screws": 393,
+  "bytes": 4232873
+ },
+ {
+  "id": "h2dpro",
+  "brand": "bambu",
+  "name": "H2D Pro",
+  "sub": "שני נחירים · AMS 2 Pro",
+  "series": "H",
+  "theme": {
+   "c": "#3f4f63",
+   "e": "#131a24",
+   "a": "#8fb6f0"
+  },
+  "items": 1136,
+  "screws": 397,
+  "bytes": 4299368
+ },
+ {
+  "id": "h2c",
+  "brand": "bambu",
+  "name": "H2C",
+  "sub": "Vortek עם 7 הוטאנדים · AMS 2 Pro",
+  "series": "H",
+  "theme": {
+   "c": "#7a5a52",
+   "e": "#241816",
+   "a": "#ffb29a"
+  },
+  "items": 1348,
+  "screws": 445,
+  "bytes": 4760128
+ },
+ {
+  "id": "h3c",
+  "brand": "bambu",
+  "name": "H3C",
+  "sub": "מחליף כלים · AMS 3H",
+  "series": "H",
+  "theme": {
+   "c": "#586a58",
+   "e": "#182019",
+   "a": "#b5e3b0"
+  },
+  "items": 1268,
+  "screws": 456,
+  "bytes": 3750660
+ },
+ {
+  "id": "pi3",
+  "brand": "prusa",
+  "name": "Original i3",
+  "sub": "הדגם הראשון, 2015",
+  "series": "i3",
+  "theme": {
+   "c": "#6d6455",
+   "e": "#1f1c17",
+   "a": "#f2b47c"
+  },
+  "items": 421,
+  "screws": 91,
+  "bytes": 1495984
+ },
+ {
+  "id": "mk2s",
+  "brand": "prusa",
+  "name": "MK2S",
+  "sub": "i3, דור 2",
+  "series": "i3",
+  "theme": {
+   "c": "#5b6470",
+   "e": "#191d22",
+   "a": "#ffb184"
+  },
+  "items": 417,
+  "screws": 106,
+  "bytes": 1588350
+ },
+ {
+  "id": "mk3s",
+  "brand": "prusa",
+  "name": "MK3S+",
+  "sub": "i3, דור 3",
+  "series": "i3",
+  "theme": {
+   "c": "#46525c",
+   "e": "#14191d",
+   "a": "#ff9b62"
+  },
+  "items": 511,
+  "screws": 183,
+  "bytes": 1811220
+ },
+ {
+  "id": "mk4s",
+  "brand": "prusa",
+  "name": "MK4S",
+  "sub": "עם MMU3 לחמישה צבעים",
+  "series": "i3",
+  "theme": {
+   "c": "#4a5f63",
+   "e": "#141d1f",
+   "a": "#ffa370"
+  },
+  "items": 881,
+  "screws": 309,
+  "bytes": 2861935
+ },
+ {
+  "id": "mini",
+  "brand": "prusa",
+  "name": "MINI+",
+  "sub": "קומפקטית, זרוע אחת",
+  "series": "MINI",
+  "theme": {
+   "c": "#5f6f63",
+   "e": "#1a201c",
+   "a": "#f7b58a"
+  },
+  "items": 387,
+  "screws": 136,
+  "bytes": 1667472
+ },
+ {
+  "id": "core1",
+  "brand": "prusa",
+  "name": "CORE One",
+  "sub": "עם MMU3",
+  "series": "CORE One",
+  "theme": {
+   "c": "#58606f",
+   "e": "#181b22",
+   "a": "#ffa877"
+  },
+  "items": 1067,
+  "screws": 419,
+  "bytes": 3593458
+ },
+ {
+  "id": "core1p",
+  "brand": "prusa",
+  "name": "CORE One+",
+  "sub": "דור 2",
+  "series": "CORE One",
+  "theme": {
+   "c": "#4e5b57",
+   "e": "#151b19",
+   "a": "#ffb07a"
+  },
+  "items": 791,
+  "screws": 322,
+  "bytes": 2748187
+ },
+ {
+  "id": "core1indx",
+  "brand": "prusa",
+  "name": "CORE One+ INDX",
+  "sub": "8 כלים",
+  "series": "CORE One",
+  "theme": {
+   "c": "#5a5267",
+   "e": "#1a1820",
+   "a": "#f5b0a0"
+  },
+  "items": 1075,
+  "screws": 413,
+  "bytes": 2984158
+ },
+ {
+  "id": "core1l",
+  "brand": "prusa",
+  "name": "CORE One L+",
+  "sub": "300 על 300 מ״מ, מיטת AC",
+  "series": "CORE One",
+  "theme": {
+   "c": "#3f5566",
+   "e": "#121a21",
+   "a": "#ffab80"
+  },
+  "items": 789,
+  "screws": 303,
+  "bytes": 2850660
+ },
+ {
+  "id": "oak",
+  "brand": "prusa",
+  "name": "Signature Oak",
+  "sub": "גוף אלון מלא, 250 יחידות",
+  "series": "CORE One",
+  "theme": {
+   "c": "#5a6455",
+   "e": "#191d17",
+   "a": "#e9c08d"
+  },
+  "items": 855,
+  "screws": 382,
+  "bytes": 3183903
+ },
+ {
+  "id": "xl",
+  "brand": "prusa",
+  "name": "XL",
+  "sub": "חמישה ראשים",
+  "series": "XL",
+  "theme": {
+   "c": "#6a5a56",
+   "e": "#1f1a18",
+   "a": "#ffb596"
+  },
+  "items": 1458,
+  "screws": 545,
+  "bytes": 3126228
+ },
+ {
+  "id": "xlp",
+  "brand": "prusa",
+  "name": "XL+",
+  "sub": "חמישה ראשים ומארז",
+  "series": "XL",
+  "theme": {
+   "c": "#4d5872",
+   "e": "#161a24",
+   "a": "#ffae8a"
+  },
+  "items": 1683,
+  "screws": 619,
+  "bytes": 3614050
+ },
+ {
+  "id": "ht90",
+  "brand": "prusa",
+  "name": "Pro HT90",
+  "sub": "דלתא עם תא מחומם",
+  "series": "Pro",
+  "theme": {
+   "c": "#586b72",
+   "e": "#171e21",
+   "a": "#f3bb92"
+  },
+  "items": 739,
+  "screws": 379,
+  "bytes": 2596334
+ },
+ {
+  "id": "sl1",
+  "brand": "prusa",
+  "name": "SL1",
+  "sub": "מדפסת שרף",
+  "series": "שרף",
+  "theme": {
+   "c": "#6b5e50",
+   "e": "#1f1b16",
+   "a": "#ffb870"
+  },
+  "items": 389,
+  "screws": 194,
+  "bytes": 1439199
+ },
+ {
+  "id": "sl1s",
+  "brand": "prusa",
+  "name": "SL1S",
+  "sub": "SPEED, מדפסת שרף",
+  "series": "שרף",
+  "theme": {
+   "c": "#51586a",
+   "e": "#171a21",
+   "a": "#ffb27d"
+  },
+  "items": 399,
+  "screws": 187,
+  "bytes": 1448016
+ },
+ {
+  "id": "med1",
+  "brand": "prusa",
+  "name": "Medical One",
+  "sub": "מדפסת שרף לרפואת שיניים",
+  "series": "שרף",
+  "theme": {
+   "c": "#56706d",
+   "e": "#17201f",
+   "a": "#a9e0d4"
+  },
+  "items": 399,
+  "screws": 187,
+  "bytes": 1446969
+ },
+ {
+  "id": "aneta3",
+  "brand": "nostalgia",
+  "name": "Anet A3",
+  "sub": "גרסת 2017, לוחות אלומיניום",
+  "series": "נוסטלגיה",
+  "theme": {
+   "c": "#6f5d6b",
+   "e": "#1f191e",
+   "a": "#f3c38a"
+  },
+  "items": 442,
+  "screws": 172,
+  "bytes": 2347063
+ }
+]
