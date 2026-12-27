@@ -107,3 +107,4 @@ Optional, per printer: `printers/<id>/care.mjs`, exported from its `index.mjs` w
 - `guides`: `parts` are the parts the guide is really about, `also` matches the rest of the assembly. The build stops if a part has no guide, or if a guide names a part or an address that does not exist.
 - Videos: Bambu Lab's own channel first. Without one, up to two makers.
 - `tasks`: `days` or `spools` only when the maker states that interval, with its words in `say`. The app turns days into hours and says that it did.
+- The bubble, the zoom and the menu are written once, in `page/care.js` and `page/viewer.js` (`choose`), and work for every part of every printer that has a `care.mjs`. Changing them needs no rebuild of a printer.

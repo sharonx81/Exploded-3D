@@ -164,7 +164,7 @@ This is an independent project. It is not connected to Bambu Lab, Prusa Research
 - Repair guides, on the A1 mini for now. Tap a part in the model, or find it in a searchable list, and get its page in the Bambu Lab wiki. Videos come from Bambu Lab where one was found, otherwise from up to two makers.
 - A part without a guide of its own, such as a single screw, shows the guides of its assembly and says so.
 - Maintenance, on the A1 mini for now: tasks by printing hours, then by rolls of filament, then as needed. Bambu Lab gives weeks and months, so the hours are worked out from the hours printed per day, which can be changed.
-- The chosen part is marked in orange on the model.
+- The camera moves in on the chosen part, which turns orange and steps out a little, while whatever hides it fades. A small bubble points at it and asks: videos or wiki pages. A link never opens at the first tap.
 
 <div dir="rtl">
 
@@ -172,7 +172,7 @@ This is an independent project. It is not connected to Bambu Lab, Prusa Research
 - מדריכי תיקון, בינתיים ב־A1 mini. מקישים על חלק במודל, או מחפשים אותו ברשימה, ומקבלים את הדף שלו בוויקי של Bambu Lab. הסרטונים הם של Bambu Lab אם נמצאו, ואם לא, של עד שני מייקרים.
 - חלק שאין לו מדריך משלו, כמו בורג בודד, מציג את המדריכים של המכלול שלו ואומר זאת.
 - תחזוקה, בינתיים ב־A1 mini: משימות לפי שעות הדפסה, אחר כך לפי גלילים, ואחר כך לפי הצורך. Bambu Lab נותנת שבועות וחודשים, ולכן השעות מחושבות לפי מספר שעות ההדפסה ביום, שאפשר לשנות.
-- החלק שנבחר מסומן בכתום על המודל.
+- המצלמה מתקרבת לחלק שנבחר, הוא נצבע בכתום ויוצא מעט ממקומו, ומה שמסתיר אותו נעלם. בועה קטנה מצביעה עליו ושואלת: סרטונים או דפי ויקי. שום קישור לא נפתח בלחיצה הראשונה.
 
 </div>
 

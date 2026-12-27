@@ -37,7 +37,7 @@ function assemble(d) {
   const ord = [...items].sort((x, y) => (y === first) - (x === first) || x.p.step - y.p.step || x.a - y.a || x.p.rk - y.p.rk || x.pi - y.pi || x.i - y.i);
   ord.forEach((t, k) => { t.t = k || -FLY; }); // the first screw is already in place
   const nr = d.asm.map((a, i) => { const ks = [...new Set(items.filter((t) => t.a === i).map((t) => t.p.rk))].sort((x, y) => x - y); return new Map(ks.map((k, j) => [k, ks.length > 1 ? j / (ks.length - 1) : 0])); });
-  const W = items.length, tex = new Float32Array(W * 4 * 4); // the fourth row marks the chosen part
+  const W = items.length, tex = new Float32Array(W * 4 * 4); // the fourth row: how far a chosen part steps out, and 1 if it is chosen
   items.forEach((t, id) => {
     t.id = id; t.s = 1 - nr[t.a].get(t.p.rk); // outer parts leave first
     const o = t.off, L = Math.hypot(...o), out = t.p.sc ? [t.m[3], t.m[4], t.m[5]] : L > 1 ? o.map((v) => v / L) : [0, 1, 0];
@@ -85,23 +85,25 @@ function start(d, info) {
   const tx = keep(new THREE.DataTexture(A.tex, A.W, 4, THREE.RGBAFormat, THREE.FloatType)); tx.needsUpdate = true;
   const NM = d.mats.length, U = {
     uD: { value: tx }, uE: { value: 0 }, uA: { value: 0 }, uT: { value: N + FLY }, uF: { value: FLY }, uVis: { value: new Array(NA).fill(1) },
-    uC: { value: d.mats.map((m) => new THREE.Color(m[0])) }, uR: { value: d.mats.map((m) => new THREE.Vector3(m[1], m[2], m[3] || 1)) }, uP: { value: new THREE.Vector4(1, 0, 0, 0) }, uCut: { value: 0 }, uSel: { value: 0 },
+    uC: { value: d.mats.map((m) => new THREE.Color(m[0])) }, uR: { value: d.mats.map((m) => new THREE.Vector3(m[1], m[2], m[3] || 1)) }, uP: { value: new THREE.Vector4(1, 0, 0, 0) }, uCut: { value: 0 }, uSel: { value: 0 }, uPop: { value: 0 }, uHole: { value: new THREE.Vector4(0, 0, 1, 0) }, uSeed: { value: 0 },
   };
-  const VH = `attribute float aId; attribute float aM; uniform sampler2D uD; uniform float uE,uA,uT,uF; uniform float uVis[${NA}]; varying vec3 vHome;
+  const VH = `attribute float aId; attribute float aM; uniform sampler2D uD; uniform float uE,uA,uT,uF,uPop; uniform float uVis[${NA}]; varying vec3 vHome;
     float ez(float x){x=clamp(x,0.,1.);return x*x*(3.-2.*x);}
     vec3 mv(vec3 p){ int i=int(aId+.5); vec4 a=texelFetch(uD,ivec2(i,0),0),b=texelFetch(uD,ivec2(i,1),0),c=texelFetch(uD,ivec2(i,2),0); vHome=p;
       float f=(uT-c.w)/uF; if(f<=0.||uVis[int(b.w+.5)]<.5) return vec3(0.); f=ez(f);
-      return p+a.xyz*ez((uE*(1.+${STAG})-(1.-a.w)*${STAG}))+b.xyz*ez(uA)+c.xyz*(1.-f)*(1.-f)*90.; }\n`;
+      return p+a.xyz*ez((uE*(1.+${STAG})-(1.-a.w)*${STAG}))+b.xyz*ez(uA)+c.xyz*(1.-f)*(1.-f)*90.+texelFetch(uD,ivec2(i,3),0).xyz*ez(uPop); }\n`;
   const FH = `uniform vec4 uP; uniform float uCut; varying vec3 vHome;\n`;
   const FC = `if(uCut>.5&&dot(vHome,uP.xyz)>uP.w) discard;\n`;
+  // whatever stands between the eye and the chosen part fades away around it. uHole: centre and radius in pixels, distance from the eye
+  const HOLE = `if(uSel>.5&&vS<.5&&1./gl_FragCoord.w<uHole.w){ float q=distance(gl_FragCoord.xy,uHole.xy)/uHole.z, h=fract(sin(dot(gl_FragCoord.xy+uSeed*7.3,vec2(12.9898,78.233)))*43758.5453); if(h>=smoothstep(.7,1.15,q)) discard; }\n`;
   const hook = (mat, main) => { keep(mat); mat.onBeforeCompile = (s) => {
     Object.assign(s.uniforms, U);
-    s.vertexShader = VH + (main ? `uniform vec3 uC[${NM}]; uniform vec3 uR[${NM}]; varying vec3 vC; varying vec3 vR; varying float vS;\n` : '') + s.vertexShader.replace('#include <begin_vertex>', `vec3 transformed=mv(position);${main ? 'int mi=int(aM+.5); vC=uC[mi]; vR=uR[mi]; vS=texelFetch(uD,ivec2(int(aId+.5),3),0).x;' : ''}`);
-    s.fragmentShader = FH + (main ? 'varying vec3 vC; varying vec3 vR; varying float vS; uniform float uSel;\n' : '') + s.fragmentShader.replace('void main() {', 'void main() {\n' + FC);
+    s.vertexShader = VH + (main ? `uniform vec3 uC[${NM}]; uniform vec3 uR[${NM}]; varying vec3 vC; varying vec3 vR; varying float vS;\n` : '') + s.vertexShader.replace('#include <begin_vertex>', `vec3 transformed=mv(position);${main ? 'int mi=int(aM+.5); vC=uC[mi]; vR=uR[mi]; vS=texelFetch(uD,ivec2(int(aId+.5),3),0).w;' : ''}`);
+    s.fragmentShader = FH + (main ? 'varying vec3 vC; varying vec3 vR; varying float vS; uniform float uSel,uSeed; uniform vec4 uHole;\n' : '') + s.fragmentShader.replace('void main() {', 'void main() {\n' + FC + (main ? HOLE : ''));
     if (main) s.fragmentShader = s.fragmentShader.replace('#include <color_fragment>', 'diffuseColor.rgb=vC; diffuseColor.a*=vR.z;').replace('#include <roughnessmap_fragment>', 'float roughnessFactor=vR.x;').replace('#include <metalnessmap_fragment>', 'float metalnessFactor=vR.y;')
       .replace('#include <opaque_fragment>', `#include <opaque_fragment>
         if(uCut>.5&&!gl_FrontFacing){ float h=smoothstep(.36,.5,abs(fract((gl_FragCoord.x+gl_FragCoord.y)/14.)-.5)); float lu=dot(vC,vec3(.3,.6,.1)); vec3 k=mix(vC,vec3(.95,.62,.34),.2)*(.62+.5*(1.-lu))+vec3(.045,.03,.02); gl_FragColor=vec4(mix(k,k*.66,h),max(vR.z,.55)); }
-        if(uSel>.5) gl_FragColor=vS>.5?vec4(vec3(1.,.2,.02)*(.3+.6*min(1.,dot(gl_FragColor.rgb,vec3(.3,.6,.1)))),1.):vec4(gl_FragColor.rgb*.55,gl_FragColor.a);`);
+        if(uSel>.5) gl_FragColor=vS>.5?vec4(vec3(1.,.2,.02)*(.34+.7*min(1.,dot(gl_FragColor.rgb,vec3(.3,.6,.1)))),1.):vec4(mix(gl_FragColor.rgb,vec3(dot(gl_FragColor.rgb,vec3(.3,.6,.1))),.5)*.6,gl_FragColor.a);`);
   }; mat.customProgramCacheKey = () => `${NA}:${NM}:${main}`; return mat; };
   const solidM = hook(new THREE.MeshStandardMaterial({ side: THREE.DoubleSide }), true);
   const clearM = hook(new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, transparent: true, depthWrite: false }), true);
@@ -190,7 +192,7 @@ function start(d, info) {
     if (m === 'build') { S.focus = -1; S.e = 0; if (S.t >= N) S.t = N + FLY; } else S.t = N + FLY;
     apply(); goHome(m === 'section' ? secDir() : HOME, m === 'section' ? 1100 : 700); text();
   }
-  document.querySelector('nav').onclick = (e) => { const b = e.target.closest('button'); if (b) mode(b.dataset.m); };
+  document.querySelector('nav').onclick = (e) => { const b = e.target.closest('button'); if (b) { care?.shut(); mode(b.dataset.m); } };
   $('xr').oninput = (e) => { S.play = null; change(() => { S.e = e.target.value / 1000; }); text(); };
   $('xplay').onclick = () => { S.play = S.play ? null : { k: 'e', to: S.e > .5 ? 0 : 1 }; text(); wake(); };
   br.oninput = (e) => { S.play = null; S.t = +e.target.value >= N ? N + FLY : +e.target.value - .001; apply(); follow(); text(); };
@@ -202,7 +204,7 @@ function start(d, info) {
   $('flip').onclick = () => { S.flip[S.ax] ^= 1; slice(); apply(); goHome(secDir(), 1100); text(); };
   $('home').onclick = () => goHome(S.mode === 'section' ? secDir() : HOME);
   $('chips').replaceChildren(...[{ he: 'הכול' }, ...d.asm].map((a, i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = a.he; b.dataset.f = i - 1; return b; })); $('chips').scrollLeft = 0;
-  $('chips').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; S.focus = +b.dataset.f; S.pos = S.focus < 0 ? [...CUT0] : [.5, .5, .5]; if (S.mode === 'section') slice(); apply(); goHome(S.mode === 'section' ? secDir() : HOME); text(); b.scrollIntoView({ inline: 'center', block: 'nearest', behavior: calm ? 'auto' : 'smooth' }); };
+  $('chips').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; care?.shut(); S.focus = +b.dataset.f; S.pos = S.focus < 0 ? [...CUT0] : [.5, .5, .5]; if (S.mode === 'section') slice(); apply(); goHome(S.mode === 'section' ? secDir() : HOME); text(); b.scrollIntoView({ inline: 'center', block: 'nearest', behavior: calm ? 'auto' : 'smooth' }); };
   $('skip').onclick = () => finish();
   let nudge = 0;
   function finish() { store.set('ebl-seen-' + info.id, '1'); S.t = N + FLY; S.play = null; mode('explode'); if (!calm) nudge = setTimeout(() => { if (S.mode === 'explode' && S.e === 0 && !S.play && !touched) { S.play = { k: 'e', to: .45 }; text(); wake(); } }, 900); }
@@ -224,14 +226,45 @@ function start(d, info) {
     let best = -1, bd = 1e9; for (let j = 0; j < PK; j++) for (let i = 0; i < PK; i++) { const o = (j * PK + i) * 4, n = pickB[o] + pickB[o + 1] * 256, q = (i - h) ** 2 + (j - h) ** 2; if (n && q < bd) { bd = q; best = n - 1; } }
     return best < 0 ? null : A.items[best];
   }
-  const mark = (ids) => { const on = new Set(ids); A.items.forEach((t) => { A.tex[(3 * A.W + t.id) * 4] = on.has(t.p.id) ? 1 : 0; }); U.uSel.value = on.size ? 1 : 0; tx.needsUpdate = true; wake(); };
-  // brings parts into view: one assembly on its own, taken apart
-  const reveal = (ids) => { const as = new Set(A.items.filter((t) => ids.includes(t.p.id)).map((t) => t.a)); S.play = null; clearTimeout(nudge); if (S.mode !== 'explode') mode('explode'); S.focus = as.size === 1 ? [...as][0] : -1; S.e = 1; touched = true; apply(); goHome(HOME); text(); $('chips').children[S.focus + 1]?.scrollIntoView({ inline: 'center', block: 'nearest' }); };
-  const spare = (px) => { const v = Math.min(px, vh * .6); if (Math.abs(v - vb) < 2) return; vb = v; cam.aspect = vw / (vh - vt - vb); jitter(0, 0); wake(); }; // the card of a part never covers the model
-  const care = d.care ? makeCare(d, { mark, reveal, room: spare }) : null; let tap = null;
-  const down = (e) => { tap = e.isPrimary && care && S.mode !== 'tour' ? { x: e.clientX, y: e.clientY, t: e.timeStamp } : null; };
-  const up = (e) => { if (!tap || !e.isPrimary || Math.hypot(e.clientX - tap.x, e.clientY - tap.y) > 8 || e.timeStamp - tap.t > 450) return; tap = null; const b = canvas.getBoundingClientRect(), it = pick(e.clientX - b.left, e.clientY - b.top); if (it) care.open(it.p); else care.shut(); };
-  canvas.addEventListener('pointerdown', down); canvas.addEventListener('pointerup', up);
+  // ---------- the chosen part: it steps out a little, the camera comes closer, and a bubble points at it ----------
+  let sel = null, before = null, popTo = 0; const box = new THREE.Box3(), bx = new THREE.Box3(), mv = new THREE.Vector3(), pc = new THREE.Vector3(), pr = new THREE.Vector3();
+  const outOf = (t) => { const o = A.ord.indexOf(t), r = 2 * A.W + t.id; return o < 0 ? new THREE.Vector3(0, 1, 0) : new THREE.Vector3(A.tex[r * 4], A.tex[r * 4 + 1], A.tex[r * 4 + 2]); };
+  function where(list) { // the box around some items as they stand now
+    box.makeEmpty(); const ea = ease(U.uA.value), e = U.uE.value, pk = ease(U.uPop.value);
+    for (const t of list) { const k = ease(e * (1 + STAG) - (1 - t.s) * STAG), ao = d.asm[t.a].off, o = (3 * A.W + t.id) * 4; mv.set(t.off[0] * k + ao[0] * ea + A.tex[o] * pk, t.off[1] * k + ao[1] * ea + A.tex[o + 1] * pk, t.off[2] * k + ao[2] * ea + A.tex[o + 2] * pk); bx.min.fromArray(t.wb); bx.max.fromArray(t.wb, 3); box.union(bx.translate(mv)); }
+    return box;
+  }
+  function zoom(ms = 850) {
+    const keepPop = U.uPop.value; U.uPop.value = 1; const b = where(sel.near), c = b.getCenter(new THREE.Vector3()), r = b.min.distanceTo(b.max) / 2; U.uPop.value = keepPop;
+    const half = Math.max(1.3 * r, Math.min(2.6 * r, r + 70), 42), dir = sel.dir || cam.position.clone().sub(ctl.target).normalize(); sel.dir = dir;
+    glide = { t: 0, ms: calm ? 1 : ms, p: cam.position.clone().sub(ctl.target), c: ctl.target.clone(), d1: dir, D: half / Math.tan(cam.fov * Math.PI / 360) / Math.min(1, cam.aspect), c1: c }; wake();
+  }
+  // ids: the parts; it: the item under the finger. From a list the printer is put together first, so that the part is seen in its place
+  function choose(ids, it) {
+    if (!before) before = { p: cam.position.clone().sub(ctl.target), c: ctl.target.clone(), e: S.e, focus: S.focus, mode: S.mode };
+    const all = A.items.filter((t) => ids.includes(t.p.id)), near = it ? [it] : ids.length > 1 ? all : [all[0]]; S.play = null; clearTimeout(nudge); touched = true;
+    if (!it) { if (S.mode !== 'explode') { S.mode = document.body.dataset.mode = 'explode'; S.cut = 0; S.enter = 0; S.t = N + FLY; } S.e = 0; S.focus = -1; apply(); text(); $('chips').scrollLeft = 0; }
+    for (let i = 3 * A.W * 4; i < A.tex.length; i++) A.tex[i] = 0;
+    let dir = null; for (const t of all) { const v = outOf(t), w = t.wb, r = Math.hypot(w[3] - w[0], w[4] - w[1], w[5] - w[2]) / 2; if (t === near[0]) dir = v.clone(); v.multiplyScalar(Math.min(46, Math.max(9, r * .7))); A.tex.set([v.x, v.y, v.z, 1], (3 * A.W + t.id) * 4); }
+    if (it) dir = null; else dir = dir.multiplyScalar(.8).add(HOME).add(new THREE.Vector3(0, .12, 0)); if (dir) { dir.y = Math.max(-.3, dir.y); dir.normalize(); } // seen from the side it leaves by
+    U.uSel.value = 1; U.uPop.value = calm ? 1 : 0; popTo = 1; tx.needsUpdate = true; sel = { near, dir }; zoom(); wake(true);
+  }
+  function release() {
+    if (!sel) return; sel = null; popTo = 0; if (calm) U.uPop.value = 0; U.uSel.value = 0; for (let i = 3 * A.W * 4 + 3; i < A.tex.length; i += 4) A.tex[i] = 0; tx.needsUpdate = true; const b = before; before = null;
+    if (b.mode === S.mode && b.focus === S.focus && b.e === S.e) glide = { t: 0, ms: calm ? 1 : 700, p: cam.position.clone().sub(ctl.target), c: ctl.target.clone(), d1: b.p.clone().normalize(), D: b.p.length(), c1: b.c }; else goHome(S.mode === 'section' ? secDir() : HOME);
+    wake(true);
+  }
+  function follow1() { // every frame: where the part is on the screen, for the opening around it and for the bubble
+    const b = where(sel.near), r = b.min.distanceTo(b.max) / 2; b.getCenter(pc); cam.updateMatrixWorld(); const dist = pr.copy(pc).applyMatrix4(cam.matrixWorldInverse).z * -1; pr.copy(pc).project(cam);
+    const x = (pr.x + 1) / 2 * vw, y = (1 - pr.y) / 2 * vh, R = r / dist / Math.tan(cam.fov * Math.PI / 360) * (vh - vt - vb) / 2, k = canvas.width / vw; U.uHole.value.set(x * k, (vh - y) * k, (R * 1.15 + 16) * k, dist); sel.at = [x, y, R]; care.point(x, y, R);
+  }
+  const spare = (px) => { const v = Math.min(px, vh * .62); if (Math.abs(v - vb) < 2) return; vb = v; cam.aspect = vw / (vh - vt - vb); jitter(0, 0); if (sel) zoom(400); wake(); }; // the bubble never covers the part
+  const care = d.care ? makeCare(d, { choose, release, room: spare }) : null; let from = null;
+  const down = (e) => { from = e.isPrimary && care && S.mode !== 'tour' ? { x: e.clientX, y: e.clientY, t: e.timeStamp } : null; };
+  // on click and not on pointerup: a bubble opened earlier would lie under the finger and take the click itself
+  const up = (e) => { const f = from; from = null; if (!f || Math.hypot(e.clientX - f.x, e.clientY - f.y) > 8 || e.timeStamp - f.t > 500) return; const b = canvas.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top;
+    if (sel?.at && Math.hypot(x - sel.at[0], y - sel.at[1]) < sel.at[2] * .6) return; const it = pick(x, y); if (it) care.open(it.p, it); else care.shut(); };
+  canvas.addEventListener('pointerdown', down); canvas.addEventListener('click', up);
 
   // ---------- resting picture: many frames with moved lamps, averaged: soft shadows, shade in the gaps, smooth edges ----------
   const half = !!gl.getContext().getExtension('EXT_color_buffer_float') || !!gl.getContext().getExtension('EXT_color_buffer_half_float');
@@ -246,7 +279,7 @@ function start(d, info) {
   function sample(i) { // one of the averaged frames
     const a = hal(i, 3) * 2 * Math.PI, r = Math.sqrt(hal(i, 2)) * .13; tmp.copy(sunDir).add(new THREE.Vector3(Math.cos(a) * r, 0, Math.sin(a) * r)).normalize(); aim(sun, tmp);
     const y = hal(i, 5) * .97 + .03, q = hal(i, 7) * 2 * Math.PI, s = Math.sqrt(1 - y * y); aim(dome, tmp.set(Math.cos(q) * s, y, Math.sin(q) * s));
-    hemi.intensity = 0; dome.intensity = SKY * 2; dome.shadow.intensity = 1; jitter((hal(i, 2) - .5) / dpr * 1.2, (hal(i, 3) - .5) / dpr * 1.2);
+    U.uSeed.value = i; hemi.intensity = 0; dome.intensity = SKY * 2; dome.shadow.intensity = 1; jitter((hal(i, 2) - .5) / dpr * 1.2, (hal(i, 3) - .5) / dpr * 1.2);
     gl.shadowMap.needsUpdate = true; gl.render(scene, cam); hemi.intensity = SKY; dome.intensity = 0; dome.shadow.intensity = 0; jitter(0, 0);
   }
 
@@ -254,7 +287,7 @@ function start(d, info) {
   let dpr = Math.min(devicePixelRatio || 1, 2);
   const size = () => { const w = stage.clientWidth, h = stage.clientHeight; if (!w || !h) return; gl.setPixelRatio(dpr); gl.setSize(w, h, false); const old = cam.aspect; vw = w; vh = h; vt = Math.min(92, h * .17); cam.aspect = w / (h - vt - vb); jitter(0, 0);
     const bw = canvas.width, bh = canvas.height; acc.setSize(bw, bh); grab?.dispose(); grab = new THREE.FramebufferTexture(bw, bh); laser.size(bw, bh, dpr);
-    if (S.mode !== 'tour' && Math.abs(old - cam.aspect) > .02) goHome(S.mode === 'section' ? secDir() : HOME, 1); wake(); };
+    if (sel) zoom(1); else if (S.mode !== 'tour' && Math.abs(old - cam.aspect) > .02) goHome(S.mode === 'section' ? secDir() : HOME, 1); wake(); };
   const ro = new ResizeObserver(size); ro.observe(stage);
   let last = 0, slow = 0, stop = false, cost = 0; const TOUR = 15; // seconds
   const rate = (t) => t < 1.4 ? .5 : N / TOUR * (t < 6 ? .1 + t * .05 : t < 40 ? .5 : 1.12); // slow at the first screws
@@ -266,10 +299,12 @@ function start(d, info) {
     const fw = S.play?.k === 't' ? FLY : .9; // resting items sit still; playing ones fly in
     if (S.fw !== fw && S.t < N) { S.fw = calm || Math.abs(fw - S.fw) < .3 ? fw : S.fw + (fw - S.fw) * (1 - Math.exp(-dt * 5)); apply(); wake(true); }
     if (S.play?.k === 'e') { const s = Math.sign(S.play.to - S.e); change(() => { S.e += s * dt / 4.2; if ((S.play.to - S.e) * s <= 0) { S.e = S.play.to; S.play = null; } }); text(); }
+    if (U.uPop.value !== popTo) { const q = dt / .7; U.uPop.value = popTo ? Math.min(1, U.uPop.value + q) : Math.max(0, U.uPop.value - q); wake(true); }
     if (S.enter > 0) { S.enter = Math.max(0, S.enter - dt / 1.7); laser.heat(.9); apply(); wake(true); }
     if (glide) { glide.t += dt * 1000 / glide.ms; const k = ease(glide.t), a = new THREE.Spherical().setFromVector3(glide.p), b = new THREE.Spherical().setFromVector3(glide.d1); let dth = b.theta - a.theta; dth -= Math.round(dth / (2 * Math.PI)) * 2 * Math.PI;
       const sp = new THREE.Spherical(a.radius + (glide.D - a.radius) * k, a.phi + (b.phi - a.phi) * k, a.theta + dth * k); ctl.target.lerpVectors(glide.c, glide.c1, k); cam.position.setFromSpherical(sp).add(ctl.target); if (glide.t >= 1) glide = null; wake(); }
     ctl.enabled = !glide && S.mode !== 'tour'; ctl.update();
+    if (sel) follow1();
     const busy = dirty > 0; let drawn = false;
     if (busy) {
       dirty--; if (shadow) { layout(); lights(); gl.shadowMap.needsUpdate = true; shadow = false; } else if (!dirty) { aim(sun, sunDir); }
@@ -290,8 +325,8 @@ function start(d, info) {
   if (calm || store.get('ebl-seen-' + info.id)) { cam.position.copy(HOME).multiplyScalar(2000); S.mode = 'explode'; document.body.dataset.mode = 'explode'; apply(); layout(); fit(HOME, f1); ctl.target.copy(f1.c); cam.position.copy(f1.c).addScaledVector(HOME, f1.d); wake(true); text(); }
   else { S.mode = document.body.dataset.mode = 'tour'; S.t = .999; S.play = { k: 't', stop: N + FLY }; cam.position.copy(HOME).applyAxisAngle(Y, -2.6).multiplyScalar(100); apply(); follow(); text(); }
   requestAnimationFrame(frame);
-  const dispose = () => { stop = true; clearTimeout(nudge); ro.disconnect(); ctl.dispose(); care?.dispose(); canvas.removeEventListener('pointerdown', down); canvas.removeEventListener('pointerup', up); grab?.dispose(); trash.forEach((x) => x.dispose()); gl.setRenderTarget(null); gl.clear(); gl.renderLists.dispose(); };
-  return { dispose, api: { S, care, pick, mode, goHome, apply, text, change, wake, A, laser, rd: gl, still: () => still, set: (o) => { Object.assign(S, o); apply(); goHome(o.dir ? new THREE.Vector3(...o.dir).normalize() : S.cut ? secDir() : HOME, 1); text(); } } };
+  const dispose = () => { stop = true; clearTimeout(nudge); ro.disconnect(); ctl.dispose(); care?.dispose(); canvas.removeEventListener('pointerdown', down); canvas.removeEventListener('click', up); grab?.dispose(); trash.forEach((x) => x.dispose()); gl.setRenderTarget(null); gl.clear(); gl.renderLists.dispose(); };
+  return { dispose, api: { S, care, pick, sel: () => sel, mode, goHome, apply, text, change, wake, A, laser, rd: gl, still: () => still, set: (o) => { Object.assign(S, o); apply(); goHome(o.dir ? new THREE.Vector3(...o.dir).normalize() : S.cut ? secDir() : HOME, 1); text(); } } };
 }
 
 const sheet = $('about'), hideSheet = () => { sheet.hidden = true; };
