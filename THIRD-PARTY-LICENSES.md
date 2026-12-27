@@ -68,7 +68,7 @@ SOFTWARE.
 They only show where a link leads, and this project is not affiliated with their owners.
 
 - **YouTube icon:** a trademark of Google LLC. File: https://commons.wikimedia.org/wiki/File:YouTube_full-color_icon_(2024).svg
-- **Wikipedia globe:** a trademark of the Wikimedia Foundation, CC BY-SA 3.0. File: https://commons.wikimedia.org/wiki/File:Wikipedia-logo-v2.svg
+- **Bambu Lab mark:** a trademark of Bambu Lab. Redrawn from the logo at the top of https://wiki.bambulab.com
 
 ## Fonts
 
