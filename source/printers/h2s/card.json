@@ -1,0 +1,15 @@
+{
+ "id": "h2s",
+ "brand": "bambu",
+ "name": "H2S",
+ "sub": "נחיר אחד · AMS 2 Pro",
+ "series": "H",
+ "theme": {
+  "c": "#56617a",
+  "e": "#181c28",
+  "a": "#a9bdf5"
+ },
+ "items": 1044,
+ "screws": 360,
+ "bytes": 3999956
+}

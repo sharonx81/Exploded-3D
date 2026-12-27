@@ -1,0 +1,15 @@
+{
+ "id": "a1mini",
+ "brand": "bambu",
+ "name": "A1 mini",
+ "sub": "Combo עם AMS lite",
+ "series": "A",
+ "theme": {
+  "c": "#3d5c56",
+  "e": "#14211f",
+  "a": "#ff7d5c"
+ },
+ "items": 655,
+ "screws": 243,
+ "bytes": 2562879
+}

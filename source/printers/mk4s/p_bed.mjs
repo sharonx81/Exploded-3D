@@ -1,0 +1,15 @@
+import { rect,circ,ext,cham,soft,box,rbox,cyl,tube,U,H,path,CrossSection,T,RX,mat } from '../../engine/lib.mjs';
+import { P,S,ctx } from '../../engine/reg.mjs';
+import { PI,bed52,YC0,BX,nuts,sg,NUT } from '../../shared/i3.mjs';
+const B=bed52({cy:YC0+1}); const {y0,rear}=B, bx=BX;
+ctx({asm:'bed',step:5,src:['y'],basis:'doc'});
+P('bed-cable-bottom','מכסה כבל תחתון','Heatbed cable cover, bottom',{d:[0,-1,-.3],k:20},[[rbox(bx-18,bx+18,y0-11,y0-3,rear-14,rear+18,3,1).subtract(U(rbox(bx-16,bx+16,y0-9.4,y0,rear-6,rear+16.4,2,0),cyl('z',bx,y0-3,4.6,-999,rear,20))),'pblack']]);
+P('bed-cable-top','מכסה כבל עליון','Heatbed cable cover, top',{d:[0,1,-.3],k:22},[[rbox(bx-18,bx+18,y0-2.9,y0+7,rear-14,rear-.3,3,1).add(box(bx-18,bx+18,y0+4.3,y0+7,rear-1,rear+7)).subtract(cyl('z',bx,y0-3,4.6,-999,rear-5,20)),'pblack']]);
+S('bed-cable-screw','בורג מכסה כבל','Heatbed cable cover screw','M3*10',[[-13,-10],[13,-10],[0,2.5]].map(([x,z])=>[[bx+x,y0+7,rear+z],[0,1,0]]),{parent:'bed-cable-top'});
+nuts('bed-cable-nut','M3n','מכסה כבל','Heatbed cable cover',[[-13,-10],[13,-10],[0,2.5]].map(([x,z])=>[[bx+x,y0-6.6,rear+z],[0,1,0]]),{parent:'bed-cable-bottom',d:[0,-1,0],k:21});
+S('bed-lug-screw','בורג כבלי חימום','Heatbed cable terminal screw','M3*10',[-7,7].map(x=>[[bx+x,y0+4,rear+10],[0,1,0]]),{parent:'bed-plate',head:'pan'});
+P('bed-lug-washer','דיסקית M3','M3w washer',{d:[0,-1,0],k:15,spec:'M3w'},[[tube('y',0,0,3.4,1.6,-.6,0,16),'zinc']],[-7,7].map(x=>T(bx+x,y0-1.1,rear+10)));
+nuts('bed-lug-nut','M3nN','כבלי חימום','Heatbed cables',[-7,7].map(x=>[[bx+x,y0-3.2,rear+10],[0,-1,0]]),{parent:'bed-plate',d:[0,-1,0],k:17});
+P('bed-lug','נעל כבל','Cable eyelet',{d:[0,-1,0],k:14,basis:'doc'},[[U(tube('y',0,0,3.6,1.6,-1,0,16),box(-1.6,1.6,-1,0,-9,-3)),'copper']],[-7,7].map(x=>T(bx+x,y0-.05,rear+10)));
+P('bed-therm','חיישן חום למשטח','Heatbed thermistor',{d:[0,-1,0],k:12,basis:'doc'},[[U(cyl('y',bx,20,2,y0-1.8,y0-.04,12),path([[bx,y0-1,18],[bx+4,y0-1.2,-20],[bx+10,y0-1.3,-60],[bx+2,y0-1.5,rear+22]],.7,{n:6})),'white']]);
+export const BED_CABLE=[bx,y0-3,rear-14];

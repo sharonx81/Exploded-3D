@@ -1,0 +1,90 @@
+import { cs,rect,circ,stad,ext,cham,soft,box,rbox,cyl,cone,tube,U,H,gear,path,sph,CrossSection,T,RX,RY,RZ,mat,THREE } from '../../engine/lib.mjs';
+import { P,S as S0,ctx } from '../../engine/reg.mjs';
+import { motor,bearing,fan,blower,pcb,loc } from '../../engine/std.mjs';
+import { PI,I,sg,nuts,lm8,spr,zips,AX_X,AX_Z } from '../../shared/i3.mjs';
+import { hotendV6 } from '../../shared/i3parts.mjs';
+import { YL,ZR,NZ } from './dims.mjs';
+const S=(id,he,en,sp,l,o)=>S0(id,he,en,sp,l,{m:'zinc',...o});
+const Y=(v)=>YL+v, Z=(v)=>ZR+v, yU=45, B='pblack';
+const o=(x)=>({asm:'head',basis:'doc',src:['e'],step:11,...x});
+// ---- X carriage on three bearings: two above, one below
+ctx(o({step:12}));
+P('h-bearing','מסב לינארי LM8UU','LM8UU linear bearing',{d:[0,0,-1],k:6,spec:'LM8UU',src:['x'],step:8,geo:'doc'},lm8(),[mat(T(-13,Y(yU),ZR),AX_X),mat(T(13,Y(yU),ZR),AX_X),mat(T(0,YL,ZR),AX_X)]);
+const chan=U(cyl('x',Y(yU),ZR,7.55,-25.4,25.4,32),cyl('x',YL,ZR,7.55,-12.2,12.2,32),cyl('x',YL,ZR,4.8,-99,99,24),cyl('x',Y(yU),ZR,4.8,-99,99,24));
+P('x-carriage','עגלת X','X-carriage',{d:[0,0,0],k:0,geo:'doc'},[[U(rbox(-26,26,Y(-14),Y(66),ZR+.1,Z(15),3,.6,'z'),rbox(-22,16,Y(66),Y(77),Z(6),Z(15),2,.6,'z')).subtract(U(chan,box(-99,99,Y(14),Y(31),ZR-9,Z(5)),cyl('z',7,Y(50+16),12,Z(8),Z(20),32))),B]]);
+nuts('x-carriage-nut','M3nS','עגלת X','X-carriage',[[-21,57],[21,57],[-21,-10],[21,-10]].map(([x,y])=>[[x,Y(y),Z(5)],[0,0,1]]),{parent:'x-carriage',d:[0,0,1],k:3});
+nuts('x-carriage-nut2','M3n','עגלת X','X-carriage',[[-18,20],[18,20]].map(([x,y])=>[[x,Y(y),Z(7)],[0,0,1]]),{parent:'x-carriage',d:[0,0,-1],k:4});
+S('x-carriage-screw','בורג עגלה לגוף המכבש','X-carriage to extruder screw','M3*10',[[-18,70.5],[12,70.5]].map(([x,y])=>[[x,Y(y),Z(6)],[0,0,-1]]),{parent:'x-carriage'});
+P('carriage-zip','אזיקון מסב','Zip tie around the bearing',{d:[0,0,-1],k:8},[[tube('x',Y(yU),ZR,9.4,8,-1.3,1.3,28).intersect(box(-3,3,Y(30),Y(60),Z(-12),Z(.05))),'black']],[T(-13,0,0),T(13,0,0)]);
+P('x-carriage-back','גב העגלה','X-carriage-back',{d:[0,0,-1],k:20,geo:'doc'},[[U(rbox(-26,26,Y(30),Y(62),Z(-15),Z(-8),3,.8,'z'),rbox(-15,15,Y(-14),Y(31),Z(-15),Z(-8),3,.8,'z'),rbox(-24,24,Y(-14),Y(-6),Z(-15),Z(-8),2,.8,'z')).subtract(U(chan,cyl('z',0,Y(16),8,-99,99,28))),B]]);
+S('x-carriage-back-screw','בורג גב העגלה','X-carriage-back screw','M3*10',[[-21,57],[21,57],[-21,-10],[21,-10]].map(([x,y])=>[[x,Y(y),Z(-15)],[0,0,-1]]),{parent:'x-carriage-back'});
+P('cable-holder','מחזיק כבלים','Cable-holder',{d:[0,0,-1],k:26,geo:'doc'},[[U(ext('y',rect(-5,5,Z(-32),Z(-15.1),2),Y(20),Y(59.5)),...[0,1,2,3,4].map(i=>box(-6,6,Y(24+i*7.6),Y(27+i*7.6),Z(-33),Z(-30)))).subtract(U(cyl('y',0,Z(-37),6.4,0,999,28))),B]]);
+S('cable-holder-screw','בורג מחזיק כבלים','Cable-holder screw','M3*40',[[[0,Y(59.5),Z(-21)],[0,1,0]]],{parent:'cable-holder'});
+nuts('cable-holder-nut','M3n','גב העגלה','X-carriage-back',[[[0,Y(22),Z(-21)],[0,1,0]]],{parent:'cable-holder',d:[0,-1,0],k:27});
+const CB=[0,Z(-37.6)];
+zips('cable-zip','אזיקון כבל הראש','Zip tie, extruder cable',7.2,{d:[0,0,-1],k:30},[28.4,36,43.6,51.2,57].map(y=>mat(T(CB[0],Y(y),CB[1]),RY(PI/2))));
+// ---- extruder body, cover, motor in front
+ctx(o({}));
+const my=66, mxx=7; // motor axis; the filament runs at x=0
+const bore=(r,a,b)=>cyl('y',0,NZ,r,a,b,20);
+const hot=U(cyl('y',0,NZ,11.4,Y(-10),Y(28.6),36),cyl('y',0,NZ,8.1,Y(28),Y(32),28),cyl('y',0,NZ,6.1,Y(31),Y(38),24),cyl('y',0,NZ,8.1,Y(37),Y(42),28),bore(2.1,0,999));
+const gears=U(cyl('z',mxx,Y(my),6.4,Z(24),Z(80),32),cyl('z',-mxx,Y(my),6.6,Z(25),Z(48),32));
+const bodyS=CrossSection.union([rect(-22,26,Y(30),Y(86),2),rect(-15,15,Y(1),Y(33),2)]);
+P('extruder-body','גוף המכבש','Extruder-body',{d:[0,0,1],k:10,geo:'doc'},[[U(ext('z',bodyS,Z(15.1),NZ-.05),cyl('y',22,Z(17),7.4,Y(1),Y(20),28),box(12,24,Y(2),Y(18),Z(15.1),Z(22))).subtract(U(hot,gears,box(-24,-13.2,Y(49.6),Y(81),Z(20.6),99),cyl('y',22,Z(17),4.05,0,999,24),box(20,24,Y(0),Y(22),Z(6),Z(14)),...[[1,1],[1,-1],[-1,-1]].map(([a,b])=>cyl('z',mxx+a*15.5,Y(my)+b*15.5,1.65,-99,99,10)))),B]]);
+P('extruder-cover','כיסוי המכבש','Extruder-cover',{d:[0,0,1],k:20,geo:'doc'},[[U(ext('z',CrossSection.union([rect(-22,26,Y(30),Y(44),2),rect(-15,15,Y(1),Y(33),2)]),NZ+.05,Z(52)),box(-20,-14,Y(24),Y(34),NZ+.05,Z(52))).subtract(U(hot,gears,cyl('z',-6,Y(16),0.1,0,1,3),...[[1,-1],[-1,-1]].map(([a,b])=>cyl('z',mxx+a*15.5,Y(my)+b*15.5,1.65,-99,99,10)))),B]]);
+P('extruder-motor-plate','לוחית מנוע המכבש','Extruder-motor-plate',{d:[0,0,1],k:30,geo:'doc'},[[ext('z',rect(mxx-21,mxx+21,Y(my-21),Y(my+21),3).subtract(CrossSection.union([circ(mxx,Y(my),11.4,32),...[[1,1],[1,-1],[-1,-1],[-1,1]].map(([a,b])=>circ(mxx+a*15.5,Y(my)+b*15.5,1.65,10))])),NZ+.1,Z(45)).subtract(U(gears,bore(1.2,0,999))),B]]);
+motor('e-motor','מנוע המכבש','Extruder motor',{d:[0,0,1],k:34},mat(T(mxx,Y(my),Z(45.1)),RX(-PI/2)),{len:36,shaft:22});
+S('motor-plate-screw','בורג לוחית מנוע','Motor plate screw','M3*10',[[1,1],[-1,1]].map(([a,b])=>[[mxx+a*15.5,Y(my)+b*15.5,Z(38)],[0,0,-1]]),{parent:'extruder-motor-plate'});
+P('bondtech','גלגל הזנה Bondtech','Bondtech drive gear',{d:[0,0,-1],k:32},[[U(gear('z',mxx,Y(my),6,17,Z(25),Z(29),2.52,1.2),tube('z',mxx,Y(my),5.6,2.52,Z(29),Z(42),28)).subtract(tube('z',mxx,Y(my),9,4.9,NZ-1.2,NZ+1.2,28)),'steel']]);
+S('bondtech-grub','בורג עצירה Bondtech','Bondtech set screw','M3*4',[[[mxx,Y(my)+5.6,Z(39.4)],[0,1,0]]],{head:'grub',parent:'bondtech',specBasis:'est'});
+S('body-screw','בורג ארוך של המכבש','Extruder long screw','M3*40',[[[mxx+15.5,Y(my-15.5),Z(52)],[0,0,1]],[[-12,Y(5),Z(52)],[0,0,1]]],{parent:'extruder-cover'});
+nuts('body-nut','M3nS','גוף המכבש','Extruder-body',[[[mxx+15.5,Y(my-15.5),Z(18)],[0,0,1]],[[-12,Y(5),Z(18)],[0,0,1]]],{parent:'extruder-body',d:[0,0,-1],k:9});
+nuts('body-nut2','M3n','גוף המכבש','Extruder-body',[[[-18,Y(82),Z(20)],[0,0,1]],[[22,Y(82),Z(20)],[0,0,1]]],{parent:'extruder-body',d:[0,0,-1],k:9.2});
+nuts('cover-nut','M3nS','כיסוי המכבש','Extruder-cover',[[[-17,Y(29),Z(46)],[1,0,0]]],{parent:'extruder-cover',d:[-1,0,0],k:21});
+// hotend
+hotendV6(T(0,Y(-24),NZ),{step:11,k:50});
+S('hotend-screw','בורג הראש החם','Hotend screw','M3*10',[[-9,20],[9,20]].map(([x,y])=>[[x,Y(y),NZ+14.6],[0,0,1]]),{parent:'extruder-cover'});
+// idler with the second gear
+const iX=-mxx; 
+P('extruder-idler','זרוע לחץ','Extruder-idler',{d:[-1,0,0],k:40,geo:'doc'},[[U(box(-22,-13.4,Y(50),Y(80),Z(21),Z(49)),H(cyl('z',iX,Y(my),4.6,Z(21),Z(25.4),24),box(-15,-13,Y(my-6),Y(my+6),Z(21),Z(25.4))),H(cyl('z',iX,Y(my),4.6,Z(44),Z(48),24),box(-15,-13,Y(my-6),Y(my+6),Z(44),Z(48)))).subtract(U(cyl('z',iX,Y(my),1.55,-99,99,12),cyl('z',-18,Y(53),1.6,-99,99,12),cyl('x',Y(77),NZ,1.7,-99,99,12),box(-15,0,Y(my-7),Y(my+7),Z(25.6),Z(43.8)))),B]]);
+P('idler-gear','גלגל לחץ Bondtech','Bondtech idler gear',{d:[-1,0,0],k:42},[[U(gear('z',iX,Y(my),6,17,Z(26),Z(30),4.02,1.2),tube('z',iX,Y(my),5.6,4.02,Z(30),Z(42),28)).subtract(tube('z',iX,Y(my),9,4.9,NZ-1.2,NZ+1.2,28)),'steel']]);
+P('idler-needle','מסב מחטים','Needle bearing',{d:[-1,0,0],k:43},[[tube('z',iX,Y(my),4,1.55,0,7,18),'steel']],[T(0,0,Z(26.4)),T(0,0,Z(34.6))]);
+P('idler-shaft','ציר זרוע לחץ','Idler shaft',{d:[0,0,1],k:44},[[cyl('z',iX,Y(my),1.5,Z(21.4),Z(47.6),14,.2),'steel']]);
+S('idler-pivot','בורג ציר לזרוע הלחץ','Idler pivot screw','M3*40',[[[-18,Y(53),Z(52)],[0,0,1]]],{parent:'extruder-idler'});
+S('idler-tension','בורג לחץ הזנה','Idler tension screw','M3*40',[[[-30.4,Y(77),NZ],[-1,0,0]]],{parent:'extruder-idler'});
+P('idler-spring','קפיץ לחץ','Idler spring',{d:[-1,0,0],k:46},spr(2.6,.5,8,5),[mat(T(-26.3,Y(77),NZ),AX_X)]);
+nuts('idler-nut','M3n','זרוע לחץ','Extruder-idler',[[[4,Y(80),NZ],[1,0,0]]],{parent:'extruder-body',d:[0,1,0],k:11});
+// ---- filament sensor on top
+P('fs-lever','מנוף חיישן החוט','FS-lever',{d:[0,1,0],k:60,geo:'doc'},[[U(cyl('z',14,Y(88.6),4,Z(20),Z(28),20),box(2,14,Y(86.6),Y(90.4),Z(20),Z(27)),box(1.6,6,Y(86.4),Y(94),Z(24),Z(28))).subtract(cyl('z',14,Y(88.6),1.65,-99,99,12)),B]]);
+S('fs-lever-screw','בורג מנוף חיישן','FS-lever screw','M3*18',[[[14,Y(88.6),Z(33)],[0,0,1]]],{parent:'fs-lever'});
+P('adapter-printer','מוביל חוט','Adapter-printer',{d:[0,1,0],k:58,geo:'doc'},[[rbox(-6,5,Y(86.1),Y(97),NZ-5.5,NZ+5.5,1,.4).subtract(U(bore(1.1,0,999),cyl('x',Y(91.5),NZ,3.65,-2,9,18))),B]]);
+P('fs-ball','כדור פלדה','Steel ball',{d:[1,0,0],k:59},[[sph(4.6,Y(91.5),NZ,3.5,18),'zinc']]);
+P('fs-magnet-s','מגנט 10x6x2','Magnet, 10 x 6 x 2',{d:[0,1,0],k:61,spec:'10x6x2 mm'},[[box(8,14,Y(90.5),Y(92.5),Z(19),Z(27)),'magnet']]);
+P('fs-magnet-l','מגנט 20x6x2','Magnet, 20 x 6 x 2',{d:[0,0,1],k:57,spec:'20x6x2 mm'},[[box(-20,-18,Y(86.1),Y(92),Z(16),Z(36)),'magnet']]);
+P('ir-sensor','חיישן חוט אינפרה אדום','Prusa IR-sensor',{d:[0,1,0],k:64},pcb(18,16,{chips:[[-4,2,4,4,2]],conns:[[4,-3,7,5,5]]}),[T(12,Y(95),Z(24))]);
+S('ir-sensor-screw','בורג חיישן חוט','IR-sensor screw','M2*8',[[[18,Y(96.7),Z(28)],[0,1,0]]],{parent:'ir-sensor'});
+S('ir-long-screw','בורג ארוך עליון','Upper long screw','M3*40',[[[-9,Y(104),Z(24)],[0,1,0]]],{parent:'fs-cover'});
+P('fs-cover','כיסוי חיישן החוט','FS-cover',{d:[0,1,0],k:68,geo:'doc'},[[U(H(box(-17,24,Y(99),Y(100),Z(15),Z(44)),box(-14,21,Y(103),Y(104),Z(18),Z(41))),box(-17,-15,Y(86.1),Y(99.1),Z(15),Z(44)),box(22,24,Y(86.1),Y(99.1),Z(15),Z(44))).subtract(cyl('y',0,NZ,2.4,0,999,18)),B]]);
+S('fs-cover-screw','בורג כיסוי חיישן','FS-cover screw','M3*10',[[[14,Y(104),Z(36)],[0,1,0]]],{parent:'fs-cover'});
+// ---- hotend fan on the left, print fan below the motor
+ctx(o({step:11}));
+fan('hotend-fan','מאוורר הראש החם','Hotend fan, 40 mm',{d:[-1,0,0],k:70},mat(T(-15.2,Y(15),NZ),RZ(PI/2)),{size:40,th:10,m:'black',mr:'dark'});
+S('hotend-fan-screw','בורג מאוורר','Hotend fan screw','M3*14',[[1,1],[1,-1],[-1,1]].map(([a,b])=>[[-25.2,Y(15)+a*16.4,NZ+b*16.4],[-1,0,0]]),{parent:'hotend-fan'});
+const k=Math.SQRT1_2, FM=new THREE.Matrix4().makeBasis(new THREE.Vector3(0,-k,-k),new THREE.Vector3(0,-k,k),new THREE.Vector3(-1,0,0)).setPosition(16,Y(13),Z(67));
+const fd=(d)=>new THREE.Vector3(...d).transformDirection(FM).toArray();
+blower('print-fan','מאוורר קירור ההדפסה','Print fan, 50 mm blower',{d:fd([0,1,0]),k:80},FM,{R:25,th:15,w:20,out:6,m:'black'});
+P('print-fan-support','תומך מאוורר','Print-fan-support',{d:[0,0,1],k:74,geo:'doc'},[[U(H(box(10,22,Y(36),Y(43),Z(52.1),Z(56)),box(10,22,Y(35),Y(38),Z(76),Z(80))),H(box(10,22,Y(35),Y(38),Z(76),Z(80)),cyl('x',Y(35.5),Z(86),3.6,12,20,18))).subtract(U(cyl('z',16,Y(39.4),1.65,-99,Z(70),10),cyl('x',Y(35.5),Z(86),1.6,0,40,10))),B]]);
+S('print-fan-support-screw','בורג תומך מאוורר','Print-fan-support screw','M3*10',[[[16,Y(39.4),Z(56.6)],[0,0,1]]],{parent:'print-fan-support'});
+nuts('fan-support-nut','M3n','תומך מאוורר','Print-fan-support',[[[16,Y(39.4),Z(48)],[0,0,1]]],{parent:'extruder-cover',d:[0,-1,0],k:21.5});
+const ps=loc(FM,[[[-19.5,15.05,19.5],[0,1,0]],[[19.5,15.05,-21],[0,1,0]]]);
+S('print-fan-screw','בורג מאוורר ההדפסה','Print fan screw','M3*20',loc(FM,[[[-20,16.6,20],[0,1,0]],[[21,16.6,-21],[0,1,0]]]),{parent:'print-fan'});
+nuts('print-fan-nut','M3n','מאוורר ההדפסה','Print fan',loc(FM,[[[-20,-1.5,20],[0,1,0]]]),{parent:'print-fan',d:fd([0,-1,0]),k:79});
+const q=(p)=>loc(FM,[[p,[0,1,0]]])[0][0], bb=(p,r)=>box(p[0]-r,p[0]+r,p[1]-r,p[1]+r,p[2]-r,p[2]+r);
+const sh=H(...[[30,1,-24],[30,14,-24],[30,1,-6],[30,14,-6]].map(p=>bb(q(p),1.6)),box(-13,17,Y(-19),Y(-10),Z(47),Z(50))), shi=H(...[[29,2.6,-22.6],[29,12.6,-22.6],[29,2.6,-7.4],[29,12.6,-7.4]].map(p=>bb(q(p),1)),box(-11.6,15.6,Y(-17.6),Y(-11.6),Z(45),Z(49)));
+P('fan-shroud','תעלת אוויר','Fan-shroud',{d:[0,-1,.6],k:84,geo:'doc'},[[U(sh.subtract(shi),box(-15,-12.6,Y(-19),Y(-9),Z(38),Z(50)),box(16.8,19,Y(-19),Y(-9),Z(38),Z(50))),B]]);
+S('fan-shroud-screw','בורג תעלת אוויר','Fan-shroud screw','M3*20',[[[-11,Y(4),Z(54)],[0,0,1]]].map(()=>[[21,Y(-14),Z(44)],[1,0,0]]),{parent:'fan-shroud'});
+nuts('fan-shroud-nut','M3nS','תעלת אוויר','Fan-shroud',[[[14.4,Y(-14),Z(44)],[1,0,0]]],{parent:'fan-shroud',d:[0,-1,0],k:85});
+// ---- bed probe
+P('pinda','חיישן SuperPINDA','SuperPINDA sensor',{d:[0,-1,0],k:90},[[cyl('y',22,Z(17),4,Y(-22.8),Y(14),24,.3),'steel'],[cyl('y',22,Z(17),3.6,Y(-23.4),Y(-22.82),20),'porange'],[cyl('y',22,Z(17),2,Y(14.02),Y(22),14,.4),'black']]);
+S('pinda-screw','בורג חיישן','SuperPINDA screw','M3*10',[[[22+7.4,Y(6),Z(17)],[1,0,0]]],{parent:'pinda'});
+export const EXT_IN=[0,Y(104),NZ], CABLE_OUT=[CB[0],Y(62),CB[1]];

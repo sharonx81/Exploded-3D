@@ -1,0 +1,15 @@
+{
+ "id": "med1",
+ "brand": "prusa",
+ "name": "Medical One",
+ "sub": "מדפסת שרף לרפואת שיניים",
+ "series": "שרף",
+ "theme": {
+  "c": "#56706d",
+  "e": "#17201f",
+  "a": "#a9e0d4"
+ },
+ "items": 399,
+ "screws": 187,
+ "bytes": 1446969
+}

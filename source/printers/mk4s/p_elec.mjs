@@ -1,0 +1,62 @@
+import { cs,rect,circ,ext,cham,soft,box,rbox,cyl,cone,tube,U,H,grid,gear,path,CrossSection,T,RX,RY,RZ,mat,place } from '../../engine/lib.mjs';
+import { P,S,ctx } from '../../engine/reg.mjs';
+import { pcb,psu,loc,slots } from '../../engine/std.mjs';
+import { PI,ZB,ZF,REAR,FRONT,PT,fy,nuts,NUT,sg,zips,letK } from '../../shared/i3.mjs';
+import { word } from '../../shared/letters.mjs';
+const pz0_=()=>(ZB-96+ZB)/2;
+// ---------------- xBuddy box, on the left behind the frame. Plates parallel to the YZ plane
+ctx({asm:'elec',step:6,src:['frame','up2'],basis:'doc'});
+const x0=-187,x1=-139,y0=fy(44),y1=fy(186),z0=ZB-112,z1=ZB-.05, t=1.2;
+const vents=(x,a,b)=>U([-20,20].flatMap(z=>[...Array(11)].map((_,i)=>rbox(a,b,y0+18+i*10.5,y0+21+i*10.5,(z0+z1)/2+z-14,(z0+z1)/2+z+14,1.4,0,'x'))));
+P('xbuddy-box','קופסת xBuddy','xBuddy box',{d:[0,0,0],k:0},[[box(x0+t,x1,y0,y1,z0,z1).subtract(U(box(x0-1,x1-t,y0+t,y1-t,z0+t,z1-t),box(x0+8,x1-8,y0+16,y0+44,z0-2,z0+3),box(x1-3,x1+3,y0+22,y0+40,ZB-34,ZB-22),box(x1-3,x1+3,y1-34,y1-18,ZB-30,ZB-10),box(x0+10,x1-12,y1-3,y1+3,z0+20,z0+52),box(x0+10,x1-10,y0-3,y0+3,z0+30,z0+80))).add(box(x1-t,x1,fy(5),y0+1,z0+20,z0+92)),'powder'],[U([[y0+8,z0+8],[y0+8,z1-8],[y1-8,z0+8],[y1-8,z1-8]].map(([y,z])=>box(x0+t+.01,x0+13,y-5,y+5,z<ZB-50?z0+t+.01:z1-t-7,z<ZB-50?z0+t+7:z1-t-.01))),'powder']]);
+S('xbuddy-frame-screw','בורג קופסה לשלדה','xBuddy box to frame screw','M3*6',[[-180.1,67.8],[-142.1,67.8],[-180.1,161.8],[-142.1,161.8]].map(([x,y])=>[[x,fy(y),ZF],[0,0,1]]),{parent:'xbuddy-box',head:'pan'});
+S('xbuddy-ext-screw','בורג קופסה לפרופיל','xBuddy box to extrusion screw','M3*10',[-1,1].map(q=>[[x1-t,fy(16.5),(pz0_()+q*26)],[-1,0,0]]),{parent:'xbuddy-box',src:['frame']});
+const bM=mat(T(x1-9,(y0+y1)/2+2,(z0+z1)/2),RZ(PI/2)), bh=[[-62,-46],[62,-46],[-62,46],[62,46],[0,46]];
+P('xbuddy','לוח האם xBuddy','xBuddy mainboard',{d:[-1,0,0],k:10},pcb(134,100,{holes:bh,chips:[[6,6,16,16,1.6],[-24,-24,8,8,1.4],[-24,-8,8,8,1.4],[-24,8,8,8,1.4],[-24,24,8,8,1.4],[34,22,10,8,1.4],[34,-12,7,7,1.2]],conns:[[-48,-26,8,14,7],[-48,-8,8,14,7],[-48,10,8,14,7],[-48,28,8,12,7],[14,-42,14,7,7],[32,-42,14,7,7],[48,-24,8,16,7],[14,40,20,7,7]],blacks:[[52,4,18,16,12],[52,28,18,14,9]],caps:[[-6,-28,5,12],[-6,-14,5,12],[22,-24,4,9]],tall:[[-24,-24,8,8,3]].slice(1),fill:46}),[mat(bM)]);
+P('xbuddy-heatsink','גוף קירור לדרייברים','Driver heatsink',{d:[-1,0,0],k:12,basis:'photo'},[[U(box(-4.4,4.4,3.2,4.4,-32,32),...[0,1,2,3].map(i=>box(-4.2+i*2.5,-3.2+i*2.5,4.3,12,-32,32))),'anod']],[mat(bM,T(-24,0,0))]);
+S('xbuddy-screw','בורג לוח האם','xBuddy board screw','M3*6',loc(bM,bh.map(([x,z])=>[[x,1.6,z],[0,1,0]])),{parent:'xbuddy',head:'pan',m:'zinc'});
+P('xbuddy-standoff','עמודון ללוח האם','Board standoff',{d:[-1,0,0],k:6,basis:'est'},[[tube('x',0,0,3,1.4,x1-8.9,x1-t-.02,10),'steel']],bh.map(([x,z])=>T(0,(y0+y1)/2+2+x,(z0+z1)/2+z)));
+P('xbuddy-cover','מכסה קופסת xBuddy','xBuddy box cover',{d:[-1,0,0],k:30},[[box(x0,x0+t-.02,y0,y1,z0,z1).subtract(vents(0,x0-1,x0+3)),'powder'],[U([-20,20].flatMap(z=>[...Array(11)].map((_,i)=>H(box(x0-2.2,x0-1.2,y0+18+i*10.5,y0+18.6+i*10.5,(z0+z1)/2+z-13,(z0+z1)/2+z+13),box(x0-.01,x0+.3,y0+21.2+i*10.5,y0+22.6+i*10.5,(z0+z1)/2+z-13.4,(z0+z1)/2+z+13.4))))),'powder']]);
+S('xbuddy-cover-screw','בורג מכסה הקופסה','xBuddy box cover screw','M3*6',[[y0+8,z0+8],[y0+8,z1-8],[y1-8,z0+8],[y1-8,z1-8]].map(([y,z])=>[[x0,y,z],[-1,0,0]]),{parent:'xbuddy-cover',head:'pan'});
+P('xbuddy-pad','רפידה לקופסה','Thermal pad 40 x 12 x 2.2',{d:[-1,0,0],k:4,spec:'40x12x2.2 mm'},[[box(x1-t-2.3,x1-t-.05,-6,6,-20,20),'rubber']],[T(0,(y0+y1)/2-22,(z0+z1)/2)]);
+P('xbuddy-pad-s','רפידה קטנה','Pad 12 x 12 x 2.2',{d:[-1,0,0],k:4.2,spec:'12x12x2.2 mm'},[[box(x1-t-2.3,x1-t-.05,-6,6,-6,6),'rubber']],[-1,1].map(s=>T(0,(y0+y1)/2+30,(z0+z1)/2+s*26)));
+// lower cover with the Wi-Fi and NFC module
+P('el-box-cover','כיסוי תחתון לקופסה','Electronics box lower cover',{d:[-1,-.25,0],k:34},[[U(rbox(x0,x0+3,fy(2),y0-.1,z0,z1,3,.6,'x'),box(x0+1,x1+1,fy(2),y0-.1,z0,z0+2.4),box(x0+1,x1,fy(2),fy(4.4),z0,z1-10)).subtract(U(cyl('z',x0+20,fy(24),7,z0-3,z0+4,24))),'pblack']]);
+S('el-box-screw','בורג כיסוי תחתון','Lower cover screw','M3*10',[[fy(12),z0+10],[fy(12),z1-20]].map(([y,z])=>[[x0,y,z],[-1,0,0]]),{parent:'el-box-cover'});
+P('esp-board','מודול Wi-Fi','ESP Wi-Fi module',{d:[-1,0,0],k:32,basis:'doc'},pcb(18,25,{tall:[[0,2,15,17,2.6]],conns:[],blacks:[[0,-9.5,11,4,5]]}),[mat(T(x0+10,fy(24),z1-40),RZ(PI/2))]);
+P('nfc-ant','אנטנת NFC','NFC antenna',{d:[-1,0,0],k:33,basis:'doc'},[[tube('x',fy(23),z0+46,14,10,x0+3.2,x0+3.9,32),'copper']]);
+P('box-cable-clip','תופסן כבל לפרופיל','Extrusion cable clip',{d:[0,-1,0],k:40,basis:'doc',src:['frame']},[[U(box(-3.6,3.6,0,2,-9,9),box(-7,7,-1.8,0,-9,9)),'black']],[T(-122,fy(1.4),-90),T(-85,fy(1.4),0),T(-85,fy(1.4),60),T(-85,fy(1.4),120),T(122,fy(1.4),-110),T(85,fy(1.4),40)]);
+// ---------------- power supply, on the right behind the frame
+ctx({asm:'psu',step:3,src:['frame'],basis:'doc'});
+const px0=139,px1=187,py0=fy(44),py1=fy(252),pz0=ZB-96,pz1=ZB-.05; const pw=pz1-pz0, pl=py1-py0;
+psu('psu','ספק כוח 240 ואט','240 W 24 V power supply (Delta)',{d:[1,0,0],k:1},mat(T(px0,(py0+py1)/2,(pz0+pz1)/2),RZ(-PI/2),RY(PI/2)),{w:pw-.2,d:pl,h:px1-px0-1.3,spec:'M3*6'});
+S('psu-frame-screw','בורג ספק לשלדה, M4','PSU to frame screw, M4','M4*10',[[148.4,88],[148.4,205]].map(([x,y])=>[[x,fy(y),ZF],[0,0,1]]),{parent:'psu',head:'pan'});
+S('psu-frame-screw3','בורג ספק לפרופיל, M3','PSU to extrusion screw, M3','M3*10',[-1,1].map(s=>[[px0+2,fy(16.5),(pz0+pz1)/2+s*26],[1,0,0]]),{parent:'psu-bottom'});
+nuts('psu-ext-nut','M3nE','פרופיל קצר','Short extrusion',[...[-1,1].map(s=>[[135.2,fy(16.5),(pz0+pz1)/2+s*26],[1,0,0]]),...[-1,1].map(s=>[[-135.2,fy(16.5),(pz0+pz1)/2+s*26],[-1,0,0]])],{parent:'psu',d:[0,-1,0],k:3});
+P('psu-bottom','כיסוי ספק כוח','PSU cover',{d:[0,-1,0],k:20},[[box(px0,px1+2,fy(2),py0-.1,pz0-2,pz1).add(box(px1+.1,px1+2,py0-1,py0+14,pz0-2,pz1)).subtract(U(box(px0+2,px1,fy(4),py0+1,pz0,pz1-2.2),box(px0+12,px0+34,fy(10),fy(30),pz0-5,pz0+3))),'pblack']]);
+S('psu-bottom-screw','בורג כיסוי ספק','PSU cover screw','M3*10',[-1,1].map(s=>[[px1+2,py0+8,(pz0+pz1)/2+s*38],[1,0,0]]),{parent:'psu-bottom'});
+P('power-inlet','שקע חשמל ומפסק','Mains inlet with switch',{d:[0,0,-1],k:24,basis:'photo'},[[box(px0+12.2,px0+33.8,fy(10.2),fy(29.8),pz0-3,pz0+18).subtract(U(box(px0+15,px0+31,fy(12.4),fy(20.6),pz0-6,pz0+8))),'black'],[U(...[-5,0,5].map(d=>box(px0+22.2+d,px0+23.8+d,fy(15),fy(18.4),pz0-1,pz0+7.9))),'zinc'],[box(px0+16,px0+30,fy(22.2),fy(27.6),pz0-4.6,pz0-3.01),'red']]);
+P('psu-lug','נעל כבל 6-32','Terminal screw 6-32 for the power cables',{d:[0,-1,0],k:22,basis:'doc'},[[U(box(-3.6,3.6,-1,0,-4,4),cyl('y',0,0,2.6,-3,-1,12)),'copper']],[T(px0+16,py0-1,pz0+40),T(px0+28,py0-1,pz0+40)]);
+P('power-panic','לוח Power Panic','Power panic cable board',{d:[0,-1,0],k:23,basis:'doc'},pcb(20,16,{chips:[[0,2,5,5,1]],conns:[[0,-4,8,5,5]]}),[T(px0+24,fy(12),pz0+68)]);
+// ---------------- xLCD
+ctx({asm:'lcd',step:14,src:['lcd'],basis:'doc'});
+const LM=mat(T(0,fy(19),FRONT+PT+30),RX(PI/4)); // local: x right, y out of the screen, z down the slope
+const lw=74, a0=-35,a1=35; const at=[LM];
+const outer=soft('y',rect(-lw,lw,a0,a1,4),-11,12,.6,3), inner=box(-lw+2,lw-2,-20,9.8,a0+2,a1-2);
+const scrW=rect(-52,24,-25,20), usb=box(lw-3,lw+3,-4,4,-22,-6);
+P('lcd-cover','כיסוי המסך','xLCD cover',{d:[0,.7,.7],k:10},[[outer.subtract(U(inner,ext('y',scrW,0,20),cyl('y',48,-2,8,0,20,28),rbox(41,57,0,20,18,27,1,0),box(lw-3,lw+4,-5,2,-24,-8))),'pblack']],at);
+P('lcd-name','שם הדגם','Model name',{d:[0,.7,.7],k:12,basis:'photo'},[[ext('y',CrossSection.union([word('M',8,1.5),letK(8,1.5).translate([8.2,0]),word('4S',8,1.5).translate([15,0])]).rotate(90).translate([-59,-14]).scale([1,-1]).translate([0,-4]),12.01,12.4),'porange']],at);
+P('lcd-panel','תצוגה צבעונית','3.5 inch colour touchscreen',{d:[0,.7,.7],k:6},[[box(-53,25,4.6,8.6,-27.5,22),'black'],[box(-51,23,8.61,9.3,-24,19),'glass'],[U(...[0,1,2].flatMap(i=>[0,1].map(j=>rbox(-41+i*22,-28+i*22,9.31,9.5,-16+j*17,-4+j*17,2,0)))),'uigrey'],[U(...[0,1,2].flatMap(i=>[0,1].map(j=>cyl('y',-34.5+i*22,-10+j*17,3.4,9.51,9.7,14)))),'porange']],at);
+P('lcd-board','לוח המסך xLCD','xLCD board',{d:[0,-.7,-.7],k:4},pcb(136,62,{holes:[[-62,-26],[62,-26],[-62,26],[62,26]],chips:[[-30,6,10,10,1.2],[10,10,7,7,1.2]],blacks:[[62,-14,12,14,7]],fill:24,m:'pcb'}),[mat(LM,T(0,-2,0))]);
+P('lcd-encoder','מקודד סיבובי','Rotary encoder',{d:[0,.7,.7],k:5,basis:'photo'},[[U(box(42,54,-.3,6,-8,4),cyl('y',48,-2,3.4,5.9,15,14)),'zinc']],at);
+P('lcd-knob','כפתור מסתובב','Knob',{d:[0,.7,.7],k:16},[[gear('y',48,-2,7.2,24,12.6,22,0,.5).subtract(cyl('y',48,-2,3.4,10,18,14)),'black']],at);
+P('lcd-reset','לחצן איפוס','Reset button',{d:[0,.7,.7],k:14,basis:'photo'},[[rbox(41.6,56.4,7,12.8,18.6,26.4,1,.4),'red']],at);
+P('lcd-usb','שקע USB','USB port',{d:[1,0,0],k:7,basis:'photo'},[[box(lw-14,lw-.6,-4.5,1.6,-23,-9).subtract(box(lw-10,lw+3,-3.4,.4,-22,-10)),'zinc']],at);
+S('lcd-screw','בורג לוח המסך','xLCD board screw','M3*8',loc(LM,[[-62,-26],[62,-26],[-62,26],[62,26]].map(([x,z])=>[[x,-2,z],[0,-1,0]])),{parent:'lcd-board',head:'pan'});
+const supp=(s)=>{ const X=s*60, zf=FRONT+PT; const g=ext('x',cs([[zf+.05,fy(11)],[zf+10,fy(11)],[zf+47,fy(-3)],[zf+49,fy(1)],[zf+17,fy(33)],[zf+.05,fy(33)]]),X-6,X+6).subtract(ext('x',cs([[zf+8,fy(16)],[zf+30,fy(8)],[zf+15,fy(25)],[zf+8,fy(26)]]),X-9,X+9)); return g; };
+const LI=LM.clone().invert(); const under=box(-99,99,-60,-13,-99,99).transform([...LM.elements]);
+P('lcd-support-l','תמיכת מסך שמאלית','xLCD support, left',{d:[0,-.4,-1],k:20},[[supp(-1).intersect(under),'pblack']]);
+P('lcd-support-r','תמיכת מסך ימנית','xLCD support, right',{d:[0,-.4,-1],k:20},[[supp(1).intersect(under),'pblack']]);
+S('lcd-support-screw','בורג תמיכת מסך','xLCD support to plate screw','M3*10',sg.flatMap(s=>[16.2,27.2].map(y=>[[s*60,fy(y),FRONT-.02],[0,0,-1]])),{parent:'lcd-support-l'});
+nuts('lcd-nut','M3nS','תמיכת מסך','xLCD support',sg.flatMap(s=>[16.2,27.2].map(y=>[[s*60,fy(y),FRONT+PT+2.6],[0,0,1]])),{parent:'lcd-support-l',d:[0,1,0],k:22});
+P('pe-faston','מחבר הארקה','PE faston',{d:[0,-1,0],k:24},[[U(box(-3.2,3.2,-.4,.4,0,9),tube('y',0,-4,4,1.6,-.4,.4,14)),'copper']],[mat(LM,T(-50,-6,-22))]);

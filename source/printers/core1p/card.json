@@ -1,0 +1,15 @@
+{
+ "id": "core1p",
+ "brand": "prusa",
+ "name": "CORE One+",
+ "sub": "דור 2",
+ "series": "CORE One",
+ "theme": {
+  "c": "#4e5b57",
+  "e": "#151b19",
+  "a": "#ffb07a"
+ },
+ "items": 791,
+ "screws": 322,
+ "bytes": 2748187
+}

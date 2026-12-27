@@ -1,0 +1,15 @@
+{
+ "id": "p3c",
+ "brand": "bambu",
+ "name": "P3C",
+ "sub": "Combo עם AMS 3P",
+ "series": "P",
+ "theme": {
+  "c": "#6d5566",
+  "e": "#211821",
+  "a": "#f0a8cf"
+ },
+ "items": 1105,
+ "screws": 501,
+ "bytes": 3423909
+}

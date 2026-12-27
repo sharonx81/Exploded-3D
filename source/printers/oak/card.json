@@ -1,0 +1,15 @@
+{
+ "id": "oak",
+ "brand": "prusa",
+ "name": "Signature Oak",
+ "sub": "גוף אלון מלא, 250 יחידות",
+ "series": "CORE One",
+ "theme": {
+  "c": "#5a6455",
+  "e": "#191d17",
+  "a": "#e9c08d"
+ },
+ "items": 855,
+ "screws": 382,
+ "bytes": 3183903
+}

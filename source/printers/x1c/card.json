@@ -1,0 +1,15 @@
+{
+ "id": "x1c",
+ "brand": "bambu",
+ "name": "X1 Carbon",
+ "sub": "Combo עם AMS",
+ "series": "X",
+ "theme": {
+  "c": "#6f605a",
+  "e": "#201a18",
+  "a": "#f0a37e"
+ },
+ "items": 789,
+ "screws": 310,
+ "bytes": 2924859
+}

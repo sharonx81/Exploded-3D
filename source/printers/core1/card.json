@@ -1,0 +1,15 @@
+{
+ "id": "core1",
+ "brand": "prusa",
+ "name": "CORE One",
+ "sub": "עם MMU3",
+ "series": "CORE One",
+ "theme": {
+  "c": "#58606f",
+  "e": "#181b22",
+  "a": "#ffa877"
+ },
+ "items": 1067,
+ "screws": 419,
+ "bytes": 3593458
+}

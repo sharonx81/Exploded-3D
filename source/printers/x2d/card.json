@@ -1,0 +1,15 @@
+{
+ "id": "x2d",
+ "brand": "bambu",
+ "name": "X2D",
+ "sub": "Combo עם AMS 2 Pro",
+ "series": "X",
+ "theme": {
+  "c": "#5b5570",
+  "e": "#1b1924",
+  "a": "#c3b1f2"
+ },
+ "items": 1133,
+ "screws": 410,
+ "bytes": 4137124
+}

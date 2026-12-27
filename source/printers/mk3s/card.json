@@ -1,0 +1,15 @@
+{
+ "id": "mk3s",
+ "brand": "prusa",
+ "name": "MK3S+",
+ "sub": "i3, דור 3",
+ "series": "i3",
+ "theme": {
+  "c": "#46525c",
+  "e": "#14191d",
+  "a": "#ff9b62"
+ },
+ "items": 511,
+ "screws": 183,
+ "bytes": 1811220
+}

@@ -1,0 +1,15 @@
+{
+ "id": "xlp",
+ "brand": "prusa",
+ "name": "XL+",
+ "sub": "חמישה ראשים ומארז",
+ "series": "XL",
+ "theme": {
+  "c": "#4d5872",
+  "e": "#161a24",
+  "a": "#ffae8a"
+ },
+ "items": 1683,
+ "screws": 619,
+ "bytes": 3614050
+}

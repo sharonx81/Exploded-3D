@@ -1,0 +1,15 @@
+{
+ "id": "x1",
+ "brand": "bambu",
+ "name": "X1",
+ "sub": "Combo עם AMS",
+ "series": "X",
+ "theme": {
+  "c": "#786a72",
+  "e": "#221c20",
+  "a": "#f2a7a0"
+ },
+ "items": 792,
+ "screws": 325,
+ "bytes": 2900630
+}

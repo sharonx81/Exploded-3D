@@ -1,0 +1,15 @@
+{
+ "id": "h3c",
+ "brand": "bambu",
+ "name": "H3C",
+ "sub": "מחליף כלים · AMS 3H",
+ "series": "H",
+ "theme": {
+  "c": "#586a58",
+  "e": "#182019",
+  "a": "#b5e3b0"
+ },
+ "items": 1268,
+ "screws": 456,
+ "bytes": 3750660
+}

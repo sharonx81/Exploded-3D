@@ -1,0 +1,15 @@
+{
+ "id": "mini",
+ "brand": "prusa",
+ "name": "MINI+",
+ "sub": "קומפקטית, זרוע אחת",
+ "series": "MINI",
+ "theme": {
+  "c": "#5f6f63",
+  "e": "#1a201c",
+  "a": "#f7b58a"
+ },
+ "items": 387,
+ "screws": 136,
+ "bytes": 1667472
+}

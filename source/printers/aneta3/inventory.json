@@ -1,0 +1,5179 @@
+{
+ "about_he": "מצאי החלקים של Anet Anet A3. doc = שם החלק מופיע במקור כתוב, photo = נראה בתמונה רשמית, est = הערכה הנדסית. הצורות והמידות בדגם הן הערכה, מלבד מידות הברגים שמסומנות doc וחלקים שבהם geometry_basis הוא doc: מידותיהם נלקחו משרטוט או מקובץ שהיצרן פרסם.",
+ "summary": {
+  "items": 442,
+  "geometry_documented": 0,
+  "part_types": 218,
+  "screws": 172,
+  "screw_types": 20,
+  "by_basis": {
+   "doc": 89,
+   "photo": 222,
+   "est": 131
+  },
+  "screws_size_documented": 0
+ },
+ "parts": [
+  {
+   "id": "front-panel",
+   "name_he": "לוח קדמי",
+   "name_en": "Front panel",
+   "assembly": "frame",
+   "assembly_he": "שלד",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ],
+   "note_he": "לוח אלומיניום-פלסטיק: ליבה עם ציפוי שחור משני הצדדים"
+  },
+  {
+   "id": "front-name",
+   "name_he": "שם היצרן על הלוח",
+   "name_en": "Maker name on the panel",
+   "assembly": "frame",
+   "assembly_he": "שלד",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ],
+   "note_he": "אותיות פשוטות במקום הלוגו המקורי"
+  },
+  {
+   "id": "rear-panel",
+   "name_he": "לוח אחורי",
+   "name_en": "Rear panel",
+   "assembly": "frame",
+   "assembly_he": "שלד",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "side-right",
+   "name_he": "לוח ימני",
+   "name_en": "Right panel",
+   "assembly": "frame",
+   "assembly_he": "שלד",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "side-left",
+   "name_he": "לוח שמאלי",
+   "name_en": "Left panel",
+   "assembly": "frame",
+   "assembly_he": "שלד",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "top-panel",
+   "name_he": "לוח עליון",
+   "name_en": "Top panel",
+   "assembly": "frame",
+   "assembly_he": "שלד",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "deck",
+   "name_he": "רצפת תא ההדפסה",
+   "name_en": "Deck",
+   "assembly": "frame",
+   "assembly_he": "שלד",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "wall-screw",
+   "name_he": "בורג פינה",
+   "name_en": "Corner screw",
+   "assembly": "frame",
+   "assembly_he": "שלד",
+   "assembly_step": 4,
+   "quantity": 12,
+   "type": "screw",
+   "screw_size": "M3*16",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "deck-screw",
+   "name_he": "בורג רצפה",
+   "name_en": "Deck screw",
+   "assembly": "frame",
+   "assembly_he": "שלד",
+   "assembly_step": 4,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*16",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "deck-front-screw",
+   "name_he": "בורג רצפה קדמי",
+   "name_en": "Front deck screw",
+   "assembly": "frame",
+   "assembly_he": "שלד",
+   "assembly_step": 12,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*16",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "top-screw",
+   "name_he": "בורג לוח עליון",
+   "name_en": "Top panel screw",
+   "assembly": "frame",
+   "assembly_he": "שלד",
+   "assembly_step": 14,
+   "quantity": 6,
+   "type": "screw",
+   "screw_size": "M3*16",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "wall-insert",
+   "name_he": "תותב הברגה",
+   "name_en": "Threaded insert",
+   "assembly": "frame",
+   "assembly_he": "שלד",
+   "assembly_step": 4,
+   "quantity": 24,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ],
+   "note_he": "הברגים נתפסים בתוך עובי הלוחות, האופן המדויק לא נראה בתמונות"
+  },
+  {
+   "id": "z-motor-front",
+   "name_he": "מנוע Z",
+   "name_en": "Z motor",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "z-motor-stator",
+   "name_he": "מנוע Z: סטטור",
+   "name_en": "Z motor stator",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-rotor",
+   "name_he": "מנוע Z: רוטור",
+   "name_en": "Z motor rotor",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-shaft",
+   "name_he": "מנוע Z: ציר",
+   "name_en": "Z motor shaft",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-bearing",
+   "name_he": "מנוע Z: מסב",
+   "name_en": "Z motor bearing",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 1,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-rear",
+   "name_he": "מנוע Z: מכסה אחורי",
+   "name_en": "Z motor rear cap",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-through",
+   "name_he": "מנוע Z: בורג ארוך",
+   "name_en": "Z motor through screw",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 1,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*35",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-screw",
+   "name_he": "בורג מנוע Z",
+   "name_en": "Z motor screw",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 1,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "z-screw",
+   "name_he": "בורג הנעה Z",
+   "name_en": "Z lead screw",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ],
+   "note_he": "בתמונות הבורג יוצא ישירות מהמנוע, בלי מצמד גלוי"
+  },
+  {
+   "id": "z-rod",
+   "name_he": "מוט החלקה Z",
+   "name_en": "Z smooth rod",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "z-top-plate",
+   "name_he": "לוחית עליונה של ציר Z",
+   "name_en": "Z top plate",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "z-plate-insert",
+   "name_he": "תותב לוחית Z",
+   "name_en": "Z plate insert",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 2,
+   "quantity": 3,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "z-plate-screw",
+   "name_he": "בורג לוחית Z",
+   "name_en": "Z plate screw",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 2,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*16",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "z-cap-top",
+   "name_he": "מכסה מוט עליון",
+   "name_en": "Upper rod cap",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "z-cap-bottom",
+   "name_he": "מכסה מוט תחתון",
+   "name_en": "Lower rod cap",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "z-cap-screw",
+   "name_he": "בורג מכסה מוט",
+   "name_en": "Rod cap screw",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "z-cap-screw-b",
+   "name_he": "בורג מכסה תחתון",
+   "name_en": "Lower rod cap screw",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "z-sensor",
+   "name_he": "חיישן סוף מהלך אופטי Z",
+   "name_en": "Optical Z end stop",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ],
+   "note_he": "הסקירות מציינות חיישן אופטי, מקומו נקבע לפי החריצים בגב"
+  },
+  {
+   "id": "z-sensor-spacer",
+   "name_he": "מרווח החיישן",
+   "name_en": "Sensor spacer",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "z-sensor-screw",
+   "name_he": "בורג החיישן",
+   "name_en": "Sensor screw",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*16",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "bed-bar",
+   "name_he": "קורת הרמה",
+   "name_en": "Lift bar",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "z-bearing",
+   "name_he": "מסב לינארי Z",
+   "name_en": "Z linear bearing",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "part",
+   "spec": "LM8LUU",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "z-bearing-balls",
+   "name_he": "כדוריות המסב",
+   "name_en": "Bearing balls",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "z-bearing-block",
+   "name_he": "תושבת מסב לבנה",
+   "name_en": "White bearing block",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "z-bearing-plate",
+   "name_he": "לוחית תושבת",
+   "name_en": "Bearing block plate",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "z-bearing-screw",
+   "name_he": "בורג תושבת המסב",
+   "name_en": "Bearing block screw",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 3,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*35",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "z-bearing-nut",
+   "name_he": "אום תושבת המסב",
+   "name_en": "Bearing block nut",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 3,
+   "quantity": 8,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "z-nut",
+   "name_he": "אום פליז Z",
+   "name_en": "Z brass nut",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "z-nut-screw",
+   "name_he": "בורג אום הפליז",
+   "name_en": "Brass nut screw",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 3,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "bed-arm",
+   "name_he": "זרוע המשטח",
+   "name_en": "Bed arm",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "bed-arm-screw",
+   "name_he": "בורג זרוע",
+   "name_en": "Arm screw",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 3,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M5*20",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "z-flag",
+   "name_he": "לשונית החיישן האופטי",
+   "name_en": "End stop flag",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "z-flag-screw",
+   "name_he": "בורג הלשונית",
+   "name_en": "Flag screw",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "bed-plate",
+   "name_he": "משטח חימום",
+   "name_en": "Hotbed",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "bed-heater",
+   "name_he": "מעגל החימום",
+   "name_en": "Heater circuit",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "bed-tape",
+   "name_he": "נייר ההדבקה",
+   "name_en": "Masking sheet",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "bed-label",
+   "name_he": "מדבקת אזהרה",
+   "name_en": "Warning sticker",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "bed-screw",
+   "name_he": "בורג פילוס",
+   "name_en": "Levelling screw",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 13,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*45",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "bed-spring",
+   "name_he": "קפיץ פילוס",
+   "name_en": "Levelling spring",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 13,
+   "quantity": 4,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "bed-nut",
+   "name_he": "אום פילוס",
+   "name_en": "Levelling nut",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 13,
+   "quantity": 4,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "bed-plug",
+   "name_he": "מחבר כבל המשטח",
+   "name_en": "Bed cable plug",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "bed-sensor",
+   "name_he": "חיישן חום של המשטח",
+   "name_en": "Bed thermistor",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך Anet A3, עותק PDF",
+     "url": "https://www.plexishop.it/pdf/ANET%20A3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bed-led",
+   "name_he": "נורית המשטח",
+   "name_en": "Bed indicator LED",
+   "assembly": "bed",
+   "assembly_he": "משטח ההדפסה",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "y-rod",
+   "name_he": "מוט החלקה Y",
+   "name_en": "Y smooth rod",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ],
+   "note_he": "קצות המוטות נראים דרך הלוח הקדמי והאחורי"
+  },
+  {
+   "id": "y-shaft",
+   "name_he": "ציר רוחבי מסתובב",
+   "name_en": "Cross shaft",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-shaft-bearing",
+   "name_he": "מסב הציר",
+   "name_en": "Shaft bearing",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "spec": "688",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-shaft-bearing-l",
+   "name_he": "מסב הציר, צד שמאל",
+   "name_en": "Shaft bearing, left",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "spec": "688",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-pulley",
+   "name_he": "גלגל שיניים של רצועת Y",
+   "name_en": "Y belt pulley",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-pulley-l",
+   "name_he": "גלגל שיניים של רצועת Y, שמאל",
+   "name_en": "Y belt pulley, left",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-pulley-screw",
+   "name_he": "בורג עיגון",
+   "name_en": "Pulley set screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M4*4",
+   "basis": "doc",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך Anet A3, עותק PDF",
+     "url": "https://www.plexishop.it/pdf/ANET%20A3.pdf"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-belt",
+   "name_he": "רצועת Y",
+   "name_en": "Y belt",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך Anet A3, עותק PDF",
+     "url": "https://www.plexishop.it/pdf/ANET%20A3.pdf"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ],
+   "note_he": "רוחב 6 מ\"מ, הערכה"
+  },
+  {
+   "id": "y-collar",
+   "name_he": "טבעת עצירה",
+   "name_en": "Shaft collar",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 4,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-collar-screw",
+   "name_he": "בורג טבעת",
+   "name_en": "Collar set screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-front",
+   "name_he": "מנוע Y",
+   "name_en": "Y motor",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "y-motor-stator",
+   "name_he": "מנוע Y: סטטור",
+   "name_en": "Y motor stator",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-rotor",
+   "name_he": "מנוע Y: רוטור",
+   "name_en": "Y motor rotor",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-shaft",
+   "name_he": "מנוע Y: ציר",
+   "name_en": "Y motor shaft",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-bearing",
+   "name_he": "מנוע Y: מסב",
+   "name_en": "Y motor bearing",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-rear",
+   "name_he": "מנוע Y: מכסה אחורי",
+   "name_en": "Y motor rear cap",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-through",
+   "name_he": "מנוע Y: בורג ארוך",
+   "name_en": "Y motor through screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*35",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-pulley",
+   "name_he": "מנוע Y: גלגל שיניים לרצועה",
+   "name_en": "Y motor pulley",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-drive-belt",
+   "name_he": "רצועת ההנעה הקצרה",
+   "name_en": "Drive belt",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-drive-pulley",
+   "name_he": "גלגל מונע",
+   "name_en": "Driven pulley",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-drive-screw",
+   "name_he": "בורג עיגון",
+   "name_en": "Driven pulley set screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M4*4",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-bracket",
+   "name_he": "תושבת מנוע Y",
+   "name_en": "Y motor bracket",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-screw",
+   "name_he": "בורג מנוע Y",
+   "name_en": "Y motor screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-bracket-screw",
+   "name_he": "בורג מתיחת התושבת",
+   "name_en": "Bracket tension screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M4*14",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ],
+   "note_he": "עובר בחריץ אנכי בגב, וכך מותחים את הרצועה"
+  },
+  {
+   "id": "y-bracket-nut",
+   "name_he": "אום התושבת",
+   "name_en": "Bracket nut",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-switch",
+   "name_he": "מפסק גבול Y",
+   "name_en": "Y limit switch",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "x-block-right",
+   "name_he": "בלוק ימני נע",
+   "name_en": "Right moving block",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "x-block-left",
+   "name_he": "בלוק שמאלי נע",
+   "name_en": "Left moving block",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "y-bearing",
+   "name_he": "מסב לינארי Y",
+   "name_en": "Y linear bearing",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "spec": "LM8UU",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "y-bearing-rear",
+   "name_he": "מסב לינארי Y אחורי",
+   "name_en": "Rear Y linear bearing",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "spec": "LM8UU",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "y-bearing-balls",
+   "name_he": "כדוריות המסב",
+   "name_en": "Bearing balls",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "y-bearing-balls-rear",
+   "name_he": "כדוריות המסב האחורי",
+   "name_en": "Rear bearing balls",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "y-bearing-screw",
+   "name_he": "בורג נעילת מסב",
+   "name_en": "Bearing lock screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 6,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "x-rod-screw",
+   "name_he": "בורג נעילת מוט X",
+   "name_en": "X rod lock screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 6,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M4*8",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "y-belt-clamp",
+   "name_he": "מהדק רצועת Y",
+   "name_en": "Y belt clamp",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 6,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "y-belt-clamp-screw",
+   "name_he": "בורג מהדק הרצועה",
+   "name_en": "Belt clamp screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 6,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "x-rod",
+   "name_he": "מוט החלקה X",
+   "name_en": "X smooth rod",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-plate",
+   "name_he": "לוחית מנוע X",
+   "name_en": "X motor plate",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-front",
+   "name_he": "מנוע X",
+   "name_en": "X motor",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "x-motor-stator",
+   "name_he": "מנוע X: סטטור",
+   "name_en": "X motor stator",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-rotor",
+   "name_he": "מנוע X: רוטור",
+   "name_en": "X motor rotor",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-shaft",
+   "name_he": "מנוע X: ציר",
+   "name_en": "X motor shaft",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-bearing",
+   "name_he": "מנוע X: מסב",
+   "name_en": "X motor bearing",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-rear",
+   "name_he": "מנוע X: מכסה אחורי",
+   "name_en": "X motor rear cap",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-through",
+   "name_he": "מנוע X: בורג ארוך",
+   "name_en": "X motor through screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 7,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*33",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-pulley",
+   "name_he": "מנוע X: גלגל שיניים לרצועה",
+   "name_en": "X motor pulley",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-screw",
+   "name_he": "בורג מנוע X",
+   "name_en": "X motor screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 7,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "x-belt",
+   "name_he": "רצועת X",
+   "name_en": "X belt",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "x-idler",
+   "name_he": "גלגלת מתיחה X",
+   "name_en": "X idler",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "x-idler-fork",
+   "name_he": "מזלג הגלגלת",
+   "name_en": "Idler fork",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "x-idler-screw",
+   "name_he": "ציר הגלגלת",
+   "name_en": "Idler axle screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "x-fork-screw",
+   "name_he": "בורג המזלג",
+   "name_en": "Idler fork screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "carriage",
+   "name_he": "גוף העגלה",
+   "name_en": "Carriage (bend part)",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-bearing",
+   "name_he": "מסב לינארי X",
+   "name_en": "X linear bearing",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "part",
+   "spec": "LM8UU",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-bearing-2",
+   "name_he": "מסב לינארי X, שני",
+   "name_en": "X linear bearing, second",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "spec": "LM8UU",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-bearing-balls",
+   "name_he": "כדוריות המסב",
+   "name_en": "Bearing balls",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-bearing-balls-2",
+   "name_he": "כדוריות המסב השני",
+   "name_en": "Second bearing balls",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-bearing-screw",
+   "name_he": "בורג נעילת מסב",
+   "name_en": "Bearing lock screw",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 8,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-belt-clamp",
+   "name_he": "מהדק רצועת X",
+   "name_en": "X belt clamp",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-belt-clamp-screw",
+   "name_he": "בורג מהדק",
+   "name_en": "X belt clamp screw",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-switch-seat",
+   "name_he": "תושבת מפסק גבול",
+   "name_en": "Limit switch seat",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-switch",
+   "name_he": "מפסק גבול X",
+   "name_en": "X limit switch",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-switch-screw",
+   "name_he": "בורג מפסק",
+   "name_en": "Switch screw",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M2*10",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "x-switch-seat-screw",
+   "name_he": "בורג תושבת המפסק",
+   "name_en": "Switch seat screw",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-front",
+   "name_he": "מנוע האקסטרודר",
+   "name_en": "Extruder motor",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "e-motor-stator",
+   "name_he": "מנוע האקסטרודר: סטטור",
+   "name_en": "Extruder motor stator",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-rotor",
+   "name_he": "מנוע האקסטרודר: רוטור",
+   "name_en": "Extruder motor rotor",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-shaft",
+   "name_he": "מנוע האקסטרודר: ציר",
+   "name_en": "Extruder motor shaft",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-bearing",
+   "name_he": "מנוע האקסטרודר: מסב",
+   "name_en": "Extruder motor bearing",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-rear",
+   "name_he": "מנוע האקסטרודר: מכסה אחורי",
+   "name_en": "Extruder motor rear cap",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-through",
+   "name_he": "מנוע האקסטרודר: בורג ארוך",
+   "name_en": "Extruder motor through screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*35",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-seat",
+   "name_he": "תושבת האקסטרודר",
+   "name_en": "Extruder seat",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-gear",
+   "name_he": "גלגל פליז מזין",
+   "name_en": "Brass wheel",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-gear-screw",
+   "name_he": "בורג עיגון גלגל הפליז",
+   "name_en": "Brass wheel set screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*3",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-lever",
+   "name_he": "זרוע הלחץ",
+   "name_en": "Pressure arm (briquetting)",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-bearing",
+   "name_he": "מסב U",
+   "name_en": "U bearing",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-bearing-screw",
+   "name_he": "בורג המסב",
+   "name_en": "Bearing screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-lever-screw",
+   "name_he": "בורג ציר הזרוע",
+   "name_en": "Arm pivot screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*16",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-seat-screw",
+   "name_he": "בורג התושבת",
+   "name_en": "Seat screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*16",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-seat-screw-2",
+   "name_he": "בורג פיליפס בתושבת",
+   "name_en": "Seat countersunk screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*16",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-spring",
+   "name_he": "קפיץ הלחץ",
+   "name_en": "Pressure spring",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-tension-screw",
+   "name_he": "בורג כוונון הלחץ",
+   "name_en": "Pressure adjusting screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*30",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "throat",
+   "name_he": "צוואר החימום",
+   "name_en": "Throat",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "מדריך Anet A3, עותק PDF",
+     "url": "https://www.plexishop.it/pdf/ANET%20A3.pdf"
+    }
+   ],
+   "note_he": "מבריג M6 עם צינורית PTFE בפנים"
+  },
+  {
+   "id": "heat-block",
+   "name_he": "בלוק חימום",
+   "name_en": "Heating block",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "מדריך Anet A3, עותק PDF",
+     "url": "https://www.plexishop.it/pdf/ANET%20A3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "nozzle",
+   "name_he": "נחיר 0.4",
+   "name_en": "Nozzle 0.4 mm",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "מדריך Anet A3, עותק PDF",
+     "url": "https://www.plexishop.it/pdf/ANET%20A3.pdf"
+    }
+   ],
+   "note_he": "קצה הנחיר, פתח 0.4 מ\"מ"
+  },
+  {
+   "id": "heater",
+   "name_he": "גוף חימום",
+   "name_en": "Heating pipe",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "מדריך Anet A3, עותק PDF",
+     "url": "https://www.plexishop.it/pdf/ANET%20A3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "thermistor",
+   "name_he": "חיישן חום",
+   "name_en": "Thermistor",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "מדריך Anet A3, עותק PDF",
+     "url": "https://www.plexishop.it/pdf/ANET%20A3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "heater-screw",
+   "name_he": "בורג גוף החימום",
+   "name_en": "Heater set screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "מדריך Anet A3, עותק PDF",
+     "url": "https://www.plexishop.it/pdf/ANET%20A3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "thermistor-screw",
+   "name_he": "בורג חיישן החום",
+   "name_en": "Thermistor screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "מדריך Anet A3, עותק PDF",
+     "url": "https://www.plexishop.it/pdf/ANET%20A3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "e-sink",
+   "name_he": "צלעות קירור",
+   "name_en": "Heat sink",
+   "assembly": "fans",
+   "assembly_he": "קירור",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-fan",
+   "name_he": "מאוורר האקסטרודר",
+   "name_en": "Extruder fan",
+   "assembly": "fans",
+   "assembly_he": "קירור",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-fan-rotor",
+   "name_he": "מאוורר האקסטרודר: להבים",
+   "name_en": "Extruder fan rotor",
+   "assembly": "fans",
+   "assembly_he": "קירור",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "e-fan-motor",
+   "name_he": "מאוורר האקסטרודר: מנוע",
+   "name_en": "Extruder fan motor",
+   "assembly": "fans",
+   "assembly_he": "קירור",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "fan-guard",
+   "name_he": "רשת המאוורר",
+   "name_en": "Fan cover",
+   "assembly": "fans",
+   "assembly_he": "קירור",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "fan-screw",
+   "name_he": "בורג המאוורר",
+   "name_en": "Fan screw",
+   "assembly": "fans",
+   "assembly_he": "קירור",
+   "assembly_step": 10,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "blower-seat",
+   "name_he": "תושבת המפוח",
+   "name_en": "Blower seat",
+   "assembly": "fans",
+   "assembly_he": "קירור",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "blower-seat-screw",
+   "name_he": "בורג התושבת",
+   "name_en": "Blower seat screw",
+   "assembly": "fans",
+   "assembly_he": "קירור",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "part-blower",
+   "name_he": "מפוח קירור החלק",
+   "name_en": "Part cooling blower",
+   "assembly": "fans",
+   "assembly_he": "קירור",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "part-blower-lid",
+   "name_he": "מפוח קירור החלק: מכסה",
+   "name_en": "Part cooling blower lid",
+   "assembly": "fans",
+   "assembly_he": "קירור",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "part-blower-rotor",
+   "name_he": "מפוח קירור החלק: מאיץ",
+   "name_en": "Part cooling blower impeller",
+   "assembly": "fans",
+   "assembly_he": "קירור",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "part-blower-motor",
+   "name_he": "מפוח קירור החלק: מנוע",
+   "name_en": "Part cooling blower motor",
+   "assembly": "fans",
+   "assembly_he": "קירור",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "blower-screw",
+   "name_he": "בורג המפוח",
+   "name_en": "Blower screw",
+   "assembly": "fans",
+   "assembly_he": "קירור",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M4*20",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "blower-ear",
+   "name_he": "אוזן המפוח",
+   "name_en": "Blower mounting ear",
+   "assembly": "fans",
+   "assembly_he": "קירור",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "wind-mouth",
+   "name_he": "פיית האוויר",
+   "name_en": "Wind mouth",
+   "assembly": "fans",
+   "assembly_he": "קירור",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "main-board",
+   "name_he": "לוח האם Anet V1.0",
+   "name_en": "Anet V1.0 mainboard",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "driver",
+   "name_he": "שבב הנעת מנוע",
+   "name_en": "Stepper driver chip",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 5,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "driver-sink",
+   "name_he": "צלעות קירור לבנות",
+   "name_en": "White driver heat sink",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 5,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "usb-port",
+   "name_he": "שקע USB",
+   "name_en": "USB socket",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "sd-slot",
+   "name_he": "חריץ כרטיס זיכרון",
+   "name_en": "SD card slot",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "power-terminal",
+   "name_he": "מהדק מתח",
+   "name_en": "Power terminal",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "board-spacer",
+   "name_he": "מרווח לוח האם",
+   "name_en": "Board spacer",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 4,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "board-screw",
+   "name_he": "בורג לוח האם",
+   "name_en": "Mainboard screw",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "psu",
+   "name_he": "ספק כוח",
+   "name_en": "Power supply",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "psu-board",
+   "name_he": "ספק כוח: מעגל",
+   "name_en": "Power supply board",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "psu-terminal",
+   "name_he": "ספק כוח: מהדקים",
+   "name_en": "Power supply terminal block",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "psu-cover",
+   "name_he": "ספק כוח: מכסה מחורר",
+   "name_en": "Power supply cover",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "psu-cover-screw",
+   "name_he": "בורג מכסה ספק כוח",
+   "name_en": "Power supply cover screw",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "psu-switch",
+   "name_he": "בורר מתח 110/220",
+   "name_en": "Voltage selector",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "psu-label",
+   "name_he": "מדבקת מתח",
+   "name_en": "Voltage label",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "psu-terminal-screw",
+   "name_he": "בורג מהדק",
+   "name_en": "Terminal screw",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 7,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "psu-screw",
+   "name_he": "בורג ספק הכוח",
+   "name_en": "Power supply screw",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M4*10",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "inlet",
+   "name_he": "שקע חשמל עם מתג",
+   "name_en": "Mains inlet with switch",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "inlet-pin",
+   "name_he": "פין השקע",
+   "name_en": "Inlet pin",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 3,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "rocker",
+   "name_he": "מתג הפעלה",
+   "name_en": "Power switch rocker",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "fuse",
+   "name_he": "נתיך",
+   "name_en": "Fuse",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "fuse-cap",
+   "name_he": "כיפות הנתיך",
+   "name_en": "Fuse caps",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "inlet-screw",
+   "name_he": "בורג השקע",
+   "name_en": "Inlet screw",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "inlet-nut",
+   "name_he": "אום השקע",
+   "name_en": "Inlet nut",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "inlet-tab",
+   "name_he": "לשונית חיבור",
+   "name_en": "Inlet tab",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה וספק כוח",
+   "assembly_step": 11,
+   "quantity": 5,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "screen-board",
+   "name_he": "לוח המסך",
+   "name_en": "Screen board",
+   "assembly": "screen",
+   "assembly_he": "מסך ובקרה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "lcd",
+   "name_he": "תצוגת LCD 12864",
+   "name_en": "12864 LCD module",
+   "assembly": "screen",
+   "assembly_he": "מסך ובקרה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "lcd-glass",
+   "name_he": "זכוכית התצוגה",
+   "name_en": "LCD glass",
+   "assembly": "screen",
+   "assembly_he": "מסך ובקרה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "lcd-image",
+   "name_he": "תמונת מסך",
+   "name_en": "Screen picture",
+   "assembly": "screen",
+   "assembly_he": "מסך ובקרה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ],
+   "note_he": "ציור חופשי של מסך מצב"
+  },
+  {
+   "id": "encoder",
+   "name_he": "מקודד סיבובי",
+   "name_en": "Rotary encoder",
+   "assembly": "screen",
+   "assembly_he": "מסך ובקרה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "knob",
+   "name_he": "כפתור סיבובי",
+   "name_en": "Control knob",
+   "assembly": "screen",
+   "assembly_he": "מסך ובקרה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "knob-screw",
+   "name_he": "בורג הכפתור",
+   "name_en": "Knob set screw",
+   "assembly": "screen",
+   "assembly_he": "מסך ובקרה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "buzzer",
+   "name_he": "זמזם",
+   "name_en": "Buzzer",
+   "assembly": "screen",
+   "assembly_he": "מסך ובקרה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "reset",
+   "name_he": "כפתור איפוס",
+   "name_en": "Reset button",
+   "assembly": "screen",
+   "assembly_he": "מסך ובקרה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "screen-spacer",
+   "name_he": "מרווח המסך",
+   "name_en": "Screen spacer",
+   "assembly": "screen",
+   "assembly_he": "מסך ובקרה",
+   "assembly_step": 12,
+   "quantity": 4,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "screen-screw",
+   "name_he": "בורג המסך",
+   "name_en": "Screen screw",
+   "assembly": "screen",
+   "assembly_he": "מסך ובקרה",
+   "assembly_step": 12,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "screen-nut",
+   "name_he": "אום המסך",
+   "name_en": "Screen nut",
+   "assembly": "screen",
+   "assembly_he": "מסך ובקרה",
+   "assembly_step": 12,
+   "quantity": 4,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "ribbon-socket",
+   "name_he": "שקע כבל שטוח",
+   "name_en": "Ribbon socket",
+   "assembly": "screen",
+   "assembly_he": "מסך ובקרה",
+   "assembly_step": 12,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    },
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    }
+   ]
+  },
+  {
+   "id": "loom-head",
+   "name_he": "צמת הכבלים לראש",
+   "name_en": "Head cable loom",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינור",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "loom-under",
+   "name_he": "צמת הכבלים התחתונה",
+   "name_en": "Lower cable loom",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינור",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "loom-xmotor",
+   "name_he": "כבל מנוע X",
+   "name_en": "X motor cable loom",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינור",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "loom-bed",
+   "name_he": "כבל המשטח",
+   "name_en": "Bed cable loom",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינור",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "ptfe-tube",
+   "name_he": "צינור PTFE",
+   "name_en": "PTFE guide tube",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינור",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "ribbon",
+   "name_he": "כבל שטוח של המסך",
+   "name_en": "Screen ribbon cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינור",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "ribbon-2",
+   "name_he": "כבל שטוח שני של המסך",
+   "name_en": "Second screen ribbon cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינור",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "loom-under-2",
+   "name_he": "צמת הכבלים לאורך ספק הכוח",
+   "name_en": "Cable loom along the power supply",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינור",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "dc-red",
+   "name_he": "חוט מתח אדום",
+   "name_en": "Red DC wire",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינור",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "dc-black",
+   "name_he": "חוט מתח שחור",
+   "name_en": "Black DC wire",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינור",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "ac-wire",
+   "name_he": "חוט מתח הרשת",
+   "name_en": "Mains wire",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינור",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "crimp",
+   "name_he": "סופית כחולה",
+   "name_en": "Blue crimp terminal",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינור",
+   "assembly_step": 15,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "board-plug",
+   "name_he": "מחבר על לוח האם",
+   "name_en": "Mainboard plug",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינור",
+   "assembly_step": 15,
+   "quantity": 4,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "motor-plug",
+   "name_he": "מחבר מנוע",
+   "name_en": "Motor plug",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינור",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "מדריך ההפעלה של Anet A3-S",
+     "url": "https://www.manualslib.com/manual/3558491/Anet-A3-S.html"
+    }
+   ]
+  },
+  {
+   "id": "spool-rod",
+   "name_he": "מוט הברגה",
+   "name_en": "Threaded spool rod",
+   "assembly": "spool",
+   "assembly_he": "מחזיק החוט",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "spool-nut",
+   "name_he": "אום המוט",
+   "name_en": "Rod nut",
+   "assembly": "spool",
+   "assembly_he": "מחזיק החוט",
+   "assembly_step": 16,
+   "quantity": 3,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "spool-cross",
+   "name_he": "צלב מודפס",
+   "name_en": "Printed cross",
+   "assembly": "spool",
+   "assembly_he": "מחזיק החוט",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "filament-coil",
+   "name_he": "סליל חוט לדוגמה",
+   "name_en": "Sample filament coil",
+   "assembly": "spool",
+   "assembly_he": "מחזיק החוט",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ],
+   "note_he": "סליל קטן של חוט הגיע בקופסה"
+  },
+  {
+   "id": "filament-run",
+   "name_he": "חוט הדפסה",
+   "name_en": "Filament",
+   "assembly": "spool",
+   "assembly_he": "מחזיק החוט",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "tube-holder",
+   "name_he": "תפס הצינור",
+   "name_en": "Tube holder",
+   "assembly": "spool",
+   "assembly_he": "מחזיק החוט",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  },
+  {
+   "id": "tube-holder-screw",
+   "name_he": "בורג תפס הצינור",
+   "name_en": "Tube holder screw",
+   "assembly": "spool",
+   "assembly_he": "מחזיק החוט",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "סקירת Anet A3 של Pevly, עם תמונות",
+     "url": "https://pevly.com/anet-a3-review/"
+    },
+    {
+     "title_he": "סקירת Anet A3 של IMHO Reviews, עם תמונות",
+     "url": "https://reviewsimho.wordpress.com/2018/09/08/anet-a3-review-fully-assembled-3d-printer-2/"
+    }
+   ]
+  }
+ ]
+}

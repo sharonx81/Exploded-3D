@@ -1,0 +1,15 @@
+{
+ "id": "aneta3",
+ "brand": "nostalgia",
+ "name": "Anet A3",
+ "sub": "גרסת 2017, לוחות אלומיניום",
+ "series": "נוסטלגיה",
+ "theme": {
+  "c": "#6f5d6b",
+  "e": "#1f191e",
+  "a": "#f3c38a"
+ },
+ "items": 442,
+ "screws": 172,
+ "bytes": 2347063
+}

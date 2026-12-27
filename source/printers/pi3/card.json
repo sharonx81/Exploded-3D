@@ -1,0 +1,15 @@
+{
+ "id": "pi3",
+ "brand": "prusa",
+ "name": "Original i3",
+ "sub": "הדגם הראשון, 2015",
+ "series": "i3",
+ "theme": {
+  "c": "#6d6455",
+  "e": "#1f1c17",
+  "a": "#f2b47c"
+ },
+ "items": 421,
+ "screws": 91,
+ "bytes": 1495984
+}

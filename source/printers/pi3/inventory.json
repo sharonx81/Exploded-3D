@@ -1,0 +1,4723 @@
+{
+ "about_he": "מצאי החלקים של Prusa Original i3. doc = שם החלק מופיע במקור כתוב, photo = נראה בתמונה רשמית, est = הערכה הנדסית. הצורות והמידות בדגם הן הערכה, מלבד מידות הברגים שמסומנות doc וחלקים שבהם geometry_basis הוא doc: מידותיהם נלקחו משרטוט או מקובץ שהיצרן פרסם.",
+ "summary": {
+  "items": 421,
+  "geometry_documented": 50,
+  "part_types": 200,
+  "screws": 91,
+  "screw_types": 14,
+  "by_basis": {
+   "doc": 312,
+   "photo": 42,
+   "est": 67
+  },
+  "screws_size_documented": 60
+ },
+ "parts": [
+  {
+   "id": "rambo-left",
+   "name_he": "פאנל שמאלי של קופסת הלוח",
+   "name_en": "Left Rambo-cover",
+   "assembly": "elec",
+   "assembly_he": "לוח miniRAMBo",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "rambo",
+   "name_he": "לוח האם miniRAMBo",
+   "name_en": "miniRAMBo board",
+   "assembly": "elec",
+   "assembly_he": "לוח miniRAMBo",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "rambo-fuse",
+   "name_he": "נתיך 5 אמפר",
+   "name_en": "Blade fuse, 5 A",
+   "assembly": "elec",
+   "assembly_he": "לוח miniRAMBo",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "rambo-fuse-b",
+   "name_he": "נתיך 15 אמפר",
+   "name_en": "Blade fuse, 15 A",
+   "assembly": "elec",
+   "assembly_he": "לוח miniRAMBo",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "rambo-screw",
+   "name_he": "בורג לוח האם",
+   "name_en": "miniRAMBo board screw",
+   "assembly": "elec",
+   "assembly_he": "לוח miniRAMBo",
+   "assembly_step": 16,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "rambo-nut",
+   "name_he": "אום נעילה M3: לוח האם",
+   "name_en": "M3nN nyloc nut, miniRAMBo board",
+   "assembly": "elec",
+   "assembly_he": "לוח miniRAMBo",
+   "assembly_step": 16,
+   "quantity": 4,
+   "type": "part",
+   "spec": "M3nN",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "rambo-right",
+   "name_he": "פאנל ימני של קופסת הלוח",
+   "name_en": "Right Rambo-cover",
+   "assembly": "elec",
+   "assembly_he": "לוח miniRAMBo",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "rambo-back",
+   "name_he": "פאנל אחורי של קופסת הלוח",
+   "name_en": "Back Rambo-cover",
+   "assembly": "elec",
+   "assembly_he": "לוח miniRAMBo",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "rambo-back-screw",
+   "name_he": "בורג פאנל אחורי",
+   "name_en": "Back Rambo-cover screw",
+   "assembly": "elec",
+   "assembly_he": "לוח miniRAMBo",
+   "assembly_step": 16,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "rambo-frame-screw",
+   "name_he": "בורג קופסה לשלדה",
+   "name_en": "Rambo-cover to frame screw",
+   "assembly": "elec",
+   "assembly_he": "לוח miniRAMBo",
+   "assembly_step": 16,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "h-bearing",
+   "name_he": "מסב לינארי LM8UU",
+   "name_en": "LM8UU linear bearing",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 8,
+   "quantity": 3,
+   "type": "part",
+   "spec": "LM8UU",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-carriage",
+   "name_he": "עגלת X",
+   "name_en": "X-carriage",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "carriage-zip",
+   "name_he": "אזיקון מסב",
+   "name_en": "Zip tie, X bearing",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 8,
+   "quantity": 6,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "carriage-screw",
+   "name_he": "בורג מכבש לעגלה",
+   "name_en": "Extruder to X-carriage screw",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*40",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "carriage-nut",
+   "name_he": "אום M3: עגלת X",
+   "name_en": "M3n nut, X-carriage",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "part",
+   "spec": "M3n",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "extruder-back",
+   "name_he": "גוף המכבש, חצי אחורי",
+   "name_en": "Extruder-body, carriage side",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "extruder-front",
+   "name_he": "גוף המכבש, חצי קדמי",
+   "name_en": "Extruder-body, motor side",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-front",
+   "name_he": "מנוע המכבש",
+   "name_en": "Extruder motor",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "e-motor-stator",
+   "name_he": "מנוע המכבש: סטטור",
+   "name_en": "Extruder motor stator",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-rotor",
+   "name_he": "מנוע המכבש: רוטור",
+   "name_en": "Extruder motor rotor",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-shaft",
+   "name_he": "מנוע המכבש: ציר",
+   "name_en": "Extruder motor shaft",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-bearing",
+   "name_he": "מנוע המכבש: מסב",
+   "name_en": "Extruder motor bearing",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-rear",
+   "name_he": "מנוע המכבש: מכסה אחורי",
+   "name_en": "Extruder motor rear cap",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-through",
+   "name_he": "מנוע המכבש: בורג ארוך",
+   "name_en": "Extruder motor through screw",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*35",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-screw",
+   "name_he": "בורג מנוע המכבש",
+   "name_en": "Extruder motor screw",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*30",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "hob",
+   "name_he": "גלגל הזנה מחורץ",
+   "name_en": "Hobbed pulley",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "hob-grub",
+   "name_he": "בורג עצירה לגלגל ההזנה",
+   "name_en": "Hobbed pulley set screw",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "he-sink",
+   "name_he": "גוף קירור E3D V6 Lite",
+   "name_en": "Hotend heatsink",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "הבלוג של Prusa: המעבר ל-1.75 מ\"מ",
+     "url": "https://blog.prusa3d.com/prusa-i3-is-now-1-75-mm_3863/"
+    }
+   ]
+  },
+  {
+   "id": "he-tube",
+   "name_he": "צינור PTFE פנימי",
+   "name_en": "Hotend PTFE tube",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "הבלוג של Prusa: המעבר ל-1.75 מ\"מ",
+     "url": "https://blog.prusa3d.com/prusa-i3-is-now-1-75-mm_3863/"
+    }
+   ]
+  },
+  {
+   "id": "he-break",
+   "name_he": "צוואר חום",
+   "name_en": "Heatbreak",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "הבלוג של Prusa: המעבר ל-1.75 מ\"מ",
+     "url": "https://blog.prusa3d.com/prusa-i3-is-now-1-75-mm_3863/"
+    }
+   ]
+  },
+  {
+   "id": "he-block",
+   "name_he": "גוף חימום",
+   "name_en": "Heater block",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "הבלוג של Prusa: המעבר ל-1.75 מ\"מ",
+     "url": "https://blog.prusa3d.com/prusa-i3-is-now-1-75-mm_3863/"
+    }
+   ]
+  },
+  {
+   "id": "he-nozzle",
+   "name_he": "נחיר 0.4 מ\"מ",
+   "name_en": "Nozzle, 0.4 mm",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "הבלוג של Prusa: המעבר ל-1.75 מ\"מ",
+     "url": "https://blog.prusa3d.com/prusa-i3-is-now-1-75-mm_3863/"
+    }
+   ]
+  },
+  {
+   "id": "he-heater",
+   "name_he": "גוף חימום 40 ואט",
+   "name_en": "Heater cartridge",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "הבלוג של Prusa: המעבר ל-1.75 מ\"מ",
+     "url": "https://blog.prusa3d.com/prusa-i3-is-now-1-75-mm_3863/"
+    }
+   ]
+  },
+  {
+   "id": "he-therm",
+   "name_he": "חיישן חום",
+   "name_en": "Hotend thermistor",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "הבלוג של Prusa: המעבר ל-1.75 מ\"מ",
+     "url": "https://blog.prusa3d.com/prusa-i3-is-now-1-75-mm_3863/"
+    }
+   ]
+  },
+  {
+   "id": "extruder-idler",
+   "name_he": "זרוע לחץ",
+   "name_en": "Extruder-idler",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "idler-bearing",
+   "name_he": "מסב 625",
+   "name_en": "625 bearing",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "spec": "625",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "idler-shaft",
+   "name_he": "ציר 5x16",
+   "name_en": "Shaft, 5 x 16 mm",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "spec": "5x16 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "idler-washer",
+   "name_he": "דסקית M5",
+   "name_en": "M5 washer",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "part",
+   "spec": "M5w",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "idler-tension",
+   "name_he": "בורג לחץ הזנה",
+   "name_en": "Extruder idler screw",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*40",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "idler-spring",
+   "name_he": "קפיץ לחץ",
+   "name_en": "Extruder spring",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "idler-washer-m3",
+   "name_he": "דסקית M3",
+   "name_en": "M3 washer, idler screw",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 4,
+   "type": "part",
+   "spec": "M3w",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "idler-nut",
+   "name_he": "אום M3: גוף המכבש",
+   "name_en": "M3n nut, Extruder-body",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "part",
+   "spec": "M3n",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "hotend-fan",
+   "name_he": "מאוורר הראש החם",
+   "name_en": "Extruder fan, 30 mm",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "hotend-fan-rotor",
+   "name_he": "מאוורר הראש החם: להבים",
+   "name_en": "Extruder fan, 30 mm rotor",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "hotend-fan-motor",
+   "name_he": "מאוורר הראש החם: מנוע",
+   "name_en": "Extruder fan, 30 mm motor",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "hotend-fan-screw",
+   "name_he": "בורג מאוורר הראש החם",
+   "name_en": "Extruder fan screw",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 11,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*18",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "print-fan",
+   "name_he": "מאוורר קירור ההדפסה",
+   "name_en": "Print fan, 5015 turbine",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "print-fan-lid",
+   "name_he": "מאוורר קירור ההדפסה: מכסה",
+   "name_en": "Print fan, 5015 turbine lid",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "print-fan-rotor",
+   "name_he": "מאוורר קירור ההדפסה: מאיץ",
+   "name_en": "Print fan, 5015 turbine impeller",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "print-fan-motor",
+   "name_he": "מאוורר קירור ההדפסה: מנוע",
+   "name_en": "Print fan, 5015 turbine motor",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "fan-mount",
+   "name_he": "תושבת המאוורר",
+   "name_en": "Fan mount",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "fan-mount-screw",
+   "name_he": "בורג תושבת המאוורר, תחתון",
+   "name_en": "Fan mount screw, bottom",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*18",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "fan-mount-nut",
+   "name_he": "אום M3: תושבת המאוורר, תחתון",
+   "name_en": "M3n nut, Fan mount, bottom",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "spec": "M3n",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "fan-mount-screw-t",
+   "name_he": "בורג תושבת המאוורר, עליון",
+   "name_en": "Fan mount screw, top",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "fan-mount-nut-t",
+   "name_he": "אום נעילה M3: תושבת המאוורר, עליון",
+   "name_en": "M3nN nyloc nut, Fan mount, top",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "spec": "M3nN",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "print-fan-screw",
+   "name_he": "בורג מאוורר ההדפסה",
+   "name_en": "Print fan screw",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "print-fan-nut",
+   "name_he": "אום M3: תושבת המאוורר",
+   "name_en": "M3n nut, Fan mount",
+   "assembly": "head",
+   "assembly_he": "מכבש וראש",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "part",
+   "spec": "M3n",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "bed-wheel",
+   "name_he": "גלגלת כוונון למשטח",
+   "name_en": "Y-adjuster",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 15,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "bed-nut-low",
+   "name_he": "אום נעילה M3: גלגלת כוונון",
+   "name_en": "M3nN nyloc nut, Y-adjuster",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 15,
+   "quantity": 4,
+   "type": "part",
+   "spec": "M3nN",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "bed-nut",
+   "name_he": "אום נעילה M3: משטח חימום",
+   "name_en": "M3nN nyloc nut, Heatbed",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 15,
+   "quantity": 4,
+   "type": "part",
+   "spec": "M3nN",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "bed-washer",
+   "name_he": "דסקית M3",
+   "name_en": "M3 washer, heatbed",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 15,
+   "quantity": 4,
+   "type": "part",
+   "spec": "M3w",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "bed-washer-top",
+   "name_he": "דסקית M3 עליונה",
+   "name_en": "M3 washer on top of the heatbed",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 15,
+   "quantity": 4,
+   "type": "part",
+   "spec": "M3w",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "bed-screw",
+   "name_he": "בורג פינה של המשטח",
+   "name_en": "Heatbed corner screw",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 15,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*18",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "heatbed",
+   "name_he": "משטח חימום MK2B",
+   "name_en": "Heatbed MK2B, 214 x 214 mm",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "glass",
+   "name_he": "לוח זכוכית",
+   "name_en": "Glass plate",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "bed-clip",
+   "name_he": "קליפס משרדי",
+   "name_en": "Binder clip",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 15,
+   "quantity": 4,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "bed-led",
+   "name_he": "נורית המשטח",
+   "name_en": "Heatbed LED",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "bed-therm",
+   "name_he": "חיישן חום של המשטח",
+   "name_en": "Heatbed thermistor",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "bed-lead",
+   "name_he": "כבל חימום מולחם",
+   "name_en": "Soldered heater lead",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 15,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "c-ext",
+   "name_he": "שרוול ספירלה של כבל המכבש",
+   "name_en": "Spiral wrap, extruder cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "c-ext-nylon",
+   "name_he": "חוט PET בקוטר 3 מ\"מ, 70 ס\"מ",
+   "name_en": "PET filament, 3 mm, 70 cm",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "spec": "3 mm x 70 cm",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cable-zip",
+   "name_he": "אזיקון כבל המכבש",
+   "name_en": "Zip tie, extruder cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 18,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "c-bed",
+   "name_he": "שרוול ספירלה של כבל המשטח",
+   "name_en": "Spiral wrap, heatbed cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "c-xm",
+   "name_he": "כבל מנוע X",
+   "name_en": "X motor cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "c-psu",
+   "name_he": "זוג כבלי מתח 1",
+   "name_en": "PSU cable pair 1",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "c-psu2",
+   "name_he": "זוג כבלי מתח 2",
+   "name_en": "PSU cable pair 2",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "c-lcd0",
+   "name_he": "כבל שטוח של המסך 1",
+   "name_en": "LCD ribbon cable 1",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "c-lcd1",
+   "name_he": "כבל שטוח של המסך 2",
+   "name_en": "LCD ribbon cable 2",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "c-zl",
+   "name_he": "כבל מנוע Z שמאלי",
+   "name_en": "Z motor cable left",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "c-zr",
+   "name_he": "כבל מנוע Z ימני",
+   "name_en": "Z motor cable right",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "c-ym",
+   "name_he": "כבל מנוע Y",
+   "name_en": "Y motor cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "c-zip",
+   "name_he": "אזיקון לכבלים",
+   "name_en": "Zip tie, lower cable bundle",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 18,
+   "quantity": 3,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "תמונה של Josef Prusa בוויקיפדיה",
+     "url": "https://en.wikipedia.org/wiki/File:Prusa_i3_metal_frame.jpg"
+    }
+   ]
+  },
+  {
+   "id": "z-bottom-r",
+   "name_he": "תושבת תחתונה ימנית",
+   "name_en": "Z-axis-bottom-right",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-bottom-l",
+   "name_he": "תושבת תחתונה שמאלית",
+   "name_en": "Z-axis-bottom-left",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-bottom-screw",
+   "name_he": "בורג תושבת תחתונה",
+   "name_en": "Z-axis-bottom screw",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 6,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-l-front",
+   "name_he": "מנוע Z שמאלי",
+   "name_en": "Z axis motor left",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "z-motor-l-stator",
+   "name_he": "מנוע Z שמאלי: סטטור",
+   "name_en": "Z axis motor left stator",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-l-rotor",
+   "name_he": "מנוע Z שמאלי: רוטור",
+   "name_en": "Z axis motor left rotor",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-l-shaft",
+   "name_he": "מנוע Z שמאלי: ציר",
+   "name_en": "Z axis motor left shaft",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-l-bearing",
+   "name_he": "מנוע Z שמאלי: מסב",
+   "name_en": "Z axis motor left bearing",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-l-rear",
+   "name_he": "מנוע Z שמאלי: מכסה אחורי",
+   "name_en": "Z axis motor left rear cap",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-l-through",
+   "name_he": "מנוע Z שמאלי: בורג ארוך",
+   "name_en": "Z axis motor left through screw",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*31",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-r-front",
+   "name_he": "מנוע Z ימני",
+   "name_en": "Z axis motor right",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "z-motor-r-stator",
+   "name_he": "מנוע Z ימני: סטטור",
+   "name_en": "Z axis motor right stator",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-r-rotor",
+   "name_he": "מנוע Z ימני: רוטור",
+   "name_en": "Z axis motor right rotor",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-r-shaft",
+   "name_he": "מנוע Z ימני: ציר",
+   "name_en": "Z axis motor right shaft",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-r-bearing",
+   "name_he": "מנוע Z ימני: מסב",
+   "name_en": "Z axis motor right bearing",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-r-rear",
+   "name_he": "מנוע Z ימני: מכסה אחורי",
+   "name_en": "Z axis motor right rear cap",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-r-through",
+   "name_he": "מנוע Z ימני: בורג ארוך",
+   "name_en": "Z axis motor right through screw",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*31",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-screw",
+   "name_he": "בורג מנוע Z",
+   "name_en": "Z motor screw",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 6,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-washer",
+   "name_he": "דסקית M3",
+   "name_en": "M3 washer, Z motor",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 6,
+   "type": "part",
+   "spec": "M3w",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-hose",
+   "name_he": "צינור גמיש כמצמד",
+   "name_en": "Hose coupling",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-shrink",
+   "name_he": "שרוול מתכווץ למצמד",
+   "name_en": "Heat shrink over the coupling",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-lead",
+   "name_he": "מוט הברגה M5",
+   "name_en": "M5 threaded rod",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "spec": "M5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-top-r",
+   "name_he": "תושבת עליונה ימנית",
+   "name_en": "Z-axis-top-right",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-top-l",
+   "name_he": "תושבת עליונה שמאלית",
+   "name_en": "Z-axis-top-left",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-top-screw",
+   "name_he": "בורג תושבת עליונה",
+   "name_en": "Z-axis-top screw",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 7,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-rod",
+   "name_he": "מוט ציר Z",
+   "name_en": "Z smooth rod, 8 x 320 mm",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "spec": "8x320 mm",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-end-nut",
+   "name_he": "אום M5: קצה מוט ההברגה",
+   "name_en": "M5n nut, Z threaded rod end",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "spec": "M5n",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-cap-nut",
+   "name_he": "אום סגורה M5",
+   "name_en": "Closed M5 nut",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "spec": "M5nC",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-endstop-holder",
+   "name_he": "מחזיק מפסק Z",
+   "name_en": "Z-endstop-holder",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-endstop",
+   "name_he": "מפסק גבול Z",
+   "name_en": "Z endstop",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-endstop-screw",
+   "name_he": "בורג מפסק Z",
+   "name_en": "Z endstop screw",
+   "assembly": "z",
+   "assembly_he": "ציר Z",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M2*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "frame",
+   "name_he": "שלדת אלומיניום",
+   "name_en": "Aluminium frame, 370 x 370 x 6 mm",
+   "assembly": "frame",
+   "assembly_he": "שלדה",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-corner",
+   "name_he": "פינת ציר Y",
+   "name_en": "Y-corner",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "rod-m10",
+   "name_he": "מוט הברגה M10",
+   "name_en": "M10 threaded rod",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "spec": "M10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "nut-m10",
+   "name_he": "אום M10",
+   "name_en": "M10 nut",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 14,
+   "type": "part",
+   "spec": "M10n",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "washer-m10",
+   "name_he": "דסקית M10",
+   "name_en": "M10 washer",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 12,
+   "type": "part",
+   "spec": "M10w",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "rod-m8",
+   "name_he": "מוט הברגה M8",
+   "name_en": "M8 threaded rod",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "part",
+   "spec": "M8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "nut-m8",
+   "name_he": "אום M8",
+   "name_en": "M8 nut",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 22,
+   "type": "part",
+   "spec": "M8n",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "washer-m8",
+   "name_he": "דסקית M8",
+   "name_en": "M8 washer",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 22,
+   "type": "part",
+   "spec": "M8w",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-holder",
+   "name_he": "תושבת מנוע Y",
+   "name_en": "Y-motor",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-front",
+   "name_he": "מנוע ציר Y",
+   "name_en": "Y axis motor",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "y-motor-stator",
+   "name_he": "מנוע ציר Y: סטטור",
+   "name_en": "Y axis motor stator",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-rotor",
+   "name_he": "מנוע ציר Y: רוטור",
+   "name_en": "Y axis motor rotor",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-shaft",
+   "name_he": "מנוע ציר Y: ציר",
+   "name_en": "Y axis motor shaft",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-bearing",
+   "name_he": "מנוע ציר Y: מסב",
+   "name_en": "Y axis motor bearing",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-rear",
+   "name_he": "מנוע ציר Y: מכסה אחורי",
+   "name_en": "Y axis motor rear cap",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-through",
+   "name_he": "מנוע ציר Y: בורג ארוך",
+   "name_en": "Y axis motor through screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*35",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-screw",
+   "name_he": "בורג מנוע Y",
+   "name_en": "Y motor screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-pulley",
+   "name_he": "גלגל שיניים GT2-16",
+   "name_en": "GT2-16 pulley, Y axis",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-pulley-grub",
+   "name_he": "בורג עצירה לגלגל Y",
+   "name_en": "Y pulley set screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-endstop",
+   "name_he": "מפסק גבול Y",
+   "name_en": "Y endstop",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-endstop-zip",
+   "name_he": "אזיקון מפסק Y",
+   "name_en": "Zip tie, Y endstop",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-idler",
+   "name_he": "תושבת גלגלת Y",
+   "name_en": "Y-idler",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-idler-housing",
+   "name_he": "גלגלת עם מסב 623h, ציר Y",
+   "name_en": "623h bearing with housing, Y axis",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "spec": "623h",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-idler-bearing",
+   "name_he": "מסב 623, ציר Y",
+   "name_en": "623 bearing, Y axis",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "spec": "623",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-idler-screw",
+   "name_he": "בורג גלגלת Y",
+   "name_en": "Y idler screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*25",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "washer-m3",
+   "name_he": "דסקית M3",
+   "name_en": "M3 washer",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "spec": "M3w",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-idler-nut",
+   "name_he": "אום נעילה M3: גלגלת Y",
+   "name_en": "M3nN nyloc nut, Y idler",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "spec": "M3nN",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-belt",
+   "name_he": "רצועת שיניים Y",
+   "name_en": "GT2 belt, Y axis",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-rod",
+   "name_he": "מוט ציר Y",
+   "name_en": "Y smooth rod, 8 x 330 mm",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "spec": "8x330 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-rod-zip",
+   "name_he": "אזיקון מוט Y",
+   "name_en": "Zip tie, Y rod to corner",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "foot",
+   "name_he": "לבד לפינה",
+   "name_en": "Felt pad",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-carriage",
+   "name_he": "עגלת ציר Y",
+   "name_en": "Y carriage plate",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-bearing",
+   "name_he": "מסב לינארי LM8UU, ציר Y",
+   "name_en": "LM8UU linear bearing, Y axis",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 3,
+   "quantity": 3,
+   "type": "part",
+   "spec": "LM8UU",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-bearing-zip",
+   "name_he": "אזיקון 2.5x100, מסב Y",
+   "name_en": "Zip tie 2.5 x 100, Y bearing",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 3,
+   "quantity": 6,
+   "type": "part",
+   "spec": "2.5x100 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-belt-holder",
+   "name_he": "מחזיק רצועה Y",
+   "name_en": "Y-belt-holder",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "y-belt-holder-screw",
+   "name_he": "בורג מחזיק רצועה",
+   "name_en": "Y-belt-holder screw",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "belt-washer",
+   "name_he": "דסקית M3",
+   "name_en": "M3 washer, belt holder",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "part",
+   "spec": "M3w",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-end-idler",
+   "name_he": "קצה X, צד הגלגלת",
+   "name_en": "X-end-idler",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-end-motor",
+   "name_he": "קצה X, צד המנוע",
+   "name_en": "X-end-motor",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-bearing",
+   "name_he": "מסב לינארי LM8UU בקצה X",
+   "name_en": "LM8UU linear bearing in the X-end",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 4,
+   "type": "part",
+   "spec": "LM8UU",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "z-nut",
+   "name_he": "אום M5: ציר Z",
+   "name_en": "M5n nut, Z axis",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "spec": "M5n",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    }
+   ]
+  },
+  {
+   "id": "x-rod",
+   "name_he": "מוט ציר X",
+   "name_en": "X smooth rod, 8 x 370 mm",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 2,
+   "type": "part",
+   "spec": "8x370 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-endstop",
+   "name_he": "מפסק גבול X",
+   "name_en": "X endstop",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-endstop-zip",
+   "name_he": "אזיקון מפסק X",
+   "name_en": "Zip tie, X endstop",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-idler",
+   "name_he": "גלגלת עם מסב 623h, ציר X",
+   "name_en": "623h bearing with housing, X axis",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "spec": "623h",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-idler-ball",
+   "name_he": "מסב 623, ציר X",
+   "name_en": "623 bearing, X axis",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 2,
+   "type": "part",
+   "spec": "623",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-idler-screw",
+   "name_he": "בורג גלגלת X",
+   "name_en": "X idler screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*18",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-idler-nut",
+   "name_he": "אום נעילה M3: גלגלת X",
+   "name_en": "M3nN nyloc nut, X idler",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "spec": "M3nN",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-front",
+   "name_he": "מנוע ציר X",
+   "name_en": "X axis motor",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "x-motor-stator",
+   "name_he": "מנוע ציר X: סטטור",
+   "name_en": "X axis motor stator",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-rotor",
+   "name_he": "מנוע ציר X: רוטור",
+   "name_en": "X axis motor rotor",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-shaft",
+   "name_he": "מנוע ציר X: ציר",
+   "name_en": "X axis motor shaft",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-bearing",
+   "name_he": "מנוע ציר X: מסב",
+   "name_en": "X axis motor bearing",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-rear",
+   "name_he": "מנוע ציר X: מכסה אחורי",
+   "name_en": "X axis motor rear cap",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-through",
+   "name_he": "מנוע ציר X: בורג ארוך",
+   "name_en": "X axis motor through screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*37",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-screw",
+   "name_he": "בורג מנוע X",
+   "name_en": "X motor screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*18",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-pulley",
+   "name_he": "גלגל שיניים GT2-16",
+   "name_en": "GT2-16 pulley, X axis",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-pulley-grub",
+   "name_he": "בורג עצירה לגלגל X",
+   "name_en": "X pulley set screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 4,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "x-belt",
+   "name_he": "רצועת שיניים X",
+   "name_en": "GT2 belt, X axis",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    }
+   ]
+  },
+  {
+   "id": "psu",
+   "name_he": "ספק כוח 12 וולט 240 ואט",
+   "name_en": "12 V 240 W power supply",
+   "assembly": "psu",
+   "assembly_he": "ספק כוח",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "psu-board",
+   "name_he": "ספק כוח 12 וולט 240 ואט: מעגל",
+   "name_en": "12 V 240 W power supply board",
+   "assembly": "psu",
+   "assembly_he": "ספק כוח",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "psu-terminal",
+   "name_he": "ספק כוח 12 וולט 240 ואט: מהדקים",
+   "name_en": "12 V 240 W power supply terminal block",
+   "assembly": "psu",
+   "assembly_he": "ספק כוח",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "psu-cover",
+   "name_he": "ספק כוח 12 וולט 240 ואט: מכסה מחורר",
+   "name_en": "12 V 240 W power supply cover",
+   "assembly": "psu",
+   "assembly_he": "ספק כוח",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "psu-cover-screw",
+   "name_he": "בורג מכסה ספק כוח 12 וולט 240 ואט",
+   "name_en": "12 V 240 W power supply cover screw",
+   "assembly": "psu",
+   "assembly_he": "ספק כוח",
+   "assembly_step": 14,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "psu-frame-screw",
+   "name_he": "בורג ספק לשלדה, M4",
+   "name_en": "PSU to frame screw, M4",
+   "assembly": "psu",
+   "assembly_he": "ספק כוח",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M4*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "psu-bottom",
+   "name_he": "כיסוי ספק כוח",
+   "name_en": "PSU-cover",
+   "assembly": "psu",
+   "assembly_he": "ספק כוח",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "psu-bottom-screw",
+   "name_he": "בורג כיסוי ספק",
+   "name_en": "PSU cover screw",
+   "assembly": "psu",
+   "assembly_he": "ספק כוח",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "power-inlet",
+   "name_he": "שקע חשמל ומפסק",
+   "name_en": "Mains inlet with switch",
+   "assembly": "psu",
+   "assembly_he": "ספק כוח",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "psu-lug",
+   "name_he": "נעל כבל לספק",
+   "name_en": "Cable terminal for the PSU",
+   "assembly": "psu",
+   "assembly_he": "ספק כוח",
+   "assembly_step": 14,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "lcd-cover",
+   "name_he": "כיסוי המסך",
+   "name_en": "LCD cover",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "lcd-panel",
+   "name_he": "תצוגה 20x4",
+   "name_en": "20 x 4 character display",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "lcd-board",
+   "name_he": "לוח המסך",
+   "name_en": "Display controller board",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "lcd-sd",
+   "name_he": "קורא כרטיסי SD",
+   "name_en": "SD card slot",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "lcd-sdcard",
+   "name_he": "כרטיס SD",
+   "name_en": "SD card",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "lcd-encoder",
+   "name_he": "מקודד סיבובי",
+   "name_en": "Rotary encoder",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "lcd-knob",
+   "name_he": "כפתור מסתובב",
+   "name_en": "LCD knob",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "lcd-reset",
+   "name_he": "לחצן איפוס",
+   "name_en": "Reset button",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "lcd-screw",
+   "name_he": "בורג המסך",
+   "name_en": "LCD board screw",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 13,
+   "quantity": 0,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "lcd-support-l",
+   "name_he": "תמיכת מסך שמאלית",
+   "name_en": "LCD-support, left",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "lcd-support-r",
+   "name_he": "תמיכת מסך ימנית",
+   "name_en": "LCD-support, right",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "lcd-zip",
+   "name_he": "אזיקון תמיכת מסך",
+   "name_en": "Zip tie, LCD-support",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 13,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "spool-arm",
+   "name_he": "זרוע מחזיק הגליל",
+   "name_en": "Spool holder arm",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 17,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "spool-arm-l",
+   "name_he": "זרוע מחזיק הגליל, שמאלית",
+   "name_en": "Spool holder arm, left",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 17,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  },
+  {
+   "id": "sp-flange",
+   "name_he": "דופן גליל 1",
+   "name_en": "Spool flange 1",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 17,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ],
+   "note_he": "הגליל להמחשה"
+  },
+  {
+   "id": "sp-core",
+   "name_he": "ליבת גליל 1",
+   "name_en": "Spool core 1",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 17,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ],
+   "note_he": "הגליל להמחשה"
+  },
+  {
+   "id": "sp-fil",
+   "name_he": "חוט הדפסה 1",
+   "name_en": "Filament 1",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 17,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ],
+   "note_he": "הגליל להמחשה"
+  },
+  {
+   "id": "c-filament",
+   "name_he": "חוט הדפסה מהגליל למכבש",
+   "name_en": "Filament from the spool to the extruder",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 17,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה Original Prusa i3 Plus 1.75 mm",
+     "url": "https://help.prusa3d.com/wp-content/uploads/2021/05/Original-Prusa-i3-Plus-1.75-mm-kit-assembly.pdf"
+    },
+    {
+     "title_he": "קובצי החלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-i3"
+    }
+   ]
+  }
+ ]
+}

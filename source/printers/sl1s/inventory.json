@@ -1,0 +1,4057 @@
+{
+ "about_he": "מצאי החלקים של Prusa SL1S. doc = שם החלק מופיע במקור כתוב, photo = נראה בתמונה רשמית, est = הערכה הנדסית. הצורות והמידות בדגם הן הערכה, מלבד מידות הברגים שמסומנות doc וחלקים שבהם geometry_basis הוא doc: מידותיהם נלקחו משרטוט או מקובץ שהיצרן פרסם.",
+ "summary": {
+  "items": 399,
+  "geometry_documented": 2,
+  "part_types": 204,
+  "screws": 187,
+  "screw_types": 17,
+  "by_basis": {
+   "doc": 258,
+   "photo": 38,
+   "est": 103
+  },
+  "screws_size_documented": 131
+ },
+ "parts": [
+  {
+   "id": "bottom-plate",
+   "name_he": "לוח תחתון",
+   "name_en": "Bottom plate",
+   "assembly": "frame",
+   "assembly_he": "שלדה",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "back-plate",
+   "name_he": "לוח אחורי",
+   "name_en": "Back plate",
+   "assembly": "frame",
+   "assembly_he": "שלדה",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "support-r",
+   "name_he": "תמיכה ימנית",
+   "name_en": "Right support",
+   "assembly": "frame",
+   "assembly_he": "שלדה",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "support-l",
+   "name_he": "תמיכה שמאלית",
+   "name_en": "Left support",
+   "assembly": "frame",
+   "assembly_he": "שלדה",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "frame-screw",
+   "name_he": "בורג שלדה",
+   "name_en": "Frame screw",
+   "assembly": "frame",
+   "assembly_he": "שלדה",
+   "assembly_step": 1,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "back-screw",
+   "name_he": "בורג לוח אחורי",
+   "name_en": "Back plate screw",
+   "assembly": "frame",
+   "assembly_he": "שלדה",
+   "assembly_step": 1,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "foot",
+   "name_he": "רגל מתכווננת",
+   "name_en": "Adjustable foot",
+   "assembly": "frame",
+   "assembly_he": "שלדה",
+   "assembly_step": 1,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "foot-pad",
+   "name_he": "רפידת גומי",
+   "name_en": "Rubber pad",
+   "assembly": "frame",
+   "assembly_he": "שלדה",
+   "assembly_step": 1,
+   "quantity": 4,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "foot-nut",
+   "name_he": "אום נעילה לרגל",
+   "name_en": "Foot lock nut",
+   "assembly": "frame",
+   "assembly_he": "שלדה",
+   "assembly_step": 1,
+   "quantity": 4,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "tower-profile",
+   "name_he": "פרופיל אלומיניום",
+   "name_en": "Tower profile",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "tower-screw",
+   "name_he": "בורג המגדל",
+   "name_en": "Tower screw",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M4*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "tower-washer",
+   "name_he": "דסקית M4",
+   "name_en": "M4 washer",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-rail-l",
+   "name_he": "מסילה שמאלית",
+   "name_en": "Left Z rail",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-rail-l-screw",
+   "name_he": "בורג מסילה שמאלית",
+   "name_en": "Left Z rail screw",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 12,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-car-l",
+   "name_he": "עגלה שמאלית",
+   "name_en": "Left carriage",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-car-l-cap",
+   "name_he": "עגלה שמאלית: מכסה קצה",
+   "name_en": "Left carriage end cap",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-car-l-balls",
+   "name_he": "עגלה שמאלית: טור כדוריות",
+   "name_en": "Left carriage ball row",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-rail-r",
+   "name_he": "מסילה ימנית",
+   "name_en": "Right Z rail",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-rail-r-screw",
+   "name_he": "בורג מסילה ימנית",
+   "name_en": "Right Z rail screw",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 12,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-car-r",
+   "name_he": "עגלה ימנית",
+   "name_en": "Right carriage",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-car-r-cap",
+   "name_he": "עגלה ימנית: מכסה קצה",
+   "name_en": "Right carriage end cap",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-car-r-balls",
+   "name_he": "עגלה ימנית: טור כדוריות",
+   "name_en": "Right carriage ball row",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-front",
+   "name_he": "מנוע Z",
+   "name_en": "Z motor",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "z-motor-stator",
+   "name_he": "מנוע Z: סטטור",
+   "name_en": "Z motor stator",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-rotor",
+   "name_he": "מנוע Z: רוטור",
+   "name_en": "Z motor rotor",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-shaft",
+   "name_he": "מנוע Z: ציר",
+   "name_en": "Z motor shaft",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-bearing",
+   "name_he": "מנוע Z: מסב",
+   "name_en": "Z motor bearing",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-rear",
+   "name_he": "מנוע Z: מכסה אחורי",
+   "name_en": "Z motor rear cap",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-through",
+   "name_he": "מנוע Z: בורג ארוך",
+   "name_en": "Z motor through screw",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*37",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-screw",
+   "name_he": "בורג מנוע Z",
+   "name_en": "Z motor screw",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-plate",
+   "name_he": "מחזיק מנוע Z",
+   "name_en": "Z motor mount",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "coupler",
+   "name_he": "מצמד גמיש",
+   "name_en": "Shaft coupler",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "coupler-screw",
+   "name_he": "בורג נעילת מצמד",
+   "name_en": "Coupler grub screw",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-screw",
+   "name_he": "בורג הנעה",
+   "name_en": "Lead screw",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-top",
+   "name_he": "מחזיק עליון",
+   "name_en": "Top holder",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-top-bearing",
+   "name_he": "מסב עליון",
+   "name_en": "Top bearing",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-top-screw",
+   "name_he": "בורג מחזיק עליון",
+   "name_en": "Top holder screw",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "cantilever",
+   "name_he": "זרוע נושאת",
+   "name_en": "Cantilever",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "z-nut",
+   "name_he": "אום הנעה",
+   "name_en": "Lead screw nut",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "car-screw",
+   "name_he": "בורג עגלה",
+   "name_en": "Carriage screw",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "knob-body",
+   "name_he": "גוף ידית",
+   "name_en": "Knob body",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "knob-cover",
+   "name_he": "מכסה ידית",
+   "name_en": "Knob cover",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "knob-screw",
+   "name_he": "בורג הידית",
+   "name_en": "Knob screw",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M8*45",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "eccentric",
+   "name_he": "אקסצנטר",
+   "name_en": "Eccentric",
+   "assembly": "tower",
+   "assembly_he": "מגדל Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "platform",
+   "name_he": "משטח הדפסה",
+   "name_en": "Print platform",
+   "assembly": "plat",
+   "assembly_he": "משטח הדפסה",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    },
+    {
+     "title_he": "הבדלים בין SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/article/sl1-vs-sl1s-speed_233097"
+    }
+   ],
+   "note_he": "שטח ההדפסה לפי המפרט, צורת הגב לפי תמונות"
+  },
+  {
+   "id": "platform-holder",
+   "name_he": "מחזיק המשטח",
+   "name_en": "Platform holder",
+   "assembly": "plat",
+   "assembly_he": "משטח הדפסה",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "platform-screw",
+   "name_he": "בורג מחזיק המשטח",
+   "name_en": "Platform holder screw",
+   "assembly": "plat",
+   "assembly_he": "משטח הדפסה",
+   "assembly_step": 14,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M4*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "platform-side",
+   "name_he": "בורג כוונון",
+   "name_en": "Adjusting screw",
+   "assembly": "plat",
+   "assembly_he": "משטח הדפסה",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M4*25",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "platform-lock",
+   "name_he": "בורג נעילה",
+   "name_en": "Locking screw",
+   "assembly": "plat",
+   "assembly_he": "משטח הדפסה",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M4*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "input-cover",
+   "name_he": "כיסוי כניסת חשמל",
+   "name_en": "Input cover",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "input-cover-screw",
+   "name_he": "בורג כיסוי כניסה",
+   "name_en": "Input cover screw",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "dc-jack",
+   "name_he": "שקע חשמל",
+   "name_en": "Power socket",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "power-switch",
+   "name_he": "מתג הפעלה",
+   "name_en": "Power switch",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "boost-holder",
+   "name_he": "מחזיק לוח ההגברה",
+   "name_en": "Boost board holder",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "boost-pad",
+   "name_he": "רפידה תרמית",
+   "name_en": "Thermal pad",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "boost-board",
+   "name_he": "לוח הגברה LED",
+   "name_en": "LED boost board",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "boost-coil",
+   "name_he": "סליל",
+   "name_en": "Inductor",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 3,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "boost-term",
+   "name_he": "מחבר כוח ירוק",
+   "name_en": "Power terminal",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "boost-fuse",
+   "name_he": "נתיך",
+   "name_en": "Fuse",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "boost-screw",
+   "name_he": "בורג לוח ההגברה",
+   "name_en": "Boost board screw",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "tilt-holder",
+   "name_he": "מחזיק מנוע ההטיה",
+   "name_en": "Tilt motor holder",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "tilt-motor-front",
+   "name_he": "מנוע הטיה",
+   "name_en": "Tilt motor",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "tilt-motor-stator",
+   "name_he": "מנוע הטיה: סטטור",
+   "name_en": "Tilt motor stator",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "tilt-motor-rotor",
+   "name_he": "מנוע הטיה: רוטור",
+   "name_en": "Tilt motor rotor",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "tilt-motor-shaft",
+   "name_he": "מנוע הטיה: ציר",
+   "name_en": "Tilt motor shaft",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "tilt-motor-bearing",
+   "name_he": "מנוע הטיה: מסב",
+   "name_en": "Tilt motor bearing",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "tilt-motor-rear",
+   "name_he": "מנוע הטיה: מכסה אחורי",
+   "name_en": "Tilt motor rear cap",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "tilt-motor-through",
+   "name_he": "מנוע הטיה: בורג ארוך",
+   "name_en": "Tilt motor through screw",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*33",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "tilt-motor-screw",
+   "name_he": "בורג מנוע ההטיה",
+   "name_en": "Tilt motor screw",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "tilt-holder-screw",
+   "name_he": "בורג מחזיק המנוע",
+   "name_en": "Holder screw",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M4*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "tilt-crank",
+   "name_he": "ארכובה",
+   "name_en": "Crank",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "tilt-rod",
+   "name_he": "מוט מקשר",
+   "name_en": "Connecting rod",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "rod-grub",
+   "name_he": "בורג נעילת המוט",
+   "name_en": "Connecting rod grub screw",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "rod-pin",
+   "name_he": "ציר המוט",
+   "name_en": "Rod pin",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*16",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "rod-washer",
+   "name_he": "דסקית M3",
+   "name_en": "M3 washer",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "rod-nut",
+   "name_he": "אום ננעלת M3",
+   "name_en": "M3 nyloc nut",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "optical",
+   "name_he": "חיישן אופטי",
+   "name_en": "Optical IR sensor",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "optical-screw",
+   "name_he": "בורג חיישן",
+   "name_en": "Sensor screw",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "optical-base",
+   "name_he": "תושבת חיישן",
+   "name_en": "Sensor mount",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "fan-holder",
+   "name_he": "מחזיק מפוח",
+   "name_en": "Fan holder",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "blower",
+   "name_he": "מפוח ימני",
+   "name_en": "Right blower fan",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "blower-lid",
+   "name_he": "מפוח ימני: מכסה",
+   "name_en": "Right blower fan lid",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "blower-rotor",
+   "name_he": "מפוח ימני: מאיץ",
+   "name_en": "Right blower fan impeller",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "blower-motor",
+   "name_he": "מפוח ימני: מנוע",
+   "name_en": "Right blower fan motor",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "blower-gasket",
+   "name_he": "אטם מפוח",
+   "name_en": "Blower gasket",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "blower-screw",
+   "name_he": "בורג מפוח",
+   "name_en": "Blower screw",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "blower-nut",
+   "name_he": "אום מרובעת M3nS",
+   "name_en": "M3nS nut",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "fan-holder-screw",
+   "name_he": "בורג מחזיק מפוח",
+   "name_en": "Fan holder screw",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "fan-holder-top",
+   "name_he": "בורג חיבור מפוח",
+   "name_en": "Fan bracket screw",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "deck",
+   "name_he": "משטח עליון",
+   "name_en": "Top deck",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "tilt-frame",
+   "name_he": "מסגרת נטויה",
+   "name_en": "Tilt frame",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "tilt-hinge",
+   "name_he": "ציר הטיה",
+   "name_en": "Tilt hinge",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "deck-seal",
+   "name_he": "אטם המשטח",
+   "name_en": "Deck seal",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "deck-screw",
+   "name_he": "בורג המשטח",
+   "name_en": "Deck screw",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 6,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "resin-sensor",
+   "name_he": "חיישן מפלס שרף",
+   "name_en": "Resin level sensor",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "resin-sensor-screw",
+   "name_he": "בורג כבל החיישן",
+   "name_en": "Resin sensor screw",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M4*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "resin-washer",
+   "name_he": "דסקית M4",
+   "name_en": "M4 washer",
+   "assembly": "tilt",
+   "assembly_he": "מנגנון הטיה",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: בסיס ומגדל",
+     "url": "https://help.prusa3d.com/guide/2-base-tower_11816"
+    }
+   ]
+  },
+  {
+   "id": "sheet-r",
+   "name_he": "דופן מגדל ימנית",
+   "name_en": "Tower sheet, right",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "sheet-l",
+   "name_he": "דופן מגדל שמאלית",
+   "name_en": "Tower sheet, left",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "sheet-screw-r",
+   "name_he": "בורג דופן ימנית",
+   "name_en": "Right sheet screw",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "sheet-screw-l",
+   "name_he": "בורג דופן שמאלית",
+   "name_en": "Left sheet screw",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "lid-switch",
+   "name_he": "מתג בטיחות מכסה",
+   "name_en": "Lid safety switch",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "covercheck-a",
+   "name_he": "מחזיק מתג עליון",
+   "name_en": "Cover check top",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "covercheck-b",
+   "name_he": "מחזיק מתג תחתון",
+   "name_en": "Cover check bottom",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "covercheck-screw",
+   "name_he": "בורג מחזיק מתג",
+   "name_en": "Cover check screw",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "thermistor",
+   "name_he": "חיישן טמפרטורה",
+   "name_en": "Thermistor",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "filter-housing",
+   "name_he": "בית המסנן",
+   "name_en": "Filtration housing",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "filter",
+   "name_he": "מסנן פחם",
+   "name_en": "Carbon filter",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "filter-gasket",
+   "name_he": "אטם מסנן",
+   "name_en": "Filter gasket",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "filter-gasket2",
+   "name_he": "אטם מאוורר",
+   "name_en": "Fan gasket",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "filter-lid",
+   "name_he": "מכסה בית המסנן",
+   "name_en": "Filtration housing lid",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "filter-fan",
+   "name_he": "מאוורר סינון",
+   "name_en": "Filtration fan",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "filter-fan-rotor",
+   "name_he": "מאוורר סינון: להבים",
+   "name_en": "Filtration fan rotor",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "filter-fan-motor",
+   "name_he": "מאוורר סינון: מנוע",
+   "name_en": "Filtration fan motor",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "filter-cover",
+   "name_he": "מכסה מאוורר",
+   "name_en": "Filter fan cover",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "filter-screw",
+   "name_he": "בורג המסנן",
+   "name_en": "Filter screw",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "filter-fan-screw",
+   "name_he": "בורג מכסה המאוורר",
+   "name_en": "Fan cover screw",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "filter-hinge",
+   "name_he": "ציר המסנן",
+   "name_en": "Filtration hinge",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "cable-cover",
+   "name_he": "כיסוי כבלים",
+   "name_en": "Cable cover",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "rear-cover",
+   "name_he": "כיסוי אחורי",
+   "name_en": "Rear cover",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "rear-screw",
+   "name_he": "בורג כיסוי אחורי",
+   "name_en": "Rear cover screw",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "rear-tab",
+   "name_he": "לשונית הברגה",
+   "name_en": "Screw tab",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 4,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "hinge-screw",
+   "name_he": "בורג ציר המסנן",
+   "name_en": "Filter hinge screw",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "hinge-washer",
+   "name_he": "דסקית M3",
+   "name_en": "M3 washer",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "hinge-nut",
+   "name_he": "אום ננעלת M3",
+   "name_en": "M3 nyloc nut",
+   "assembly": "back",
+   "assembly_he": "ארון המגדל וסינון",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: כיסויים ומשטח",
+     "url": "https://help.prusa3d.com/guide/3-covers-platform_11823"
+    }
+   ]
+  },
+  {
+   "id": "uv-flange",
+   "name_he": "אוגן מודול האור",
+   "name_en": "UV module flange",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    },
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "uv-screw",
+   "name_he": "בורג מודול האור",
+   "name_en": "UV module screw",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 8,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "uv-fan",
+   "name_he": "מאוורר קירור",
+   "name_en": "UV cooling fan",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    },
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "uv-fan-rotor",
+   "name_he": "מאוורר קירור: להבים",
+   "name_en": "UV cooling fan rotor",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    },
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "uv-fan-motor",
+   "name_he": "מאוורר קירור: מנוע",
+   "name_en": "UV cooling fan motor",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    },
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "uv-heatsink",
+   "name_he": "גוף קירור",
+   "name_en": "Heatsink",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    },
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "uv-plate",
+   "name_he": "לוח נושא",
+   "name_en": "Carrier plate",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    },
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "uv-board",
+   "name_he": "לוח נורות UV",
+   "name_en": "UV LED board",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    },
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "uv-led",
+   "name_he": "נורת UV",
+   "name_en": "UV LED",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 8,
+   "quantity": 12,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    },
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "uv-lensframe",
+   "name_he": "מסגרת עדשות",
+   "name_en": "Lens frame",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    },
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "uv-lens",
+   "name_he": "עדשה",
+   "name_en": "Lens",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 8,
+   "quantity": 12,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    },
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "uv-frame-screw",
+   "name_he": "בורג מסגרת העדשות",
+   "name_en": "Lens frame screw",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 8,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    },
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "uv-lock",
+   "name_he": "נעילת גוף הקירור",
+   "name_en": "Heatsink holder lock",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    },
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "uv-lock-a",
+   "name_he": "בורג נעילה",
+   "name_en": "Lock screw",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M4*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    },
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "uv-lock-b",
+   "name_he": "בורג נעילה קצר",
+   "name_en": "Short lock screw",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M4*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    },
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "uv-lock-c",
+   "name_he": "בורג נעילה ארוך",
+   "name_en": "Long lock screw",
+   "assembly": "uv",
+   "assembly_he": "אור UV ועדשות",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*18",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    },
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "touch-bracket",
+   "name_he": "תושבת מסך מגע",
+   "name_en": "Touchscreen bracket",
+   "assembly": "touch",
+   "assembly_he": "מסך מגע",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "touch-panel",
+   "name_he": "מסך מגע",
+   "name_en": "Touchscreen",
+   "assembly": "touch",
+   "assembly_he": "מסך מגע",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "touch-ui",
+   "name_he": "תצוגה",
+   "name_en": "Display picture",
+   "assembly": "touch",
+   "assembly_he": "מסך מגע",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "speaker",
+   "name_he": "רמקול",
+   "name_en": "Speaker",
+   "assembly": "touch",
+   "assembly_he": "מסך מגע",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "antenna",
+   "name_he": "אנטנת Wi-Fi",
+   "name_en": "Wi-Fi antenna",
+   "assembly": "touch",
+   "assembly_he": "מסך מגע",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "touch-screw",
+   "name_he": "בורג מסך מגע",
+   "name_en": "Touchscreen screw",
+   "assembly": "touch",
+   "assembly_he": "מסך מגע",
+   "assembly_step": 9,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M4*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "touch-ear",
+   "name_he": "אוזן תושבת",
+   "name_en": "Bracket ear",
+   "assembly": "touch",
+   "assembly_he": "מסך מגע",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "board-holder",
+   "name_he": "מחזיק אלקטרוניקה",
+   "name_en": "Electronics holder",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "thermal-pad",
+   "name_he": "רפידה תרמית",
+   "name_en": "Thermal pad",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "a64-board",
+   "name_he": "לוח A64",
+   "name_en": "PrusA64-SL1 board",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "a64-sticker",
+   "name_he": "מדבקה אדומה",
+   "name_en": "Red sticker",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "motion-board",
+   "name_he": "בקר תנועה",
+   "name_en": "Motion controller",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "motion-term",
+   "name_he": "מחבר כוח ירוק",
+   "name_en": "Green power terminal",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "motion-fuse",
+   "name_he": "נתיך",
+   "name_en": "Fuse",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "board-screw",
+   "name_he": "בורג לוחות",
+   "name_en": "Board screw",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 10,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "holder-ear",
+   "name_he": "אוזן המחזיק",
+   "name_en": "Holder ear",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "ethernet",
+   "name_he": "שקע רשת",
+   "name_en": "Ethernet shield",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "front-usb",
+   "name_he": "USB קדמי",
+   "name_en": "Front USB",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "power-button",
+   "name_he": "לחצן הפעלה",
+   "name_en": "Power button",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "usb-holder",
+   "name_he": "מחזיק USB ולחצן",
+   "name_en": "USB and button holder",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "lcd-frame",
+   "name_he": "מסגרת צג ההדפסה",
+   "name_en": "Print display frame",
+   "assembly": "lcd",
+   "assembly_he": "צג ההדפסה",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "lcd-panel",
+   "name_he": "צג LCD",
+   "name_en": "Print display panel",
+   "assembly": "lcd",
+   "assembly_he": "צג ההדפסה",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "הבדלים בין SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/article/sl1-vs-sl1s-speed_233097"
+    }
+   ],
+   "note_he": "צג מונוכרום 5.96 אינץ׳, 2560 על 1620"
+  },
+  {
+   "id": "lcd-glass",
+   "name_he": "זכוכית מגן",
+   "name_en": "Protective glass",
+   "assembly": "lcd",
+   "assembly_he": "צג ההדפסה",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "lcd-film",
+   "name_he": "סרט מגן כתום",
+   "name_en": "Orange protective foil",
+   "assembly": "lcd",
+   "assembly_he": "צג ההדפסה",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ],
+   "note_he": "בפועל מוסר לפני ההדפסה, מוצג כאן רק כמסגרת"
+  },
+  {
+   "id": "lcd-screw",
+   "name_he": "בורג צג ההדפסה",
+   "name_en": "Print display screw",
+   "assembly": "lcd",
+   "assembly_he": "צג ההדפסה",
+   "assembly_step": 11,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M4*14",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "lcd-gasket",
+   "name_he": "אטם הצג",
+   "name_en": "Display gasket",
+   "assembly": "lcd",
+   "assembly_he": "צג ההדפסה",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "lcd-cable-holder",
+   "name_he": "מחזיק כבל הצג",
+   "name_en": "Display cable holder",
+   "assembly": "lcd",
+   "assembly_he": "צג ההדפסה",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "lcd-holder-screw",
+   "name_he": "בורג מחזיק הכבל",
+   "name_en": "Cable holder screw",
+   "assembly": "lcd",
+   "assembly_he": "צג ההדפסה",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "lcd-flex",
+   "name_he": "כבל שטוח",
+   "name_en": "Display ribbon cable",
+   "assembly": "lcd",
+   "assembly_he": "צג ההדפסה",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "lcd-adapter",
+   "name_he": "מתאם צג",
+   "name_en": "Prusa LCD adapter",
+   "assembly": "lcd",
+   "assembly_he": "צג ההדפסה",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "lcd-spacer",
+   "name_he": "מרווח מתאם",
+   "name_en": "LCD adapter spacer",
+   "assembly": "lcd",
+   "assembly_he": "צג ההדפסה",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "lcd-washer",
+   "name_he": "דסקית 6BA",
+   "name_en": "6BA washer",
+   "assembly": "lcd",
+   "assembly_he": "צג ההדפסה",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "tank",
+   "name_he": "אמבט שרף",
+   "name_en": "Resin tank",
+   "assembly": "tank",
+   "assembly_he": "אמבט שרף",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "tank-film",
+   "name_he": "סרט FEP",
+   "name_en": "FEP film",
+   "assembly": "tank",
+   "assembly_he": "אמבט שרף",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "tank-frame",
+   "name_he": "מסגרת האמבט",
+   "name_en": "Resin tank frame",
+   "assembly": "tank",
+   "assembly_he": "אמבט שרף",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "tank-torx",
+   "name_he": "בורג Torx למסגרת",
+   "name_en": "Torx screw",
+   "assembly": "tank",
+   "assembly_he": "אמבט שרף",
+   "assembly_step": 15,
+   "quantity": 22,
+   "type": "screw",
+   "screw_size": "M2.5*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "tank-knob",
+   "name_he": "בורג האמבט",
+   "name_en": "Resin tank screw",
+   "assembly": "tank",
+   "assembly_he": "אמבט שרף",
+   "assembly_step": 15,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך שדרוג SL1 ל-SL1S",
+     "url": "https://help.prusa3d.com/guide/3-upgrading-to-sl1s-speed_236130"
+    }
+   ]
+  },
+  {
+   "id": "shell",
+   "name_he": "מעטפת תחתונה",
+   "name_en": "Bottom cover",
+   "assembly": "cover",
+   "assembly_he": "מעטפת תחתונה",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ],
+   "note_he": "מידות חוץ לפי המפרט: 225 על 237 מ״מ"
+  },
+  {
+   "id": "shell-screw",
+   "name_he": "בורג מעטפת",
+   "name_en": "Cover screw",
+   "assembly": "cover",
+   "assembly_he": "מעטפת תחתונה",
+   "assembly_step": 13,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "name_he": "שם הדגם",
+   "name_en": "Model name",
+   "assembly": "cover",
+   "assembly_he": "מעטפת תחתונה",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "lid",
+   "name_he": "מכסה אקרילי",
+   "name_en": "Acrylic lid",
+   "assembly": "lid",
+   "assembly_he": "מכסה שקוף",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ],
+   "note_he": "גובה כולל 400 מ״מ לפי המפרט"
+  },
+  {
+   "id": "hinge",
+   "name_he": "ציר המכסה",
+   "name_en": "Lid hinge",
+   "assembly": "lid",
+   "assembly_he": "מכסה שקוף",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "hinge-lid-screw",
+   "name_he": "בורג ציר המכסה",
+   "name_en": "Lid hinge screw",
+   "assembly": "lid",
+   "assembly_he": "מכסה שקוף",
+   "assembly_step": 16,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M4*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "hinge-clamp",
+   "name_he": "מהדק המכסה",
+   "name_en": "Lid clamp",
+   "assembly": "lid",
+   "assembly_he": "מכסה שקוף",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-power",
+   "name_he": "כבל חשמל",
+   "name_en": "Power cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-uv",
+   "name_he": "כבל נורות UV",
+   "name_en": "UV LED cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-uvfan",
+   "name_he": "כבל מאוורר",
+   "name_en": "UV fan cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-tilt",
+   "name_he": "כבל מנוע הטיה",
+   "name_en": "Tilt motor cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-optical",
+   "name_he": "כבל חיישן אופטי",
+   "name_en": "Optical sensor cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-zmotor",
+   "name_he": "כבל מנוע Z",
+   "name_en": "Z motor cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-blower",
+   "name_he": "כבל מפוח",
+   "name_en": "Blower cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-resin",
+   "name_he": "כבל חיישן שרף",
+   "name_en": "Resin sensor cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-panic",
+   "name_he": "כבל הפסקת חשמל",
+   "name_en": "Power panic cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-tower",
+   "name_he": "צמת כבלי המגדל",
+   "name_en": "Tower cable bundle",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-switch",
+   "name_he": "כבל מתג המכסה",
+   "name_en": "Lid switch cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-filter",
+   "name_he": "כבל מאוורר סינון",
+   "name_en": "Filter fan cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-touch",
+   "name_he": "כבל מסך מגע",
+   "name_en": "Touchscreen cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-speaker",
+   "name_he": "כבל רמקול",
+   "name_en": "Speaker cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-antenna",
+   "name_he": "כבל אנטנה",
+   "name_en": "Antenna cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-usb",
+   "name_he": "כבל USB ולחצן",
+   "name_en": "USB and button cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-boost-a",
+   "name_he": "כבל הגברה A64",
+   "name_en": "A64 boost cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "c-boost-b",
+   "name_he": "כבל הגברה לבקר",
+   "name_en": "Boost motion cable",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  },
+  {
+   "id": "zip",
+   "name_he": "אזיקון",
+   "name_en": "Zip tie",
+   "assembly": "elec",
+   "assembly_he": "אלקטרוניקה",
+   "assembly_step": 12,
+   "quantity": 6,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה SL1: אלקטרוניקה ומכסה",
+     "url": "https://help.prusa3d.com/guide/4-electronics-lid_11824"
+    }
+   ]
+  }
+ ]
+}

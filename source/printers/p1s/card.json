@@ -1,0 +1,15 @@
+{
+ "id": "p1s",
+ "brand": "bambu",
+ "name": "P1S",
+ "sub": "Combo עם AMS",
+ "series": "P",
+ "theme": {
+  "c": "#5f7480",
+  "e": "#182026",
+  "a": "#8fd0e6"
+ },
+ "items": 790,
+ "screws": 320,
+ "bytes": 2907478
+}

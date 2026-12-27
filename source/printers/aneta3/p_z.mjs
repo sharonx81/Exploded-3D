@@ -1,0 +1,63 @@
+import { cs,rect,circ,stad,ext,cham,box,rbox,cyl,tube,U,spring,grid,path,sph,CrossSection,T,RX,RY,RZ,mat } from '../../engine/lib.mjs';
+import { P,S,asm,ctx } from '../../engine/reg.mjs';
+import { motor,linBearing,leadScrew,pcb,loc } from '../../engine/std.mjs';
+import { W,D,H,t,XC,ZZ,ZRX,DK,YB,PI,acm,uni,insert,nut,wash,toY,ballCage } from './c.mjs';
+import { UP } from './p_frame.mjs';
+const iD=D-t, X1=XC-ZRX, X2=XC+ZRX;
+// ---------------- Z drive
+asm('z','ציר Z');
+ctx({asm:'z',step:1,src:['man','pev']});
+motor('z-motor','מנוע Z','Z motor',{d:[0,-1,0],k:4},mat(T(XC,DK-t,ZZ),RY(-PI/2)),{len:38,shaft:4});
+S('z-motor-screw','בורג מנוע Z','Z motor screw','M3*8',[[1,1],[1,-1],[-1,1],[-1,-1]].map(([a,b])=>[[XC+a*15.5,DK,ZZ+b*15.5],[0,1,0]]),{parent:'z-screw',head:'pan',m:'zinc',basis:'photo',specBasis:'est'});
+ctx({asm:'z',step:2,src:['man','pev']});
+P('z-screw','בורג הנעה Z','Z lead screw',{d:[0,0,0],k:0,note:'בתמונות הבורג יוצא ישירות מהמנוע, בלי מצמד גלוי'},[leadScrew(4,64.2,297,{p:4,e0:2,e1:2,re:3}),'steel'],[T(XC,0,ZZ)]);
+P('z-rod','מוט החלקה Z','Z smooth rod',{d:[0,1,0],k:6},[cyl('y',0,0,4,DK-t+.02,UP.y1-.02,20,.4),'steel'],[T(X1,0,ZZ),T(X2,0,ZZ)]);
+const up=rect(XC-73,XC+73,-iD,-109,3).add(uni(rect(XC-73,XC+73,-iD,-150),UP.tab.map(x=>rect(x-13,x+13,-D,-iD+.1)))).subtract(uni(circ(XC,ZZ,8,24),circ(X1,ZZ,4.05,20),circ(X2,ZZ,4.05,20)));
+P('z-top-plate','לוחית עליונה של ציר Z','Z top plate',{d:[0,1,0],k:10,basis:'photo'},acm('y',up,UP.y0,UP.y1));
+P('z-plate-insert','תותב לוחית Z','Z plate insert',{d:[0,1,0],k:11,parent:'z-top-plate',basis:'est'},[insert(),'gold'],UP.scr.map(x=>toY([x,286,-D+11],[0,0,-1])));
+S('z-plate-screw','בורג לוחית Z','Z plate screw','M3*16',UP.scr.map(x=>[[x,286,-D],[0,0,-1]]),{parent:'z-top-plate',head:'pan',m:'zinc',basis:'photo',specBasis:'est'});
+const cap=ext('y',stad([-9.5,0],[9.5,0],8,24),0,6);
+const capB=(y)=>acm('y',stad([-10,0],[10,0],8,24),0,6);
+P('z-cap-top','מכסה מוט עליון','Upper rod cap',{d:[0,1,0],k:14,basis:'photo'},capB(),[T(X1,UP.y1+.02,ZZ),T(X2,UP.y1+.02,ZZ)]);
+P('z-cap-bottom','מכסה מוט תחתון','Lower rod cap',{d:[0,-1,0],k:14,basis:'photo'},capB(),[T(X1,DK-2*t-.02,ZZ),T(X2,DK-2*t-.02,ZZ)]);
+S('z-cap-screw','בורג מכסה מוט','Rod cap screw','M3*10',[X1,X2].flatMap(x=>[-1,1].map(s=>[[x+s*11,UP.y1+6.02,ZZ],[0,1,0]])),{parent:'z-cap-top',m:'zinc',basis:'photo',specBasis:'est'});
+S('z-cap-screw-b','בורג מכסה תחתון','Lower rod cap screw','M3*10',[X1,X2].flatMap(x=>[-1,1].map(s=>[[x+s*11,DK-2*t-.02,ZZ],[0,-1,0]])),{parent:'z-cap-bottom',m:'zinc',basis:'photo',specBasis:'est'});
+// optical end stop on the rear wall
+ctx({asm:'z',step:2,src:['pev','imho']});
+const ES=mat(T(-107.5,246,-iD+5.2),RX(PI/2));
+P('z-sensor','חיישן סוף מהלך אופטי Z','Optical Z end stop',{d:[-1,0,0],k:8,note:'הסקירות מציינות חיישן אופטי, מקומו נקבע לפי החריצים בגב'},[...pcb(16,30,{chips:[[4,8,4,3]],conns:[[0,-10.5,9,6,6]],holes:[[-3.5,0],[3.5,0]],fill:3}),[box(-6,6,1.7,5,7.5,13.5).add(U(box(-6,-2,5,14,7.5,13.5),box(2,6,5,14,7.5,13.5))),'black']],[ES]);
+P('z-sensor-spacer','מרווח החיישן','Sensor spacer',{d:[-1,0,0],k:7,parent:'z-sensor',basis:'est'},[tube('y',0,0,2.8,1.6,0,5,14),'white'],[T(-104,246,-iD+.05),T(-111,246,-iD+.05)].map(m=>mat(m,RX(PI/2))));
+S('z-sensor-screw','בורג החיישן','Sensor screw','M3*16',[[[-104,246,-D],[0,0,-1]],[[-111,246,-D],[0,0,-1]]],{parent:'z-sensor',head:'pan',m:'zinc',basis:'photo',specBasis:'est'});
+
+// ---------------- bed carrier and bed
+asm('bed','משטח ההדפסה');
+const bt=147.2, bb=139.2;                              // cross bar
+ctx({asm:'bed',step:3,src:['pev','man']});
+P('bed-bar','קורת הרמה','Lift bar',{d:[0,0,0],k:0,basis:'photo'},[cham('y',rect(XC-72,XC+72,-148,-106,3),bb,bt,.5).subtract(U(cyl('y',XC,ZZ,5.2,130,150,24),cyl('y',X1,ZZ,7.55,130,150,28),cyl('y',X2,ZZ,7.55,130,150,28))),'black']);
+P('z-bearing','מסב לינארי Z','Z linear bearing',{d:[0,1,0],k:8,basis:'photo',spec:'LM8LUU'},linBearing(7.5,4,45),[T(X1,143,ZZ),T(X2,143,ZZ)]);
+P('z-bearing-balls','כדוריות המסב','Bearing balls',{d:[0,1,0],k:9,parent:'z-bearing',basis:'est'},[ballCage(19),'zinc'],[X1,X2].map(x=>T(x,143,ZZ)));
+P('z-bearing-block','תושבת מסב לבנה','White bearing block',{d:[0,-1,0],k:4,basis:'photo'},[rbox(-12,12,0,22,-15,15,2,.5).subtract(cyl('y',0,0,7.55,-1,23,28)),'white'],[T(X1,bb-22.02,ZZ),T(X2,bb-22.02,ZZ)]);
+P('z-bearing-plate','לוחית תושבת','Bearing block plate',{d:[0,-1,0],k:6,basis:'photo'},[ext('y',rect(-12,12,-15,15,1).subtract(circ(0,0,5,24)),0,2),'zinc'],[T(X1,bb-24.04,ZZ),T(X2,bb-24.04,ZZ)]);
+const B4=[X1,X2].flatMap(x=>[[9.6,11.6],[9.6,-11.6],[-9.6,11.6],[-9.6,-11.6]].map(([a,b])=>[x+a,ZZ+b]));
+S('z-bearing-screw','בורג תושבת המסב','Bearing block screw','M3*35',B4.map(([x,z])=>[[x,bb-24.04,z],[0,-1,0]]),{parent:'z-bearing-plate',m:'zinc',basis:'photo',specBasis:'est'});
+P('z-bearing-nut','אום תושבת המסב','Bearing block nut',{d:[0,1,0],k:10,basis:'photo'},[nut(),'zinc'],B4.map(([x,z])=>T(x,bt+1.22,z)));
+P('z-nut','אום פליז Z','Z brass nut',{d:[0,1,0],k:6,basis:'photo'},[U(cham('y',circ(0,0,11,36),0,3.5,.3),cyl('y',0,0,5.1,-10,0.1,24)).subtract(cyl('y',0,0,4.02,-11,5,20)),'gold'],[T(XC,bt+.02,ZZ)]);
+S('z-nut-screw','בורג אום הפליז','Brass nut screw','M3*10',[0,1,2,3].map(i=>{const a=PI/4+i*PI/2;return [[XC+8*Math.cos(a),bt+3.52,ZZ+8*Math.sin(a)],[0,1,0]];}),{parent:'z-nut',m:'zinc',basis:'photo',specBasis:'est'});
+const AX=[XC-33,XC+33];
+P('bed-arm','זרוע המשטח','Bed arm',{d:[0,0,1],k:3,basis:'photo'},[rbox(-8,8,bb-18,bb-.02,-146,89,1,.6,'z'),'black'],AX.map(x=>T(x,0,0)));
+S('bed-arm-screw','בורג זרוע','Arm screw','M5*20',AX.flatMap(x=>[-139,-115].map(z=>[[x,bt,z],[0,1,0]])),{parent:'bed-bar',basis:'photo',specBasis:'est'});
+P('z-flag','לשונית החיישן האופטי','End stop flag',{d:[-1,0,0],k:5,basis:'est'},[box(XC-73.5,XC-72.02,bb+.2,bt,-147,-122).add(box(XC-107,XC-72.1,bt-1.5,bt,-147,-137)),'zinc']);
+S('z-flag-screw','בורג הלשונית','Flag screw','M3*8',[[[XC-73.5,143,-128],[-1,0,0]]],{parent:'z-flag',head:'pan',m:'zinc',basis:'est'});
+ctx({asm:'bed',step:13,src:['man','imho','pev']});
+const BX=XC, BZ=10, BH=85, SP=[[-33,72],[33,72],[-33,-76],[33,-76]].map(([x,z])=>[BX+x,BZ+z]);
+P('bed-plate','משטח חימום','Hotbed',{d:[0,1,0],k:20},[cham('y',rect(BX-BH,BX+BH,BZ-BH,BZ+BH,4),YB-3,YB,.3),'alu']);
+const tr=[]; for(let i=0;i<26;i++) tr.push(rect(BX-76,BX+76,BZ-77+i*6,BZ-77+i*6+3.4));
+P('bed-heater','מעגל החימום','Heater circuit',{d:[0,-1,0],k:19,parent:'bed-plate',basis:'photo'},[[ext('y',rect(BX-BH+1,BX+BH-1,BZ-BH+1,BZ+BH-1,4).subtract(uni(SP.map(([x,z])=>circ(x,z,5,16)))),YB-3.5,YB-3.02),'black'],[ext('y',uni(tr).subtract(uni(SP.map(([x,z])=>circ(x,z,7,16)),rect(BX-25,BX+25,BZ-85,BZ-60))),YB-3.62,YB-3.5),'copper']]);
+P('bed-tape','נייר ההדבקה','Masking sheet',{d:[0,1,0],k:26,parent:'bed-plate',basis:'photo'},[ext('y',rect(BX-BH+1,BX+BH-1,BZ-BH+1,BZ+BH-11,2),YB+.02,YB+.25),'cream']);
+P('bed-label','מדבקת אזהרה','Warning sticker',{d:[0,1,0],k:27,parent:'bed-tape',basis:'photo'},[ext('y',rect(BX+40,BX+80,BZ+BH-10,BZ+BH-2),YB+.02,YB+.14),'label']);
+S('bed-screw','בורג פילוס','Levelling screw','M3*45',SP.map(([x,z])=>[[x,YB,z],[0,1,0]]),{parent:'bed-tape',head:'flat',m:'zinc',basis:'photo',specBasis:'est'});
+P('bed-spring','קפיץ פילוס','Levelling spring',{d:[0,1,0],k:14,basis:'photo'},[spring('y',0,0,4,.65,0,17.2,7,6),'steel'],SP.map(([x,z])=>T(x,bb-.0,z)));
+P('bed-nut','אום פילוס','Levelling nut',{d:[0,-1,0],k:12,basis:'photo'},[U(ext('y',CrossSection.circle(5.2,8),-4,0),cyl('y',0,0,3.2,-5.5,-3.9,12)).subtract(cyl('y',0,0,1.52,-9,1,12)),'zinc'],SP.map(([x,z])=>T(x,bb-18.05,z)));
+P('bed-plug','מחבר כבל המשטח','Bed cable plug',{d:[0,-1,0],k:22,parent:'bed-plate',basis:'photo'},[[rbox(BX-10,BX+10,YB-11,YB-3.6,BZ-BH-1,BZ-BH+9,.8,.3),'cream'],[U([...Array(6)].map((_,i)=>box(BX-8+i*3-.4,BX-8+i*3+.4,YB-4.2,YB-3.45,BZ-BH+8.9,BZ-BH+14))),'zinc']]);
+P('bed-sensor','חיישן חום של המשטח','Bed thermistor',{d:[0,-1,0],k:21,parent:'bed-plate',src:['plex']},[[box(BX-2,BX+2,YB-5,YB-3.63,BZ-2,BZ+2),'chip'],[path([[BX,YB-4.3,BZ-2],[BX+1,YB-4.4,BZ-40],[BX+3,YB-4.6,BZ-BH+15]],.5,{n:6}),'white']]);
+P('bed-led','נורית המשטח','Bed indicator LED',{d:[0,-1,0],k:21,parent:'bed-plate',basis:'photo'},[box(BX+18,BX+21,YB-4.6,YB-3.6,BZ-BH+4,BZ-BH+6),'red']);

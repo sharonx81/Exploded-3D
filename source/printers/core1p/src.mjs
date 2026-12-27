@@ -1,0 +1,2 @@
+const g='https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454', t='מדריך ההרכבה של CORE One+ דור 2';
+export const SRC={ base:[g,t+', הבסיס'], back:[g,t+', הגב'], bed:[g,t+', המיטה'], xy:[g,t+', CoreXY'], nx:[g,t+', ה-Nextruder'], body:[g,t+', הגוף'], trim:[g,t+', הדלת והמסך'], prod:['https://www.prusa3d.com/product/prusa-core-one-to-prusa-core-one-gen-2/','עמוד השדרוג לדור 2'] };

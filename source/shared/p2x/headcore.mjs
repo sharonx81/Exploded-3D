@@ -1,0 +1,53 @@
+// Toolhead parts that the P2S and the X2D share: carriage halves, extruder with its servo motor, cable chain.
+import { cs,rect,circ,stad,ext,cham,soft,cyl,cone,tube,U,H as HU,gear,path,spring,grid,CrossSection,T,RX,RY,RZ,mat,THREE } from '../../engine/lib.mjs';
+import { P,S,ctx,asm } from '../../engine/reg.mjs';
+import { canMotor,bearing,pcb,loc } from '../../engine/std.mjs';
+import { box,rbox,PI,RU,RL,BA,BB,GZ,HX } from './c.mjs';
+const h=HX;
+export const bx=(a,b,...r)=>box(h+a,h+b,...r), rb=(a,b,...r)=>rbox(h+a,h+b,...r);
+export const headcore=(o)=>{ const X=o.id==='x2d';
+asm('head','ראש ההדפסה');
+ctx({asm:'head',step:7,src:['xaxis']});
+const rods=U(cyl('x',RU,GZ,6.65,-60,90,24),cyl('x',RL,GZ,6.65,-60,90,24)), belts=U(bx(-40,40,BA-4.6,BA+4.6,GZ-3,GZ+3),bx(-40,40,BB-4.6,BB+4.6,GZ-3,GZ+3));
+const cut=U(rods,belts,cyl('z',h,378,9,-60,60,28));
+P('carriage-front','חצי קדמי של גררת הראש','Toolhead carriage, front half',{d:[0,0,0],k:0},[[rb(-27,27,340,411,GZ+.02,4,3,.5,'z').subtract(U(cut,cyl('z',h,378,17,.8,9,40),bx(-22,-8,402,408,1,9),bx(8,22,402,408,1,9),bx(-20,20,343,348,1,9))).add(U(rb(-27,-19,334,342,GZ+.02,4,2,.3,'z'),rb(19,27,334,342,GZ+.02,4,2,.3,'z'))),'black']]);
+P('carriage-rear','חצי אחורי של גררת הראש','Toolhead carriage, rear half',{d:[0,0,-1],k:10},[[rb(-27,27,340,411,-22,GZ-.02,3,.5,'z').subtract(cut).add(U(...[[-22,407],[22,407],[-22,345],[22,345]].map(([a,y])=>cyl('z',h+a,y,3.4,-27,-21.9,14)))),'black']]);
+S('carriage-screw','בורג גררת הראש','Toolhead carriage screw','BT3*8',[[-23,404],[23,404],[-23,388],[23,388],[-23,366],[23,366],[-23,345],[23,345]].map(([a,y])=>[[h+a,y,3],[0,0,1]]),{parent:'carriage-front',basis:'doc'});
+P('belt-clamp','תפס רצועה','Belt clamp',{d:[1,0,0],k:6,basis:'photo'},[[box(-4,4,-4.4,4.4,-2.6,2.6).subtract(U(...[-2.6,0,2.6].map(x=>box(x-.6,x+.6,-5,5,.3,3)))),'dark']],[BA,BB].flatMap(y=>[T(h-22,y,GZ),T(h+22,y,GZ)]));
+S('belt-clamp-screw','בורג תפס הרצועה','Belt clamp screw','BT2*5',[...[BA,BB].flatMap(y=>[-1,1].map(s=>[[h+s*22,y,-22],[0,0,-1]])),[[h-22,375.5,-22],[0,0,-1]],[[h+22,375.5,-22],[0,0,-1]]],{parent:'carriage-rear',basis:'doc',specBasis:'est'});
+// ---- extruder
+ctx({asm:'head',step:7,src:['extr','intro']});
+canMotor('ext-motor','מנוע סרוו X3508 של האקסטרודר','X3508 extruder servo motor',{asm:'head',step:7,src:['intro'],d:[0,0,-1],k:14},mat(T(h,378,-22.4),RX(PI/2)),{r:17.6,len:15,shaft:28.4,sr:1.5,pinion:[26.6,31.6,4,14],m:'blackox'});
+S('ext-motor-screw','בורג מנוע האקסטרודר','Extruder motor screw','M2.5*5',[[0,391],[-11.3,371.5],[11.3,371.5]].map(([a,y])=>[[h+a,y,-9],[0,0,1]]),{parent:'carriage-front',basis:'doc',qtyBasis:'est',src:['screws']});
+P('ext-gear','גלגל שיניים כתום','Helical extruder gear',{d:[0,0,1],k:12,src:['extr']},[[U(gear('z',h-7,359.6,16.6,52,4.4,8.6,1.6,1),tube('z',h-7,359.6,4,1.6,8.6,13,18)),'orange']]);
+const EX=(i)=>rect(h-22+i,h+20-i,348+i,392-i,3-i*.5,12);
+const NX2=h+13; P('ext-housing','גוף האקסטרודר','Extruder housing',{d:[0,0,1],k:16},[[U(ext('z',EX(0),13.2,36).subtract(U(ext('z',EX(1.8),15,40),cyl('z',h-7,359.6,6.2,10,20,24),cyl('y',h-7,26,3,340,400,14),...(X?[cyl('y',NX2,26,2.2,340,400,14)]:[]))),rb(-26,24,384,391,9.4,13.2,2,.3,'z'),rb(-26,-18,344,351,9.4,13.2,2,.3,'z')),'black']]);
+P('ext-drive','גלגל הנעה מפלדה','Drive gear',{d:[0,0,1],k:18},[[U(gear('z',h-7+7.6,359.6,6.6,26,19,27,2.52,.7),tube('z',h-7+7.6,359.6,4,2.52,27,30,18)),'steel']]);
+P('ext-driven','גלגל נגדי מפלדה','Driven gear',{d:[0,0,1],k:18},[[U(gear('z',h-7-7.6,359.6,6.6,26,19,27,2.02,.7),tube('z',h-7-7.6,359.6,4,2.02,27,29,18)),'steel']]);
+P('ext-shaft','ציר ההנעה','Drive shaft',{d:[0,0,1],k:17,basis:'est'},[[cyl('z',h+.6,359.6,2.5,15.2,33,14,.3),'steel'],[gear('z',h+.6,359.6,5.4,18,15.2,18.4,2.45,.8),'steel']]);
+P('ext-bearing','מסב האקסטרודר','Extruder bearing',{d:[0,0,1],k:20},bearing(5,2.52,3).map(([g,m])=>[g.rotate([90,0,0]),m]),[T(h+.6,359.6,33.2)]);
+P('ext-bearing-b','מסב הגלגל הנגדי','Driven gear bearing',{d:[0,0,1],k:20},bearing(4,1.52,2.6).map(([g,m])=>[g.rotate([90,0,0]),m]),[T(h-14.6,359.6,32)]);
+P('ext-driven-shaft','ציר הגלגל הנגדי','Driven gear shaft',{d:[0,0,1],k:19,basis:'est'},[[cyl('z',h-14.6,359.6,1.48,16,34,12,.2),'steel']]);
+P('ext-clamp','גוש הידוק','Clamping block',{d:[0,0,1],k:22},[[rb(-19.6,-9.4,366.6,380,18,31,1.4,.3,'z').subtract(cyl('x',373,24.6,2.6,h-30,h-13,14)),'black']]);
+P('ext-spring','קפיץ הידוק','Pressure spring',{d:[-1,0,0],k:24},[[spring('x',373,24.6,2.3,.4,h-19.4,h-13.2,4,6),'zinc']]);
+P('ext-spring-cap','מכסה מתכת לקפיץ','Metal end cap',{d:[-1,0,0],k:26},[[cyl('x',373,24.6,2.9,h-23.8,h-22.02,16,.2),'zinc']]);
+P('ext-front','מכסה קדמי של האקסטרודר','Extruder front cover',{d:[0,0,1],k:30},[[ext('z',EX(0),36.02,39).subtract(U(cyl('z',h+.6,359.6,3.4,30,37.6,18),bx(5,12,372,384,38.2,40))),'black'],[bx(9,17,384,390,39.01,39.1),'label']]);
+S('ext-front-screw','בורג מכסה האקסטרודר','Extruder front cover screw',X?'BT3*7':'M2*8',[[-19.4,389],[17.4,389],[17.4,351],[-19.4,351]].map(([a,y])=>[[h+a,y,39],[0,0,1]]),{parent:'ext-front',basis:'doc',specBasis:X?'doc':'est',qtyBasis:'est',src:X?['xscrews','extr']:['extr']});
+S('ext-screw','בורג האקסטרודר לגררה','Extruder to carriage screw','BT3*7',[[-24,387.5],[22,387.5],[-23,347.5],[22,391.6]].slice(0,3).map(([a,y])=>[[h+a,y,13.2],[0,0,1]]).concat([[[h+17,353,17],[0,0,1]]]),{parent:'ext-housing',basis:'doc',specBasis:'est',m:'zinc'});
+P('fil-sensor','חיישן פילמנט','Filament sensor',{d:[0,1,0],k:28},[[rb(-15,1,392.02,404,19,33,2,.4).subtract(cyl('y',h-7,26,1.6,380,420,10)),'black'],[rb(-11.4,-2.6,404.02,409,21.6,30.4,4,.5).subtract(cyl('y',h-7,26,2.05,380,420,12)),'dark']]);
+S('fil-sensor-screw','בורג חיישן הפילמנט','Filament sensor screw','BT2*5',[[-13,31],[-1,21]].map(([a,z])=>[[h+a,404,z],[0,1,0]]),{parent:'fil-sensor',basis:'doc'});
+P('fil-sensor-fpc','כבל שטוח של חיישן הפילמנט','Filament sensor flex cable',{d:[0,1,0],k:27},[[U(bx(1,X?7:14,398,398.3,24,30),bx(X?6.7:13.7,X?7:14,392,398.3,24,30)),'copper']]);
+// ---- cable chain and tubes
+ctx({asm:'head',step:9,src:['chain','mc']});
+const Cv=new THREE.CatmullRomCurve3([[-118,-176],[-40,-179],[60,-176],[122,-150],[138,-104],[110,-62],[56,-46],[h+4,-40]].map(([x,z])=>new THREE.Vector3(x,424,z)),false,'centripetal'); const n=34, L=[];
+for(let i=0;i<n;i++){ const p=Cv.getPointAt((i+.5)/n), t=Cv.getTangentAt((i+.5)/n); L.push(mat(T(p.x,p.y,p.z),RY(-Math.atan2(t.z,t.x)))); }
+P('chain-link','חוליה בשרשרת הכבלים','Cable chain link',{d:[0,1,0],k:60,src:['intro','chain']},[[U(box(-5.4,5.4,-5.6,-4.2,-6.4,6.4),box(-4,2.4,4.2,5.6,-6.4,6.4),box(-6.6,4.8,-5.6,5.6,-6.4,-5),box(-6.6,4.8,-5.6,5.6,5,6.4)),'black']],L);
+P('chain-end','קצה השרשרת בקורה האחורית','Cable chain anchor',{d:[0,1,0],k:58,basis:'photo'},[[U(rbox(-140,-120,417.4,430.6,-182,-168,2,.4).subtract(box(-150,-110,420,428,-180,-170)),rbox(-140,-124,411,417.6,-192,-168,2,.3)),'black']]);
+const cv=(y,dz)=>path(Cv.getPoints(26).map(p=>[p.x,424+y,p.z+dz]).concat([[h+2,421+y,-37+dz]]),2.1,{n:7,seg:44});
+P('th-cable','כבל כתום בשרשרת','Orange toolhead cable',{d:[0,1,0],k:56,src:['mc','intro']},[[cv(-1.6,-2),'orange']]);
+P('th-ptfe','צינור PTFE לאורך השרשרת','PTFE tube to the toolhead',{d:[0,1,0],k:64,src:['tube']},[[path([[-130,452,-186],[-116,447,-177],[-40,444,-184],[62,442,-181],[128,440,-152],[146,440,-104],[114,438,-54],[60,440,-8],[h+2,432,18],[h-7,414,26],[h-7,409.4,26]],2,{n:8,seg:46}),X?'ptfe':'ptfe']]);
+P('ptfe-bracket','תושבת צינור PTFE','PTFE tube bracket',{d:[0,1,0],k:62,src:['tube']},[[U(rbox(-140,-108,440,444,-190,-164,2,.3),rbox(-136,-124,444,458,-190,-180,2,.3)).subtract(cyl('z',-130,452,2.1,-200,-170,12)),'black']]);
+S('ptfe-bracket-screw','בורג תושבת הצינור','PTFE bracket screw','BT3*6',[[-136,-169],[-113,-169]].map(([x,z])=>[[x,444,z],[0,1,0]]),{parent:'ptfe-bracket',basis:'est'});
+P('chain-clamp','תפס השרשרת על הראש','Cable chain mount on toolhead',{d:[0,1,0],k:50,basis:'photo'},[[rb(-10,16,411.02,418,-46,-24,3,.5).subtract(cyl('y',h+2,-38,3,400,430,14)),'black']]);
+S('chain-clamp-screw','בורג תפס השרשרת','Cable chain mount screw','BT2*8',[[-6,-28],[12,-28]].map(([a,z])=>[[h+a,418,z],[0,1,0]]),{parent:'chain-clamp',basis:'doc',qtyBasis:'est',src:['screws']});
+};

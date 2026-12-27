@@ -1,0 +1,5071 @@
+{
+ "about_he": "מצאי החלקים של Prusa MINI+. doc = שם החלק מופיע במקור כתוב, photo = נראה בתמונה רשמית, est = הערכה הנדסית. הצורות והמידות בדגם הן הערכה, מלבד מידות הברגים שמסומנות doc וחלקים שבהם geometry_basis הוא doc: מידותיהם נלקחו משרטוט או מקובץ שהיצרן פרסם.",
+ "summary": {
+  "items": 387,
+  "geometry_documented": 81,
+  "part_types": 215,
+  "screws": 136,
+  "screw_types": 12,
+  "by_basis": {
+   "doc": 308,
+   "photo": 14,
+   "est": 65
+  },
+  "screws_size_documented": 112
+ },
+ "parts": [
+  {
+   "id": "ext-y",
+   "name_he": "פרופיל 30x30, 262 מ\"מ",
+   "name_en": "3030 extrusion, 262 mm",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 2,
+   "type": "part",
+   "spec": "262 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "plate-front",
+   "name_he": "לוחית קדמית",
+   "name_en": "Y-plate-front",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "plate-rear",
+   "name_he": "לוחית אחורית",
+   "name_en": "Y-plate-rear",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "plate-front-screw",
+   "name_he": "בורג לוחית קדמית",
+   "name_en": "Front plate screw",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M5*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "plate-rear-screw",
+   "name_he": "בורג לוחית אחורית",
+   "name_en": "Rear plate screw",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M5*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-rod",
+   "name_he": "מוט ציר Y",
+   "name_en": "Y smooth rod, 8 x 279 mm",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 2,
+   "type": "part",
+   "spec": "8x279 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-idler-body",
+   "name_he": "גוף גלגלת Y",
+   "name_en": "Y-belt-idler",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-idler-pulley",
+   "name_he": "גלגלת עם מסב 623",
+   "name_en": "Pulley with 623 bearing, Y axis",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "spec": "623 2Z",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-idler-bearing",
+   "name_he": "מסב 623, גלגלת Y",
+   "name_en": "623 bearing, Y idler",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "spec": "623 2Z",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-idler-axle",
+   "name_he": "בורג ציר גלגלת Y",
+   "name_en": "Y idler axle screw",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-idler-nut",
+   "name_he": "אום נעילה M3: ציר גלגלת Y",
+   "name_en": "M3nN nyloc nut, Y idler axle",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "spec": "M3nN",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-tension-screw",
+   "name_he": "בורג מתיחת רצועה Y",
+   "name_en": "Y belt tension screw",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-tension-nut",
+   "name_he": "אום מרובע M3: מתיחת רצועה Y",
+   "name_en": "M3nS square nut, Y belt tension",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 2,
+   "type": "part",
+   "spec": "M3nS",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-front",
+   "name_he": "מנוע ציר Y",
+   "name_en": "Y axis motor",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "y-motor-stator",
+   "name_he": "מנוע ציר Y: סטטור",
+   "name_en": "Y axis motor stator",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-rotor",
+   "name_he": "מנוע ציר Y: רוטור",
+   "name_en": "Y axis motor rotor",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-shaft",
+   "name_he": "מנוע ציר Y: ציר",
+   "name_en": "Y axis motor shaft",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-bearing",
+   "name_he": "מנוע ציר Y: מסב",
+   "name_en": "Y axis motor bearing",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-rear",
+   "name_he": "מנוע ציר Y: מכסה אחורי",
+   "name_en": "Y axis motor rear cap",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-through",
+   "name_he": "מנוע ציר Y: בורג ארוך",
+   "name_en": "Y axis motor through screw",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*37",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-screw",
+   "name_he": "בורג מנוע Y",
+   "name_en": "Y motor screw",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-pulley",
+   "name_he": "גלגל שיניים GT2-16",
+   "name_en": "GT2-16 pulley, Y axis",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-pulley-grub",
+   "name_he": "בורג עצירה לגלגל Y",
+   "name_en": "Y pulley set screw",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-belt",
+   "name_he": "רצועת שיניים Y",
+   "name_en": "GT2 belt, Y axis, 496 mm",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "spec": "496 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-belt-holder",
+   "name_he": "מחזיק רצועה Y",
+   "name_en": "Y-belt-holder",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-belt-holder-screw",
+   "name_he": "בורג מחזיק רצועה",
+   "name_en": "Y-belt-holder screw",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "foot",
+   "name_he": "רגלית ספוג",
+   "name_en": "Anti-slip foam pad",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 4,
+   "type": "part",
+   "spec": "19x25x8 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "foot-tape",
+   "name_he": "מדבקת הרגלית",
+   "name_en": "Foam pad adhesive",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "slot-nut",
+   "name_he": "אום לפרופיל M3: חיבור עמוד Z",
+   "name_en": "M3nEs profile nut, Z column joint",
+   "assembly": "base",
+   "assembly_he": "בסיס וציר Y",
+   "assembly_step": 1,
+   "quantity": 3,
+   "type": "part",
+   "spec": "M3nE",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-carriage",
+   "name_he": "עגלת ציר Y",
+   "name_en": "Y carriage plate",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-bearing",
+   "name_he": "מסב לינארי LM8UU",
+   "name_en": "LM8UU linear bearing",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 3,
+   "type": "part",
+   "spec": "LM8UU",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-clip",
+   "name_he": "תופסן מסב",
+   "name_en": "Bearing clip",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 3,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-clip-screw",
+   "name_he": "בורג תופסן מסב",
+   "name_en": "Bearing clip screw",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 6,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "y-clip-nut",
+   "name_he": "אום נעילה M3: תופסן מסב",
+   "name_en": "M3nN nyloc nut, Bearing clip",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 6,
+   "type": "part",
+   "spec": "M3nN",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "bed-spacer",
+   "name_he": "עמודון משושה M3x6",
+   "name_en": "Hex spacer, M3x6",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 9,
+   "type": "part",
+   "spec": "M3x6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "bed-spacer-screw",
+   "name_he": "בורג עמודון",
+   "name_en": "Hex spacer screw",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 9,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "heatbed",
+   "name_he": "משטח חימום",
+   "name_en": "Heatbed",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "bed-screw",
+   "name_he": "בורג משטח חימום, Torx",
+   "name_en": "Heatbed screw, Torx",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 9,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "bed-magnet",
+   "name_he": "מגנט משטח",
+   "name_en": "Heatbed magnet",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 20,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "bed-pin",
+   "name_he": "פין יישור ללוח",
+   "name_en": "Sheet locating pin",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "sheet",
+   "name_he": "לוח הדפסה מפלדת קפיץ, PEI",
+   "name_en": "Spring steel print sheet, PEI",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "bed-cover-top",
+   "name_he": "כיסוי כבל עליון",
+   "name_en": "Heatbed-cable-cover-top",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "bed-cover-bottom",
+   "name_he": "כיסוי כבל תחתון",
+   "name_en": "Heatbed-cable-cover-bottom",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "bed-cover-screw",
+   "name_he": "בורג כיסוי כבל המשטח",
+   "name_en": "Heatbed cable cover screw",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "bed-cover-nut",
+   "name_he": "אום נעילה M3: כיסוי כבל המשטח",
+   "name_en": "M3nN nyloc nut, Heatbed cable cover",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "spec": "M3nN",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "bed-lug",
+   "name_he": "נעל כבל למשטח",
+   "name_en": "Heatbed cable terminal",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "bed-lug-screw",
+   "name_he": "בורג נעל כבל",
+   "name_en": "Heatbed cable screw",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "bed-lug-nut",
+   "name_he": "אום נעילה M3: נעל כבל המשטח",
+   "name_en": "M3nN nyloc nut, Heatbed cable",
+   "assembly": "bed",
+   "assembly_he": "משטח חימום",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "spec": "M3nN",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-plate",
+   "name_he": "לוחית אלומיניום תחתונה",
+   "name_en": "Z plate bottom, 5 mm",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "ext-z",
+   "name_he": "פרופיל אנכי 30x30, 289 מ\"מ",
+   "name_en": "3030 Z extrusion, 289 mm",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "spec": "289 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-plate-screw",
+   "name_he": "בורג פרופיל ללוחית",
+   "name_en": "Extrusion to plate screw",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M5*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-rod",
+   "name_he": "מוט ציר Z",
+   "name_en": "Z smooth rod, 10 x 341 mm",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "part",
+   "spec": "10x341 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-top",
+   "name_he": "תושבת עליונה",
+   "name_en": "Z-top",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-top-screw",
+   "name_he": "בורג תושבת עליונה",
+   "name_en": "Z-top screw",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M5*16",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-top-nut",
+   "name_he": "אום מרובע M3: תושבת עליונה",
+   "name_en": "M3nS square nut, Z-top",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "part",
+   "spec": "M3nS",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-front",
+   "name_he": "מנוע ציר Z",
+   "name_en": "Z axis motor",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "z-motor-stator",
+   "name_he": "מנוע ציר Z: סטטור",
+   "name_en": "Z axis motor stator",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-rotor",
+   "name_he": "מנוע ציר Z: רוטור",
+   "name_en": "Z axis motor rotor",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-shaft",
+   "name_he": "מנוע ציר Z: ציר",
+   "name_en": "Z axis motor shaft",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-bearing",
+   "name_he": "מנוע ציר Z: מסב",
+   "name_en": "Z axis motor bearing",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-rear",
+   "name_he": "מנוע ציר Z: מכסה אחורי",
+   "name_en": "Z axis motor rear cap",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-through",
+   "name_he": "מנוע ציר Z: בורג ארוך",
+   "name_en": "Z axis motor through screw",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*37",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "lead-screw",
+   "name_he": "בורג הנעה טרפזי Tr8",
+   "name_en": "Tr8 lead screw of the Z motor",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-screw",
+   "name_he": "בורג מנוע Z",
+   "name_en": "Z motor screw",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-groove-cover",
+   "name_he": "כיסוי תעלת הכבלים",
+   "name_en": "Plastic cable groove cover",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "warning-label",
+   "name_he": "מדבקת אזהרה",
+   "name_en": "Warning label",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-bottom",
+   "name_he": "קופסת הלוח, בסיס העמוד",
+   "name_en": "MINI-Z-bottom, electronics box",
+   "assembly": "elec",
+   "assembly_he": "קופסת האלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-rod-screw",
+   "name_he": "בורג תפיסת מוט Z",
+   "name_en": "Z rod clamping screw",
+   "assembly": "elec",
+   "assembly_he": "קופסת האלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-bottom-nut",
+   "name_he": "אום מרובע M3: תפיסת מוטות Z",
+   "name_en": "M3nS square nut, Z rod clamp",
+   "assembly": "elec",
+   "assembly_he": "קופסת האלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 4,
+   "type": "part",
+   "spec": "M3nS",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "board-nut",
+   "name_he": "אום M3: לוח הבקרה",
+   "name_en": "M3n nut, Buddy board",
+   "assembly": "elec",
+   "assembly_he": "קופסת האלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 4,
+   "type": "part",
+   "spec": "M3n",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "plate-box-screw",
+   "name_he": "בורג לוחית לקופסה",
+   "name_en": "Plate to box screw",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "plate-box-screw2",
+   "name_he": "בורג לוחית לקופסה, אחורי",
+   "name_en": "Plate to box screw, rear",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "plate-base-screw",
+   "name_he": "בורג לוחית לבסיס",
+   "name_en": "Plate to Y extrusion screw",
+   "assembly": "col",
+   "assembly_he": "עמוד ציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "box-base-screw",
+   "name_he": "בורג קופסה לבסיס",
+   "name_en": "Box to Y extrusion screw",
+   "assembly": "elec",
+   "assembly_he": "קופסת האלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*40",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "box-base-screw2",
+   "name_he": "בורג קופסה לבסיס, קדמי",
+   "name_en": "Box to Y extrusion screw, front",
+   "assembly": "elec",
+   "assembly_he": "קופסת האלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "box-foot",
+   "name_he": "רגלית ספוג לעמוד",
+   "name_en": "Anti-slip foam pad under the column",
+   "assembly": "elec",
+   "assembly_he": "קופסת האלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "spec": "19x25x8 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "buddy",
+   "name_he": "לוח בקרה Buddy",
+   "name_en": "Buddy control board",
+   "assembly": "elec",
+   "assembly_he": "קופסת האלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    }
+   ]
+  },
+  {
+   "id": "buddy-screw",
+   "name_he": "בורג לוח הבקרה",
+   "name_en": "Buddy board screw",
+   "assembly": "elec",
+   "assembly_he": "קופסת האלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "power-switch",
+   "name_he": "מפסק הפעלה",
+   "name_en": "Power switch",
+   "assembly": "elec",
+   "assembly_he": "קופסת האלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-bottom-cover",
+   "name_he": "כיסוי הקופסה",
+   "name_en": "Z-bottom-cover",
+   "assembly": "elec",
+   "assembly_he": "קופסת האלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-cable-cover",
+   "name_he": "כיסוי כבלים",
+   "name_en": "Z-bottom-cable-cover",
+   "assembly": "elec",
+   "assembly_he": "קופסת האלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "cover-screw",
+   "name_he": "בורג כיסוי הקופסה",
+   "name_en": "Box cover screw",
+   "assembly": "elec",
+   "assembly_he": "קופסת האלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "power-plug",
+   "name_he": "תקע ספק הכוח",
+   "name_en": "Plug of the external power supply",
+   "assembly": "elec",
+   "assembly_he": "קופסת האלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך חיבור MINI+ מורכבת חלקית",
+     "url": "https://help.prusa3d.com/guide/building-your-mini_177717"
+    }
+   ],
+   "note_he": "ספק הכוח עצמו הוא לבנה חיצונית ואינו חלק מהדגם"
+  },
+  {
+   "id": "lcd-box",
+   "name_he": "בית המסך",
+   "name_en": "Display-box",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "lcd-panel",
+   "name_he": "תצוגה צבעונית 2.4 אינץ'",
+   "name_en": "2.4 in colour display",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "lcd-board",
+   "name_he": "לוח המסך",
+   "name_en": "Display board",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "lcd-encoder",
+   "name_he": "מקודד סיבובי",
+   "name_en": "Rotary encoder",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "lcd-knob",
+   "name_he": "כפתור מסתובב",
+   "name_en": "Knob",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "lcd-screw",
+   "name_he": "בורג בית המסך",
+   "name_en": "Display box screw",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "lcd-nut",
+   "name_he": "אום מרובע M3: בית המסך",
+   "name_en": "M3nS square nut, Display box",
+   "assembly": "lcd",
+   "assembly_he": "מסך",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "spec": "M3nS",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-carriage-front",
+   "name_he": "גררת Z, חלק קדמי",
+   "name_en": "Z-carriage-front",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-carriage-rear",
+   "name_he": "גררת Z, חלק אחורי",
+   "name_en": "Z-carriage-rear",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-carriage-screw",
+   "name_he": "בורג גררת Z",
+   "name_en": "Z-carriage screw",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*30",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-carriage-nut",
+   "name_he": "אום מרובע M3: גררת Z",
+   "name_en": "M3nS square nut, Z-carriage",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 4,
+   "type": "part",
+   "spec": "M3nS",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-carriage-nut2",
+   "name_he": "אום M3: תפיסת מוטות X",
+   "name_en": "M3n nut, X rod clamp",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 4,
+   "type": "part",
+   "spec": "M3n",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-rod-lock",
+   "name_he": "בורג תפיסת מוט X",
+   "name_en": "X rod locking screw",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "z-bearing",
+   "name_he": "מסב לינארי ארוך LM10LUU",
+   "name_en": "LM10LUU linear bearing",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "spec": "LM10LUU",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "trapez-nut",
+   "name_he": "אום טרפזי",
+   "name_en": "Trapezoidal nut",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "trapez-screw",
+   "name_he": "בורג אום טרפזי",
+   "name_en": "Trapezoidal nut screw",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-front",
+   "name_he": "מנוע ציר X",
+   "name_en": "X axis motor",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "x-motor-stator",
+   "name_he": "מנוע ציר X: סטטור",
+   "name_en": "X axis motor stator",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-rotor",
+   "name_he": "מנוע ציר X: רוטור",
+   "name_en": "X axis motor rotor",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-shaft",
+   "name_he": "מנוע ציר X: ציר",
+   "name_en": "X axis motor shaft",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-bearing",
+   "name_he": "מנוע ציר X: מסב",
+   "name_en": "X axis motor bearing",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-rear",
+   "name_he": "מנוע ציר X: מכסה אחורי",
+   "name_en": "X axis motor rear cap",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-through",
+   "name_he": "מנוע ציר X: בורג ארוך",
+   "name_en": "X axis motor through screw",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*37",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-screw",
+   "name_he": "בורג מנוע X",
+   "name_en": "X motor screw",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-pulley",
+   "name_he": "גלגל שיניים GT2-16",
+   "name_en": "GT2-16 pulley, X axis",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-pulley-grub",
+   "name_he": "בורג עצירה לגלגל X",
+   "name_en": "X pulley set screw",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-rod",
+   "name_he": "מוט ציר X",
+   "name_en": "X smooth rod, 8 x 279 mm",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "spec": "8x279 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-end",
+   "name_he": "קצה הזרוע",
+   "name_en": "X-end",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-idler-pulley",
+   "name_he": "גלגלת עם מסב 623",
+   "name_en": "Pulley with 623 bearing, X axis",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "spec": "623 2Z",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-idler-bearing",
+   "name_he": "מסב 623, גלגלת X",
+   "name_en": "623 bearing, X idler",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "spec": "623 2Z",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-idler-screw",
+   "name_he": "בורג ציר גלגלת X",
+   "name_en": "X idler screw",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-idler-nut",
+   "name_he": "אום נעילה M3: גלגלת X",
+   "name_en": "M3nN nyloc nut, X idler",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "spec": "M3nN",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-end-lock",
+   "name_he": "בורג נעילת קצה הזרוע",
+   "name_en": "X-end locking screw",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-end-nut",
+   "name_he": "אום מרובע M3: קצה הזרוע",
+   "name_en": "M3nS square nut, X-end",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "spec": "M3nS",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-end-tension",
+   "name_he": "בורג מתיחת רצועה X",
+   "name_en": "X belt tension screw",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-belt",
+   "name_he": "רצועת שיניים X",
+   "name_en": "GT2 belt, X axis, 561 mm",
+   "assembly": "arm",
+   "assembly_he": "זרוע ציר X",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "spec": "561 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "extruder-rear",
+   "name_he": "גוף המכבש, אחורי",
+   "name_en": "Extruder-rear",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "extruder-front",
+   "name_he": "גוף המכבש, קדמי",
+   "name_en": "Extruder-front",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "spur",
+   "name_he": "גלגל הזנה ושיניים, 48 שיניים",
+   "name_en": "Filament spur, 48 teeth",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "spur-bearing",
+   "name_he": "מסב 625, גלגל הזנה",
+   "name_en": "625 bearing, filament spur",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "spec": "625 2Z",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-front",
+   "name_he": "מנוע המכבש",
+   "name_en": "Extruder motor",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "e-motor-stator",
+   "name_he": "מנוע המכבש: סטטור",
+   "name_en": "Extruder motor stator",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-rotor",
+   "name_he": "מנוע המכבש: רוטור",
+   "name_en": "Extruder motor rotor",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-shaft",
+   "name_he": "מנוע המכבש: ציר",
+   "name_en": "Extruder motor shaft",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-bearing",
+   "name_he": "מנוע המכבש: מסב",
+   "name_en": "Extruder motor bearing",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-rear",
+   "name_he": "מנוע המכבש: מכסה אחורי",
+   "name_en": "Extruder motor rear cap",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-through",
+   "name_he": "מנוע המכבש: בורג ארוך",
+   "name_en": "Extruder motor through screw",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*37",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "pinion",
+   "name_he": "גלגל שיניים למנוע, 18 שיניים",
+   "name_en": "Motor pinion, 18 teeth",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "pinion-grub",
+   "name_he": "בורג עצירה לגלגל המנוע",
+   "name_en": "Pinion set screw",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "extruder-idler",
+   "name_he": "זרוע לחץ",
+   "name_en": "Extruder-idler",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "idler-bearing",
+   "name_he": "מסב 625, זרוע לחץ",
+   "name_en": "625 bearing, idler",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "spec": "625 2Z",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "idler-shaft",
+   "name_he": "ציר זרוע לחץ 5x12",
+   "name_en": "Idler shaft, 5 x 12 mm",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "spec": "5x12 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "idler-tension",
+   "name_he": "בורג לחץ הזנה",
+   "name_en": "Idler tension screw",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*40",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "idler-spring",
+   "name_he": "קפיץ לחץ 5x15",
+   "name_en": "Idler spring, 5 x 15 mm",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "spec": "5x15 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "idler-nut",
+   "name_he": "אום מרובע M3: זרוע לחץ",
+   "name_en": "M3nS square nut, Extruder-idler",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "spec": "M3nS",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "ext-body-screw",
+   "name_he": "בורג גוף המכבש",
+   "name_en": "Extruder body screw",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*25",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "ext-nut",
+   "name_he": "אום M3: גוף המכבש",
+   "name_en": "M3n nut, Extruder",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 3,
+   "type": "part",
+   "spec": "M3n",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-screw",
+   "name_he": "בורג מנוע המכבש",
+   "name_en": "Extruder motor screw",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "ext-mount-screw",
+   "name_he": "בורג מכבש לגררה",
+   "name_en": "Extruder to carriage screw",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*40",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "inspection-door",
+   "name_he": "דלת ביקורת",
+   "name_en": "Inspection-door",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "door-screw",
+   "name_he": "בורג דלת הביקורת",
+   "name_en": "Inspection door screw",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*25",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fit-e",
+   "name_he": "מחבר צינור, מכבש",
+   "name_en": "PTFE fitting, extruder",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fit-e-olive",
+   "name_he": "טבעת אטימה, מכבש",
+   "name_en": "Fitting olive, extruder",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fit-e-nut",
+   "name_he": "אום מחבר, מכבש",
+   "name_en": "Swivel nut, extruder",
+   "assembly": "ext",
+   "assembly_he": "מכבש",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-bearing",
+   "name_he": "מסב לינארי LM8UU",
+   "name_en": "LM8UU linear bearing",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "spec": "LM8UU",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-carriage",
+   "name_he": "עגלת X",
+   "name_en": "X-carriage",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "x-carriage-nut",
+   "name_he": "אום M3: עגלת X",
+   "name_en": "M3n nut, X-carriage",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "spec": "M3n",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "heatsink",
+   "name_he": "גוף קירור הראש החם",
+   "name_en": "Hotend heatsink",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "hotend-screw",
+   "name_he": "בורג הראש החם לעגלה",
+   "name_en": "Hotend to X-carriage screw",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "heatbreak-grub",
+   "name_he": "בורג עצירה לצוואר החום",
+   "name_en": "Heatbreak set screw",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "heatbreak",
+   "name_he": "צוואר חום",
+   "name_en": "Heatbreak",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "heaterblock",
+   "name_he": "גוף חימום",
+   "name_en": "Heater block",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "nozzle",
+   "name_he": "נחיר 0.4 מ\"מ",
+   "name_en": "Nozzle, 0.4 mm",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "heater",
+   "name_he": "גוף חימום קרמי",
+   "name_en": "Heater cartridge",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "heater-grub",
+   "name_he": "בורג תפיסת גוף החימום",
+   "name_en": "Heater clamping screw",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "thermistor",
+   "name_he": "חיישן חום",
+   "name_en": "Hotend thermistor",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "hotend-ptfe",
+   "name_he": "צינור PTFE פנימי",
+   "name_en": "Hotend PTFE tube, 43.4 mm",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "spec": "43.4 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fit-h",
+   "name_he": "מחבר צינור, ראש חם",
+   "name_en": "PTFE fitting, hotend",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fit-h-olive",
+   "name_he": "טבעת אטימה, ראש חם",
+   "name_en": "Fitting olive, hotend",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fit-h-nut",
+   "name_he": "אום מחבר, ראש חם",
+   "name_en": "Swivel nut, hotend",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fan-spacer",
+   "name_he": "מרווח מאוורר",
+   "name_en": "Fan-spacer",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "hotend-fan",
+   "name_he": "מאוורר הראש החם",
+   "name_en": "Hotend fan, 40 mm",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "hotend-fan-rotor",
+   "name_he": "מאוורר הראש החם: להבים",
+   "name_en": "Hotend fan, 40 mm rotor",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "hotend-fan-motor",
+   "name_he": "מאוורר הראש החם: מנוע",
+   "name_en": "Hotend fan, 40 mm motor",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "hotend-fan-screw",
+   "name_he": "בורג מאוורר הראש החם",
+   "name_en": "Hotend fan screw",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fan-spacer-clip",
+   "name_he": "תופסן כבל הראש",
+   "name_en": "Fan-spacer-clip",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fan-spacer-clip-screw",
+   "name_he": "בורג תופסן כבל",
+   "name_en": "Fan-spacer-clip screw",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "print-fan",
+   "name_he": "מאוורר קירור ההדפסה",
+   "name_en": "Print fan, 50 x 15 mm turbine",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "print-fan-lid",
+   "name_he": "מאוורר קירור ההדפסה: מכסה",
+   "name_en": "Print fan, 50 x 15 mm turbine lid",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "print-fan-rotor",
+   "name_he": "מאוורר קירור ההדפסה: מאיץ",
+   "name_en": "Print fan, 50 x 15 mm turbine impeller",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "print-fan-motor",
+   "name_he": "מאוורר קירור ההדפסה: מנוע",
+   "name_en": "Print fan, 50 x 15 mm turbine motor",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "print-fan-ear",
+   "name_he": "אוזן המאוורר",
+   "name_en": "Print fan mounting ear",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "print-fan-screw",
+   "name_he": "בורג מאוורר ההדפסה",
+   "name_en": "Print fan screw",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "minda-holder",
+   "name_he": "מחזיק חיישן המשטח",
+   "name_en": "MINDA-holder",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "minda-screw",
+   "name_he": "בורג הידוק החיישן",
+   "name_en": "Probe clamping screw",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "minda-nut",
+   "name_he": "אום נעילה M3: מחזיק חיישן",
+   "name_en": "M3nN nyloc nut, MINDA-holder",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "spec": "M3nN",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "minda-holder-screw",
+   "name_he": "בורג מחזיק החיישן",
+   "name_en": "MINDA-holder screw",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "pinda",
+   "name_he": "חיישן SuperPINDA",
+   "name_en": "SuperPINDA sensor",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fs-box",
+   "name_he": "קופסת חיישן החוט",
+   "name_en": "FS-box",
+   "assembly": "fs",
+   "assembly_he": "חיישן חוט",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fs-cover",
+   "name_he": "כיסוי חיישן החוט",
+   "name_en": "FS-cover",
+   "assembly": "fs",
+   "assembly_he": "חיישן חוט",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fs-lever",
+   "name_he": "מנוף חיישן החוט",
+   "name_en": "FS-lever",
+   "assembly": "fs",
+   "assembly_he": "חיישן חוט",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fs-ball",
+   "name_he": "כדור פלדה 7 מ\"מ",
+   "name_en": "Steel ball, 7 mm",
+   "assembly": "fs",
+   "assembly_he": "חיישן חוט",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "spec": "7 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fs-magnet",
+   "name_he": "מגנט 10x6x2",
+   "name_en": "Magnet, 10 x 6 x 2",
+   "assembly": "fs",
+   "assembly_he": "חיישן חוט",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "spec": "10x6x2 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fs-sensor",
+   "name_he": "חיישן אינפרה אדום",
+   "name_en": "IR sensor board",
+   "assembly": "fs",
+   "assembly_he": "חיישן חוט",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fs-ptfe",
+   "name_he": "צינור PTFE לחיישן, 15 מ\"מ",
+   "name_en": "Sensor PTFE tube, 15 mm",
+   "assembly": "fs",
+   "assembly_he": "חיישן חוט",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "spec": "15 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fs-screw",
+   "name_he": "בורג קופסת החיישן",
+   "name_en": "Filament sensor box screw",
+   "assembly": "fs",
+   "assembly_he": "חיישן חוט",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fs-board-screw",
+   "name_he": "בורג לוח החיישן",
+   "name_en": "Sensor board screw",
+   "assembly": "fs",
+   "assembly_he": "חיישן חוט",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M2*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "fs-nut",
+   "name_he": "אום מרובע M3: קופסת החיישן",
+   "name_en": "M3nS square nut, Filament sensor box",
+   "assembly": "fs",
+   "assembly_he": "חיישן חוט",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "part",
+   "spec": "M3nS",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "sh-base",
+   "name_he": "בסיס מחזיק הגליל",
+   "name_en": "Base-spoolholder",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "sh-base-in",
+   "name_he": "בסיס פנימי של מחזיק הגליל",
+   "name_en": "Base-spoolholder, inner half",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "sh-rail",
+   "name_he": "מוט מחבר",
+   "name_en": "Rail-spoolholder",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "doc",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "sh-bearing",
+   "name_he": "מסב 608",
+   "name_en": "608 bearing",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 11,
+   "quantity": 4,
+   "type": "part",
+   "spec": "608",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "sh-screw",
+   "name_he": "בורג מחזיק גליל",
+   "name_en": "Spool holder screw",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 11,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "sh-screw2",
+   "name_he": "בורג פנימי של מחזיק הגליל",
+   "name_en": "Spool holder inner screw",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 11,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "sh-nut",
+   "name_he": "אום M3: מחזיק גליל",
+   "name_en": "M3n nut, Spool holder",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 11,
+   "quantity": 4,
+   "type": "part",
+   "spec": "M3n",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "sh-pad",
+   "name_he": "רגלית ספוג למחזיק",
+   "name_en": "Spool holder foam pad",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 11,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ]
+  },
+  {
+   "id": "sp1-flange",
+   "name_he": "דופן גליל 1",
+   "name_en": "Spool flange 1",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ],
+   "note_he": "הגליל להמחשה"
+  },
+  {
+   "id": "sp1-core",
+   "name_he": "ליבת גליל 1",
+   "name_en": "Spool core 1",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ],
+   "note_he": "הגליל להמחשה"
+  },
+  {
+   "id": "sp1-fil",
+   "name_he": "חוט הדפסה 1",
+   "name_en": "Filament 1",
+   "assembly": "spool",
+   "assembly_he": "מחזיק גליל",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    },
+    {
+     "title_he": "קובצי השרטוטים והחלקים המודפסים של Prusa",
+     "url": "https://github.com/prusa3d/Original-Prusa-MINI"
+    }
+   ],
+   "note_he": "הגליל להמחשה"
+  },
+  {
+   "id": "t-bowden",
+   "name_he": "צינור הזנה PTFE, 275 מ\"מ",
+   "name_en": "Bowden PTFE tube, 275 mm",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "spec": "275 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    }
+   ]
+  },
+  {
+   "id": "t-input",
+   "name_he": "צינור כניסת חוט PTFE, 150 מ\"מ",
+   "name_en": "Filament input PTFE tube, 150 mm",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "spec": "150 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c-filament",
+   "name_he": "חוט הדפסה מהגליל",
+   "name_en": "Filament from the spool",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c-head",
+   "name_he": "שרוול כבל הראש 8x700",
+   "name_en": "Print head cable sleeve, 8 x 700 mm",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "spec": "8x700 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c-xm",
+   "name_he": "שרוול כבל מנוע X, 5x300",
+   "name_en": "X motor cable sleeve, 5 x 300 mm",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "spec": "5x300 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c-bed",
+   "name_he": "שרוול כבל המשטח 5x350",
+   "name_en": "Heatbed cable sleeve, 5 x 350 mm",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "spec": "5x350 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c-e",
+   "name_he": "שרוול כבל מנוע המכבש",
+   "name_en": "Extruder motor cable sleeve",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c-ym",
+   "name_he": "כבל מנוע Y",
+   "name_en": "Y motor cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c-lcd",
+   "name_he": "כבל המסך",
+   "name_en": "LCD cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c-fs",
+   "name_he": "כבל חיישן החוט 5x300",
+   "name_en": "Filament sensor cable sleeve, 5 x 300 mm",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "spec": "5x300 mm",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c-pinda",
+   "name_he": "כבל SuperPINDA",
+   "name_en": "SuperPINDA cable",
+   "assembly": "head",
+   "assembly_he": "ראש הדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c-power",
+   "name_he": "כבל ספק הכוח",
+   "name_en": "Power supply cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך חיבור MINI+ מורכבת חלקית",
+     "url": "https://help.prusa3d.com/guide/building-your-mini_177717"
+    }
+   ]
+  },
+  {
+   "id": "c-zip",
+   "name_he": "אזיקון לכבלים",
+   "name_en": "Zip tie",
+   "assembly": "cable",
+   "assembly_he": "כבלים",
+   "assembly_step": 12,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הרכבה MINI+",
+     "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+import { cs,rect,circ,ext,cham,soft,box,rbox,cyl,cone,tube,U,H,path,CrossSection,T,RX,RY,RZ,mat } from '../../engine/lib.mjs';
+import { P,S as S0,ctx } from '../../engine/reg.mjs';
+import { pcb,loc } from '../../engine/std.mjs';
+import { PI,ZB,ZF,REAR,FRONT,PT,fy,nuts,sg,bed52,YC0,BX,zips } from '../../shared/i3.mjs';
+import { lcd2004,topHolder } from '../../shared/i3parts.mjs';
+import { word } from '../../shared/letters.mjs'; import { letK } from '../../shared/i3.mjs';
+const S=(id,he,en,sp,l,o)=>S0(id,he,en,sp,l,{m:'zinc',...o});
+// ---------------- bed cable cover
+const {y0,rear}=bed52({src:['bed'],cy:YC0+1,joints:false,sheet:'pei',edge:'steel'}), bx=BX;
+ctx({asm:'bed',step:5,src:['bed'],basis:'doc'});
+P('bed-cable-bottom','מכסה כבל תחתון','Heatbed-cable-cover',{d:[0,-1,-.3],k:20,geo:'doc'},[[rbox(bx-18,bx+18,y0-9,y0-1,rear-18,rear+18,3,1).subtract(U(rbox(bx-16,bx+16,y0-7.4,y0+1,rear-8,rear+16.4,2,0),cyl('z',bx,y0-1,5,-999,rear,20))),'pblack']]);
+P('bed-cable-top','מכסה כבל עליון','Heatbed-cable-cover-clip',{d:[0,1,-.3],k:22,geo:'doc'},[[rbox(bx-15,bx+15,y0-.9,y0+5.1,rear-18,rear-.3,2,.8).subtract(cyl('z',bx,y0-1,5,-999,rear-5,20)),'pblack']]);
+S('bed-cable-screw','בורג מכסה כבל','Heatbed cable cover screw','M3*10',[-11,11].map(x=>[[bx+x,y0-9,rear-10],[0,-1,0]]),{parent:'bed-cable-bottom'});
+nuts('bed-cable-nut','M3n','מכסה כבל','Heatbed cable cover',[-11,11].map(x=>[[bx+x,y0+3.6,rear-10],[0,1,0]]),{parent:'bed-cable-top',d:[0,1,0],k:23});
+S('bed-lug-screw','בורג כבלי חימום','Heatbed power cable screw','M3*10',[-7,7].map(x=>[[bx+x,y0+4,rear+10],[0,1,0]]),{parent:'bed-plate',head:'pan'});
+P('bed-lug-washer','דיסקית M3','Washer 3.2 / 9 / 0.8',{d:[0,-1,0],k:15,spec:'3.2x9x0.8 mm'},[[tube('y',0,0,4.5,1.6,-.8,0,18),'zinc']],[-7,7].map(x=>T(bx+x,y0-1.1,rear+10)));
+nuts('bed-lug-nut','M3nN','כבלי חימום','Heatbed power cable',[-7,7].map(x=>[[bx+x,y0-3.4,rear+10],[0,-1,0]]),{parent:'bed-plate',d:[0,-1,0],k:17});
+P('bed-lug','נעל כבל','Cable eyelet',{d:[0,-1,0],k:14},[[U(tube('y',0,0,3.6,1.6,-1,0,16),box(-1.6,1.6,-1,0,-9,-3)),'copper']],[-7,7].map(x=>T(bx+x,y0-.05,rear+10)));
+P('bed-therm','חיישן חום למשטח','Heatbed thermistor',{d:[0,-1,0],k:12},[[U(cyl('y',bx,20,2,y0-1.8,y0-.04,12),path([[bx,y0-1,18],[bx+4,y0-1.2,-20],[bx+10,y0-1.3,-60],[bx+2,y0-1.5,rear+22]],.7,{n:6})),'white']]);
+P('bed-zip','אזיקון כבל המשטח','Heatbed cable zip tie',{d:[0,0,-1],k:26,basis:'est'},[[tube('z',bx,y0-1,6.2,5.1,rear-21,rear-18.6,20),'black']]);
+export const BED_CABLE=[bx,y0-1,rear-18];
+// ---------------- Einsy case, upright behind the left leg, door outward
+ctx({asm:'elec',step:15,src:['ein'],basis:'doc'});
+const xi=-138, xo=-176, ey0=fy(42), ey1=fy(162), ez0=ZB-101, ez1=ZB-.05, zc=(ez0+ez1)/2;
+const vent=(a,b,y0_,y1_,rows)=>U(...[...Array(rows)].flatMap((_,r)=>[...Array(12)].map((_,i)=>{ const h=(y1_-y0_)/rows; return box(a,b,y0_+r*h+3,y0_+(r+1)*h-3,ez0+14+i*6.4,ez0+17+i*6.4); })));
+P('einsy-base','קופסת Einsy','Einsy-base',{d:[0,0,0],k:0,geo:'doc'},[[box(xo,xi,ey0,ey1,ez0,ez1).subtract(U(box(xo-1,xi-2.2,ey0+2.2,ey1-2.2,ez0+2.2,ez1-2.2),vent(xi-5,xi+3,ey0+18,ey1-22,3),box(xo-1,xi-8,ey0+26,ey0+44,ez0-3,ez0+4),box(xo-1,xo+22,ey0-1,ey0+4,ez0+20,ez0+80))).add(U(cyl('y',xi-22,ez0+20,13,ey1-1,ey1+10,28).intersect(box(xi-22,xi+20,0,999,-999,999)),cyl('z',xi-22,ey0+66,12,ez0-10,ez0+.1,28).intersect(box(xi-22,xi+20,0,999,-999,999)))).subtract(U(cyl('y',xi-22,ez0+20,6.6,ey1-4,ey1+20,24),cyl('z',ey0+66,0,0.1,0,1,3),cyl('z',xi-22,ey0+66,5.2,ez0-20,ez0+4,24))),'pblack']]);
+const EM=mat(T(xi-7,(ey0+ey1)/2,zc),RZ(PI/2)), eh=[[-50,-42],[50,-42],[-50,42],[50,42]];
+P('einsy','לוח האם EINSY RAMBo','EINSY RAMBo board',{d:[-1,0,0],k:10},pcb(110,92,{holes:eh,chips:[[4,6,15,15,1.6],[-22,-26,7,7,1.2],[-22,-9,7,7,1.2],[-22,8,7,7,1.2],[-22,25,7,7,1.2],[26,-10,9,9,1.2]],blacks:[[30,34,34,10,9],[-46,-24,9,12,8],[-46,-6,9,12,8],[-46,12,9,12,8]],conns:[[46,-26,8,12,7],[46,-8,8,12,7],[30,16,12,6,6],[12,-38,20,7,7]],caps:[[-6,-34,5,11],[-6,-20,5,11],[44,12,4,9]],fill:44}),[EM]);
+P('einsy-heatsink','גוף קירור לדרייבר','Driver heatsink',{d:[-1,0,0],k:12,basis:'est'},[[U(box(-4,4,2.9,4,-4,4),...[-3,-1,1,3].map(x=>box(x-.4,x+.4,3.9,9,-4,4))),'anod']],[-26,-9,8,25].map(z=>mat(EM,T(-22,0,z))));
+S('einsy-screw','בורג לוח האם','EINSY board screw','M3*10',loc(EM,eh.map(([x,z])=>[[x,1.6,z],[0,1,0]])),{parent:'einsy'});
+nuts('einsy-nut','M3n','קופסת Einsy','Einsy-base',loc(EM,eh.map(([x,z])=>[[x,-2.2,z],[0,1,0]])),{parent:'einsy-base',d:[1,0,0],k:3});
+P('einsy-standoff','עמודון בקופסה','Board post of the case',{d:[1,0,0],k:2,basis:'photo'},[[tube('y',0,0,4,1.6,-4.75,-.05,14),'pblack']],eh.map(([x,z])=>mat(EM,T(x,0,z))));
+nuts('einsy-nuts','M3nS','מחזיקי הכבלים','Cable holders of the case',[...sg.map(s=>[[xi-19,ey1+5,ez0+20+s*9.6],[1,0,0]]),...sg.map(s=>[[xi-19,ey0+66+s*8.4,ez0-5],[1,0,0]])],{parent:'einsy-base',d:[1,0,0],k:4});
+S('einsy-frame-screw','בורג קופסה לשלדה','Einsy-base to frame screw','M3*10',[[-142.1,67.8],[-142.1,161.8-24]].map(([x,y])=>[[x,fy(y),ZF],[0,0,1]]),{parent:'einsy-base'});
+P('einsy-door','דלת קופסת Einsy','Einsy-door',{d:[-1,0,0],k:30,geo:'doc'},[[box(xo-16,xo-.05,ey0,ey1,ez0,ez1-6).subtract(U(box(xo-13.8,xo+1,ey0+2.2,ey1-2.2,ez0+2.2,ez1-8.2),vent(xo-18,xo-12,ey0+18,ey1-22,3))),'pblack']]);
+nuts('einsy-door-nut','M3nS','דלת הקופסה','Einsy-door',[[[xo-8,ey0+9,ez0+8],[1,0,0]]],{parent:'einsy-door',d:[-1,0,0],k:31});
+S('einsy-door-screw','בורג סגירת הדלת','Einsy-door screw','M3*40',[[[xo-16,ey1-9,ez0+7],[-1,0,0]]],{parent:'einsy-door'});
+const hin=(y,id,he,en)=>P(id,he,en,{d:[-1,0,.3],k:34,geo:'doc'},[[U(H(box(xo-9,xo+1,y,y+16,ez1-1.4,ez1),cyl('y',xo-9,ez1-4,3.6,y,y+16,20)),cyl('y',xo-9,ez1-4,1.9,y+(id.endsWith('top')?-9:16),y+(id.endsWith('top')?0:25),14)),'pblack']]);
+hin(ey0+4,'einsy-hinge-bottom','ציר דלת תחתון','Einsy-hinge-bottom'); hin(ey1-20,'einsy-hinge-top','ציר דלת עליון','Einsy-hinge-top');
+S('einsy-hinge-screw','בורג ציר הדלת','Einsy hinge screw','M3*10',[ey0+12,ey1-12].map(y=>[[xo-2,y,ZF],[0,0,1]]),{parent:'einsy-hinge-top'});
+const clip=ext('z',CrossSection.union([circ(0,0,13,28).intersect(rect(-14,0,-14,14))]).subtract(circ(0,0,5.1,24)),0,9);
+P('heatbed-cable-clip','תופסן כבל המשטח','Heatbed-cable-clip',{d:[-1,0,0],k:20,geo:'doc'},[[clip,'pblack']],[T(xi-22.05,ey0+66,ez0-9.8)]);
+P('extruder-cable-clip','תופסן כבל הראש','Extruder-cable-clip',{d:[-1,0,0],k:21,geo:'doc'},[[ext('y',circ(0,0,14,28).intersect(rect(-15,0,-15,15)).subtract(circ(0,0,6.7,24)),0,10),'pblack']],[T(xi-22.05,ey1+.1,ez0+20)]);
+S('heatbed-clip-screw','בורג תופסן כבל המשטח','Heatbed-cable-clip screw','M3*10',sg.map(s=>[[xi-29.4,ey0+66+s*8.4,ez0-5],[-1,0,0]]),{parent:'heatbed-cable-clip'});
+S('extruder-clip-screw','בורג תופסן כבל הראש','Extruder-cable-clip screw','M3*10',sg.map(s=>[[xi-31.4,ey1+5,ez0+20+s*9.6],[-1,0,0]]),{parent:'extruder-cable-clip'});
+// ---------------- display
+const LM=mat(T(0,fy(17),FRONT+PT+33),RX(PI/4));
+lcd2004(LM,{src:['lcd'],step:14,screwBoard:2,name:CrossSection.union([word('M',9,1.6),letK(9,1.6).translate([9.2,0]),word('3S',9,1.6).translate([16.8,0])])});
+const under=box(-99,99,-70,-13.02,-99,99).transform([...LM.elements]);
+const supp=(s)=>ext('x',cs([[FRONT+PT+.05,fy(9)],[FRONT+PT+10,fy(9)],[FRONT+PT+52,fy(-6)],[FRONT+PT+54,fy(-3)],[FRONT+PT+17,fy(37)],[FRONT+PT+.05,fy(33)]]),s*60-7,s*60+7).subtract(ext('x',cs([[FRONT+PT+9,fy(15)],[FRONT+PT+33,fy(5)],[FRONT+PT+15,fy(25)],[FRONT+PT+9,fy(26)]]),s*60-9,s*60+9)).intersect(under);
+sg.forEach((s,i)=>P('lcd-support-'+'lr'[i],'תמיכת מסך '+['שמאלית','ימנית'][i],'LCD-support, '+['left','right'][i],{d:[0,-.4,-1],k:20,geo:'doc'},[[supp(s),'porange']]));
+S('lcd-support-screw','בורג תמיכת מסך','LCD-support to plate screw','M3*10',sg.flatMap(s=>[16.2,27.2].map(y=>[[s*60,fy(y),FRONT-.02],[0,0,-1]])),{parent:'lcd-support-l'});
+nuts('lcd-nut','M3nS','תמיכת מסך','LCD-support',sg.flatMap(s=>[16.2,27.2].map(y=>[[s*60,fy(y),FRONT+PT+2.6],[0,0,1]])),{parent:'lcd-support-l',d:[0,1,0],k:22});
+// ---------------- spools on the double holder
+export const TH=topHolder({src:['ein'],step:16});
+export const EB={xi,ey0,ey1,ez0,ez1};

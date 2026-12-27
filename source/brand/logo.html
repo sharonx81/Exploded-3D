@@ -1,0 +1,22 @@
+<!DOCTYPE html><meta charset="utf-8"><style>
+@font-face{font-family:R;src:url(../page/fonts/rubik-latin-700-normal.woff2);font-weight:700}
+*{margin:0;box-sizing:border-box}html,body{background:transparent}body{width:1200px;height:1024px;position:relative;font-family:R}
+canvas,img,svg{position:absolute;left:0;top:0}h1{position:absolute;left:0;right:0;text-align:center;color:#fff;line-height:1;font-weight:700;text-shadow:0 4px 26px #000c,0 1px 3px #0009;white-space:nowrap}
+</style><body><script>
+// ?kind=badge (1024 square, rounded) or link (1200x630, with the name)
+const q=new URLSearchParams(location.search),link=q.get('kind')==='link',name=q.get('name')||'Exploded 3D',W=link?1200:1024,H=link?630:1024,N='http://www.w3.org/2000/svg';
+const box=document.createElement('div');box.style.cssText=`position:absolute;left:0;top:0;overflow:hidden;width:${W}px;height:${H}px;${link?'':'border-radius:230px;'}`;document.body.append(box);
+// the machine picture is 1600 square; the laser crosses it at (800,672) with slope .27
+const M=link?560:985,mx=link?600-M*.485:W/2-M*.474,my=link?-31:-18,k=M/1600,lx=mx+800*k,ly=my+672*k,T=.27,X=y=>lx-(y-ly)*T;
+const s=document.createElementNS(N,'svg');s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.setAttribute('width',W);s.setAttribute('height',H);
+const u=link?1:1.55,gl=[ly+(link?118:205)][0],back=`<defs><radialGradient id="a" gradientUnits="userSpaceOnUse" cx="${lx-W*.2}" cy="${H*.5}" r="${W*.62}"><stop offset="0" stop-color="#6fa09e"/><stop offset=".45" stop-color="#3a605e"/><stop offset="1" stop-color="#11201f"/></radialGradient><radialGradient id="b" gradientUnits="userSpaceOnUse" cx="${lx+W*.2}" cy="${H*.5}" r="${W*.62}"><stop offset="0" stop-color="#ad7350"/><stop offset=".45" stop-color="#73472f"/><stop offset="1" stop-color="#25150f"/></radialGradient><filter id="f" x="-400%" width="900%"><feGaussianBlur stdDeviation="${17*u}"/></filter><filter id="g" x="-400%" width="900%"><feGaussianBlur stdDeviation="${5*u}"/></filter></defs>
+<path fill="url(#a)" d="M0 0H${X(0)}L${X(H)} ${H}H0z"/><path fill="url(#b)" d="M${W} 0H${X(0)}L${X(H)} ${H}H${W}z"/>
+<path d="M${X(-20)} -20L${X(H+20)} ${H+20}" stroke="#ffab1e" stroke-width="${30*u}" opacity=".7" filter="url(#f)"/><path d="M${X(-20)} -20L${X(H+20)} ${H+20}" stroke="#ffc62e" stroke-width="${10*u}" filter="url(#g)"/><path d="M${X(-20)} -20L${X(H+20)} ${H+20}" stroke="#fff6d0" stroke-width="${4.4*u}"/>`;
+s.innerHTML=back;box.append(s);
+const im=new Image();im.src='machine.png';im.style.cssText=`left:${mx}px;top:${my}px;width:${M}px;filter:drop-shadow(0 ${14*u}px ${16*u}px #0008)`;box.append(im);
+let r=23;const R=()=>(r=r*16807%2147483647)/2147483647,sx=X(gl);let f=`<defs><radialGradient id="c"><stop offset="0" stop-color="#fffbe6"/><stop offset=".14" stop-color="#ffe08a"/><stop offset=".3" stop-color="#ffc62e" stop-opacity=".6"/><stop offset="1" stop-color="#ffab1e" stop-opacity="0"/></radialGradient></defs><path d="M${X(-20)} -20L${X(H+20)} ${H+20}" stroke="#fffbe6" stroke-width="${3.4*u}"/><circle cx="${sx}" cy="${gl}" r="${92*u}" fill="url(#c)"/>`;
+for(let i=0;i<70;i++){const a=-Math.PI*(-.06+1.12*R()),d=(22+R()*R()*150)*u,l=(6+R()*17)*u,x=sx+Math.cos(a)*d*1.25,y=gl+Math.sin(a)*d*.8+d*d*.0012/u;f+=`<path d="M${x} ${y}l${Math.cos(a)*l} ${Math.sin(a)*l*.7}" stroke="${R()>.4?'#ffd257':'#fff3c0'}" stroke-width="${(1.8+R()*2.4)*u}" stroke-linecap="round" opacity="${.55+.45*R()}"/>`}
+const t=document.createElementNS(N,'svg');t.setAttribute('viewBox',`0 0 ${W} ${H}`);t.setAttribute('width',W);t.setAttribute('height',H);t.innerHTML=f;box.append(t);
+const ready=[im.decode()];if(link){const h=document.createElement('h1');h.textContent=name;box.append(h);ready.push(document.fonts.load('700 100px R').then(()=>{for(let z=104;z>40;z-=2){h.style.fontSize=z+'px';h.style.letterSpacing=-z*.02+'px';const g=document.createRange();g.selectNodeContents(h);if(g.getBoundingClientRect().width<=590){h.style.top=(560-z/2)+'px';break}}}))}
+Promise.all(ready).then(()=>{document.title='ready'});
+</script>

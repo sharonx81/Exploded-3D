@@ -1,0 +1,15 @@
+{
+ "id": "xl",
+ "brand": "prusa",
+ "name": "XL",
+ "sub": "חמישה ראשים",
+ "series": "XL",
+ "theme": {
+  "c": "#6a5a56",
+  "e": "#1f1a18",
+  "a": "#ffb596"
+ },
+ "items": 1458,
+ "screws": 545,
+ "bytes": 3126228
+}

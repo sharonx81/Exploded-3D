@@ -1,0 +1,15 @@
+{
+ "id": "h2c",
+ "brand": "bambu",
+ "name": "H2C",
+ "sub": "Vortek עם 7 הוטאנדים · AMS 2 Pro",
+ "series": "H",
+ "theme": {
+  "c": "#7a5a52",
+  "e": "#241816",
+  "a": "#ffb29a"
+ },
+ "items": 1348,
+ "screws": 445,
+ "bytes": 4760128
+}

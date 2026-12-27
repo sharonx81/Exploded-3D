@@ -1,0 +1,29 @@
+<!DOCTYPE html><meta charset="utf-8"><style>
+@font-face{font-family:R;src:url(../page/fonts/rubik-latin-700-normal.woff2);font-weight:700}
+*{margin:0;box-sizing:border-box}body{width:1200px;height:630px;overflow:hidden;position:relative;background:#111;font-family:R}
+.s{position:absolute;inset:0}.l{background:radial-gradient(48% 74% at 21% 56%,#6f9b9b,#365654 50%,#132120 100%);clip-path:polygon(0 0,628px 0,572px 630px,0 630px)}
+.r{background:radial-gradient(48% 74% at 79% 56%,#b9825f,#6c4632 50%,#251712 100%);clip-path:polygon(628px 0,1200px 0,1200px 630px,572px 630px)}
+img{position:absolute;filter:saturate(1.3) drop-shadow(0 16px 20px #0007)}.a{left:8px;top:58px;width:412px}.b{right:0;top:50px;width:424px}
+svg{position:absolute;inset:0}h1{position:absolute;left:0;right:0;top:392px;text-align:center;color:#fff;font-size:132px;line-height:1;letter-spacing:-3px;font-weight:700;text-shadow:0 4px 26px #000c,0 1px 3px #0008}
+</style><div class="s l"></div><div class="s r"></div><img class="a" src="../page/thumbs/a1mini.webp"><img class="b" src="../page/thumbs/mk4s.webp">
+<svg id="g" viewBox="0 0 1200 630"><defs><filter id="b" x="-300%" width="700%" y="-10%" height="120%"><feGaussianBlur stdDeviation="16"/></filter><filter id="b2" x="-300%" width="700%" y="-10%" height="120%"><feGaussianBlur stdDeviation="5"/></filter><filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity=".55"/></filter><radialGradient id="glow"><stop offset="0" stop-color="#fff3c0"/><stop offset=".18" stop-color="#ffd257" stop-opacity=".95"/><stop offset="1" stop-color="#ffab1e" stop-opacity="0"/></radialGradient></defs></svg><h1></h1>
+<script>
+const N='http://www.w3.org/2000/svg',g=document.getElementById('g'),q=new URLSearchParams(location.search),name=q.get('name')||'Exploded';
+const h=document.querySelector('h1');h.textContent=name;const fit=()=>{let f=132;while(f>50){h.style.fontSize=f+'px';const r=document.createRange();r.selectNodeContents(h);if(r.getBoundingClientRect().width<=600)break;f-=2}h.style.top=(520-f/2)+'px'};
+const E=(t,a,p=g)=>{const e=document.createElementNS(N,t);for(const k in a)e.setAttribute(k,a[k]);p.append(e);return e};
+const line=(w,c,f)=>E('line',{x1:628,y1:-10,x2:572,y2:640,stroke:c,'stroke-width':w,...(f?{filter:`url(#${f})`}:{})});
+line(26,'#ffab1e','b').setAttribute('opacity',.75);line(9,'#ffc62e','b2');line(4,'#fff6d0');
+// the cube, cut in two by the laser
+const s=142,k=s*.866,cx=606,cy=224,G=31,root=E('g',{transform:`rotate(5 ${cx} ${cy})`,filter:'url(#sh)'});
+const half=(d,cols,edge)=>{const o=E('g',{transform:`translate(${cx+d*G} ${cy})`},root),P=(p,f,x={})=>E('polygon',{points:p.map(v=>[v[0]*d,v[1]].join()).join(' '),fill:f,...x},o);
+ P([[0,-s],[k,-s/2],[0,0]],cols[0]);P([[0,0],[k,-s/2],[k,s/2],[0,s]],cols[1]);
+ for(let i=1;i<6;i++){const y=i*s/6;E('line',{x1:0,y1:y,x2:k*d,y2:y-s/2,stroke:cols[2],'stroke-width':3,opacity:.55},o)}
+ E('polyline',{points:`0,${-s} 0,${s}`,stroke:'#ffe48a','stroke-width':6,fill:'none','stroke-linecap':'round'},o);
+ E('polyline',{points:`0,${-s} 0,${s}`,stroke:'#ffc62e','stroke-width':16,fill:'none',opacity:.6,filter:'url(#b2)'},o)};
+half(-1,['#c9f7e8','#4fc3a4','#2b8d75']);half(1,['#ffd9b4','#ff8a3d','#c9571b']);
+// the laser goes on in front, with its sparks
+const sx=y=>628-56*y/630;E('line',{x1:sx(60),y1:60,x2:sx(410),y2:410,stroke:'#ffc62e','stroke-width':11,filter:'url(#b2)'});E('line',{x1:sx(50),y1:50,x2:sx(420),y2:420,stroke:'#fffbe6','stroke-width':4.5});
+E('circle',{cx:sx(388),cy:388,r:74,fill:'url(#glow)'});let r=11;const R=()=>(r=r*16807%2147483647)/2147483647;
+for(let i=0;i<64;i++){const a=-Math.PI*(.04+.92*R()),d=26+R()*R()*170,l=7+R()*17,x=sx(388)+Math.cos(a)*d*1.25,y=388+Math.sin(a)*d*.62+d*d*.0011;E('line',{x1:x,y1:y,x2:x+Math.cos(a)*l,y2:y+Math.sin(a)*l*.6,stroke:R()>.4?'#ffd257':'#fff3c0','stroke-width':2+R()*2.6,'stroke-linecap':'round',opacity:.55+.45*R()})}
+document.fonts.load('700 100px R').then(()=>{fit();document.title='ready'});
+</script>

@@ -1,0 +1,15 @@
+{
+ "id": "core1l",
+ "brand": "prusa",
+ "name": "CORE One L+",
+ "sub": "300 על 300 מ״מ, מיטת AC",
+ "series": "CORE One",
+ "theme": {
+  "c": "#3f5566",
+  "e": "#121a21",
+  "a": "#ffab80"
+ },
+ "items": 789,
+ "screws": 303,
+ "bytes": 2850660
+}

@@ -1,0 +1,10 @@
+import { sources } from '../../engine/reg.mjs';
+import { SRC } from '../../shared/xl/src.mjs'; const {plus,shop,encl,blog,...mine}=SRC; sources({...mine,plus,shop});
+import { frame } from '../../shared/xl/frame.mjs'; import { zaxis } from '../../shared/xl/z.mjs'; import { heatbed } from '../../shared/xl/bed.mjs'; import { corexy } from '../../shared/xl/xy.mjs';
+import { xaxis,tools,docks,bundles } from '../../shared/xl/head.mjs'; import { rear } from '../../shared/xl/rear.mjs'; import { fan,splitSides } from '../../shared/xl/util.mjs'; import { lcd,panels,spools } from '../../shared/xl/trim.mjs';
+const o={plus:false}; frame(o); zaxis(o); lcd(o); rear(o); heatbed(o); corexy(o); xaxis(o); docks(o); tools(o); bundles(o); panels(o); spools(o);
+splitSides(['panels','spools'],['right','צד ימין: פאנל, חיישנים וגלילים'],['left','צד שמאל: פאנל, חיישנים וגלילים']);
+export const meta={ name:'XL', sub:'חמישה ראשים', series:'XL', first:'upright-screw', cut:[.5,.5,.5], view:[-.5,.3,1], note:'גרסת חמישה ראשים, לפי מדריכי ההרכבה וההחלפה של Prusa. רוב מידות הברגים מהמדריכים. גרסאות של ראש אחד או שניים שונות במספר הראשים, הספקים והתחנות. מנגנון הראש מבפנים, הלוחות וברגי המסילות הם הערכה, וצבעי הפילמנט לדוגמה.' };
+export const steps=['','בסיס','ארבעה עמודים','מסילות, מנועים וברגי ציר Z','זרועות שנושאות את המיטה','מסך וכבלים בבסיס','גב, ספקים ולוח ראשי','מיטה: מגש ו-16 אריחים','מיטה: לוח בקרה וחיבור לזרועות','משטח פלדה','מסגרת CoreXY ומסילות Y','מנועי XY וציר X','מותחנים ומחליף הכלים','רצועות ותחנות העגינה','חמשת הראשים, תאורה ושרשרת כבלים','צרורות כבלים וכיסויים עליונים','פאנלי צד וכיסויי חריצים','חיישני פילמנט וצינורות','גלילים'];
+export const dir=fan;
+export const layout=[['frame',[0,0,0]],['bed',[0,-.1,1]],['xy',[0,1,0]],['z',[-1,-.35,0]],['x',[0,.7,1]],['docks',[0,.3,-1]],['tools',[0,1,.2]],['cables',[0,1,0]],['rear',[0,0,-1]],['lcd',[0,-.3,1]],['right',[1,.25,0]],['left',[-.8,.6,0]]];

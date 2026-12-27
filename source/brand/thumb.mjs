@@ -1,0 +1,7 @@
+// logo and link preview picture: node brand/thumb.mjs "Name"  -> brand/logo.png (1024, clear corners) and page/preview.jpg (1200x630)
+import puppeteer from 'puppeteer-core'; import chromium from '@sparticuz/chromium'; import http from 'http'; import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
+const root=path.join(path.dirname(fileURLToPath(import.meta.url)),'..'), ty={'.html':'text/html','.webp':'image/webp','.png':'image/png','.woff2':'font/woff2'};
+const srv=http.createServer((q,r)=>{const f=path.join(root,decodeURIComponent(q.url.split('?')[0]));if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':ty[path.extname(f)]||'text/plain'});r.end(fs.readFileSync(f))}).listen(0);
+const b=await puppeteer.launch({executablePath:await chromium.executablePath(),headless:'shell',args:['--no-sandbox']}),p=await b.newPage(); p.on('pageerror',e=>console.log('ERR',e.message));
+for(const [kind,w,h,o] of [['badge',1024,1024,{path:root+'/brand/logo.png',omitBackground:true}],['link',1200,630,{path:root+'/page/preview.jpg',type:'jpeg',quality:91}]]){ await p.setViewport({width:w,height:h}); await p.goto(`http://localhost:${srv.address().port}/brand/logo.html?kind=${kind}&name=${encodeURIComponent(process.argv[2]||'Exploded 3D')}`,{waitUntil:'load'}); await p.waitForFunction('document.title==="ready"'); await p.screenshot(o); }
+await b.close(); srv.close(); console.log(fs.statSync(root+'/page/preview.jpg').size);

@@ -1,0 +1,15 @@
+{
+ "id": "sl1s",
+ "brand": "prusa",
+ "name": "SL1S",
+ "sub": "SPEED, מדפסת שרף",
+ "series": "שרף",
+ "theme": {
+  "c": "#51586a",
+  "e": "#171a21",
+  "a": "#ffb27d"
+ },
+ "items": 399,
+ "screws": 187,
+ "bytes": 1448016
+}

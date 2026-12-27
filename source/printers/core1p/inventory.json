@@ -1,0 +1,7369 @@
+{
+ "about_he": "מצאי החלקים של Prusa CORE One+. doc = שם החלק מופיע במקור כתוב, photo = נראה בתמונה רשמית, est = הערכה הנדסית. הצורות והמידות בדגם הן הערכה, מלבד מידות הברגים שמסומנות doc וחלקים שבהם geometry_basis הוא doc: מידותיהם נלקחו משרטוט או מקובץ שהיצרן פרסם.",
+ "summary": {
+  "items": 791,
+  "geometry_documented": 0,
+  "part_types": 376,
+  "screws": 322,
+  "screw_types": 20,
+  "by_basis": {
+   "doc": 676,
+   "photo": 39,
+   "est": 76
+  },
+  "screws_size_documented": 282
+ },
+ "parts": [
+  {
+   "id": "post-rl",
+   "name_he": "פרופיל אחורי שמאלי",
+   "name_en": "Rear profile (left)",
+   "assembly": "frame",
+   "assembly_he": "שלדת פלדה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "post-rr",
+   "name_he": "פרופיל אחורי ימני",
+   "name_en": "Rear profile (right)",
+   "assembly": "frame",
+   "assembly_he": "שלדת פלדה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "post-rear-screw",
+   "name_he": "בורג פרופיל אחורי לבסיס",
+   "name_en": "Rear profile screw",
+   "assembly": "frame",
+   "assembly_he": "שלדת פלדה",
+   "assembly_step": 4,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "post-fl",
+   "name_he": "פרופיל קדמי שמאלי",
+   "name_en": "Front profile (left)",
+   "assembly": "frame",
+   "assembly_he": "שלדת פלדה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "post-fr",
+   "name_he": "פרופיל קדמי ימני",
+   "name_en": "Front profile (right)",
+   "assembly": "frame",
+   "assembly_he": "שלדת פלדה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "post-front-screw",
+   "name_he": "בורג פרופיל קדמי",
+   "name_en": "Front profile screw",
+   "assembly": "frame",
+   "assembly_he": "שלדת פלדה",
+   "assembly_step": 12,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "top-f",
+   "name_he": "פרופיל עליון קדמי",
+   "name_en": "Top front profile",
+   "assembly": "frame",
+   "assembly_he": "שלדת פלדה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "top-r",
+   "name_he": "פרופיל עליון אחורי",
+   "name_en": "Top rear profile",
+   "assembly": "frame",
+   "assembly_he": "שלדת פלדה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "top-le",
+   "name_he": "פרופיל עליון שמאלי",
+   "name_en": "Top left profile",
+   "assembly": "frame",
+   "assembly_he": "שלדת פלדה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "top-ri",
+   "name_he": "פרופיל עליון ימני",
+   "name_en": "Top right profile",
+   "assembly": "frame",
+   "assembly_he": "שלדת פלדה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "top-corner-screw",
+   "name_he": "בורג פינה של המסגרת העליונה",
+   "name_en": "Top frame corner screw",
+   "assembly": "frame",
+   "assembly_he": "שלדת פלדה",
+   "assembly_step": 12,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "top-post-screw",
+   "name_he": "בורג מסגרת עליונה לעמודים",
+   "name_en": "Top frame to post screw",
+   "assembly": "frame",
+   "assembly_he": "שלדת פלדה",
+   "assembly_step": 12,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "top-rivet",
+   "name_he": "ניט ניילון למסגרת העליונה",
+   "name_en": "Nylon rivet, top rear profile",
+   "assembly": "frame",
+   "assembly_he": "שלדת פלדה",
+   "assembly_step": 12,
+   "quantity": 3,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-post-screw",
+   "name_he": "בורג מכלול CoreXY לפרופיל האחורי",
+   "name_en": "CoreXY to rear profile screw",
+   "assembly": "frame",
+   "assembly_he": "שלדת פלדה",
+   "assembly_step": 12,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bottom-panel",
+   "name_he": "לוח הבסיס",
+   "name_en": "Bottom panel",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-l-front",
+   "name_he": "מנוע Z קדמי שמאלי",
+   "name_en": "Z motor",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "z-motor-l-stator",
+   "name_he": "מנוע Z קדמי שמאלי: סטטור",
+   "name_en": "Z motor stator",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-l-rotor",
+   "name_he": "מנוע Z קדמי שמאלי: רוטור",
+   "name_en": "Z motor rotor",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-l-shaft",
+   "name_he": "מנוע Z קדמי שמאלי: ציר",
+   "name_en": "Z motor shaft",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-l-bearing",
+   "name_he": "מנוע Z קדמי שמאלי: מסב",
+   "name_en": "Z motor bearing",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-l-rear",
+   "name_he": "מנוע Z קדמי שמאלי: מכסה אחורי",
+   "name_en": "Z motor rear cap",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-l-through",
+   "name_he": "מנוע Z קדמי שמאלי: בורג ארוך",
+   "name_en": "Z motor through screw",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*35",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-r-front",
+   "name_he": "מנוע Z קדמי ימני",
+   "name_en": "Z motor",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "z-motor-r-stator",
+   "name_he": "מנוע Z קדמי ימני: סטטור",
+   "name_en": "Z motor stator",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-r-rotor",
+   "name_he": "מנוע Z קדמי ימני: רוטור",
+   "name_en": "Z motor rotor",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-r-shaft",
+   "name_he": "מנוע Z קדמי ימני: ציר",
+   "name_en": "Z motor shaft",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-r-bearing",
+   "name_he": "מנוע Z קדמי ימני: מסב",
+   "name_en": "Z motor bearing",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-r-rear",
+   "name_he": "מנוע Z קדמי ימני: מכסה אחורי",
+   "name_en": "Z motor rear cap",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-r-through",
+   "name_he": "מנוע Z קדמי ימני: בורג ארוך",
+   "name_en": "Z motor through screw",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*35",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-b-front",
+   "name_he": "מנוע Z אחורי",
+   "name_en": "Z motor",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "z-motor-b-stator",
+   "name_he": "מנוע Z אחורי: סטטור",
+   "name_en": "Z motor stator",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-b-rotor",
+   "name_he": "מנוע Z אחורי: רוטור",
+   "name_en": "Z motor rotor",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-b-shaft",
+   "name_he": "מנוע Z אחורי: ציר",
+   "name_en": "Z motor shaft",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-b-bearing",
+   "name_he": "מנוע Z אחורי: מסב",
+   "name_en": "Z motor bearing",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-b-rear",
+   "name_he": "מנוע Z אחורי: מכסה אחורי",
+   "name_en": "Z motor rear cap",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-b-through",
+   "name_he": "מנוע Z אחורי: בורג ארוך",
+   "name_en": "Z motor through screw",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*35",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-screw",
+   "name_he": "מוט הברגה טרפזי Z",
+   "name_en": "Trapezoid threaded rod",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 3,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-washer",
+   "name_he": "משטח שיכוך שקוף למנוע",
+   "name_en": "Motor washer pad",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 3,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-mount",
+   "name_he": "תושבת מודפסת למנוע Z",
+   "name_en": "Z-motor-mount",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 3,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-mount-screw",
+   "name_he": "בורג תושבת למנוע",
+   "name_en": "Z motor mount screw",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 12,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-panel-screw",
+   "name_he": "בורג מנוע Z ללוח הבסיס",
+   "name_en": "Z motor to panel screw",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 12,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-rod-mount",
+   "name_he": "תושבת מוט חלק (רבע סיבוב)",
+   "name_en": "Rod mount",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-cable",
+   "name_he": "כבל מנוע Z",
+   "name_en": "Z motor cable",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bot-f",
+   "name_he": "פרופיל תחתון קדמי",
+   "name_en": "Front bottom profile",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bot-r",
+   "name_he": "פרופיל תחתון אחורי",
+   "name_en": "Rear bottom profile",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bot-le",
+   "name_he": "פרופיל תחתון שמאלי",
+   "name_en": "Universal bottom profile (left)",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bot-ri",
+   "name_he": "פרופיל תחתון ימני",
+   "name_en": "Universal bottom profile (right)",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bot-corner-screw",
+   "name_he": "בורג פינה של המסגרת התחתונה",
+   "name_en": "Bottom frame corner screw",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bot-panel-screw",
+   "name_he": "בורג מסגרת תחתונה ללוח הבסיס",
+   "name_en": "Bottom frame to panel screw",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 2,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "foot",
+   "name_he": "רגלית מונעת רעידות",
+   "name_en": "Anti-vibration foot",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "spacer-pin",
+   "name_he": "פין מרווח ללוח המפצל",
+   "name_en": "Spacer pin",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "stepper-splitter",
+   "name_he": "לוח מפצל מנועי Z",
+   "name_en": "Stepper splitter",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bottom-ziptie",
+   "name_he": "אזיקון כבלים בבסיס",
+   "name_en": "Zip tie in the base",
+   "assembly": "base",
+   "assembly_he": "בסיס ומנועי Z",
+   "assembly_step": 2,
+   "quantity": 6,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הבסיס",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "back-panel",
+   "name_he": "הפנל האחורי",
+   "name_en": "Back panel",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "back-rivet",
+   "name_he": "ניט ניילון בפנל האחורי",
+   "name_en": "Nylon rivet, back panel",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 11,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "back-selftap",
+   "name_he": "בורג עצמי קודח בפנל האחורי",
+   "name_en": "Self-tapping screw 2.9x6.5",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M2.9*6.5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "gr-big",
+   "name_he": "גומיית מעבר 19/16",
+   "name_en": "Grommet 19/16",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "gr-small",
+   "name_he": "גומיית מעבר 13.5/10",
+   "name_en": "Grommet 13.5/10",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "gr-plug",
+   "name_he": "פקק איטום 15.5",
+   "name_en": "Sealing plug 15.5 mm",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "psu",
+   "name_he": "ספק כוח: מארז",
+   "name_en": "PSU 240 W 24 V: case",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "psu-board",
+   "name_he": "ספק כוח: מעגל",
+   "name_en": "PSU board",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "psu-terminal",
+   "name_he": "ספק כוח: מהדקים",
+   "name_en": "PSU terminal block",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "psu-term-screw",
+   "name_he": "בורג מהדק בספק",
+   "name_en": "PSU terminal screw",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M4*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "psu-inlet",
+   "name_he": "שקע חשמל ומתג",
+   "name_en": "Mains inlet and switch",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "psu-side-screw",
+   "name_he": "בורג הספק לדופן",
+   "name_en": "PSU side screw",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M4*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "psu-back-screw",
+   "name_he": "בורג הספק והקופסה לגב",
+   "name_en": "PSU and xBuddy box to back panel",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xb-box",
+   "name_he": "קופסת xBuddy",
+   "name_en": "xBuddy box",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xb-grommet",
+   "name_he": "גומיית מעבר 19/16 בקופסה",
+   "name_en": "Grommet 19/16, xBuddy box",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xbuddy",
+   "name_he": "לוח הבקרה xBuddy",
+   "name_en": "xBuddy board",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xbuddy-screw",
+   "name_he": "בורג לוח xBuddy",
+   "name_en": "xBuddy board screw",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 5,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xb-ext",
+   "name_he": "לוח ההרחבה xBuddy",
+   "name_en": "xBuddy extension board",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xb-ext-screw",
+   "name_he": "בורג לוח ההרחבה",
+   "name_en": "Extension board screw",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xb-standoff",
+   "name_he": "עמודון ללוח",
+   "name_en": "Board standoff",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 9,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "thermal-pad",
+   "name_he": "רפידה תרמית",
+   "name_en": "Thermal pad",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "wifi",
+   "name_he": "מודול Wi-Fi",
+   "name_en": "ESP Wi-Fi module",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "wifi-cover",
+   "name_he": "מכסה Wi-Fi",
+   "name_en": "Wi-Fi cover",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "wifi-screw",
+   "name_he": "בורג מכסה Wi-Fi",
+   "name_en": "Wi-Fi cover screw",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xb-side-screw",
+   "name_he": "בורג קופסת xBuddy לדופן",
+   "name_en": "xBuddy box side screw",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xb-ziptie",
+   "name_he": "אזיקון בקופסת xBuddy",
+   "name_en": "Zip tie, xBuddy box",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "power-cable-red",
+   "name_he": "כבלי מתח חיוביים",
+   "name_en": "xBuddy power cables, positive",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "power-cable-black",
+   "name_he": "כבלי מתח שליליים",
+   "name_en": "xBuddy power cables, negative",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "panic-cable",
+   "name_he": "כבל זיהוי נפילת מתח",
+   "name_en": "Power panic cable",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "terminal-632",
+   "name_he": "בורג מהדק 6-32",
+   "name_en": "6-32 power terminal screw",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3.5*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ],
+   "note_he": "בורג אינצ׳י 6-32, מוצג כ-3.5 מ״מ"
+  },
+  {
+   "id": "cable-cover",
+   "name_he": "כיסוי כבלי הספק",
+   "name_en": "PSU cable cover",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "cable-cover-screw",
+   "name_he": "בורג כיסוי כבלי הספק",
+   "name_en": "PSU cable cover screw",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "cable-cover-nut",
+   "name_he": "אום M3nS של כיסוי הכבלים",
+   "name_en": "M3nS nut, cable cover",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "psu-cover",
+   "name_he": "מכסה חיבורי הספק",
+   "name_en": "PSU cover",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "psu-cover-screw",
+   "name_he": "בורג מכסה הספק",
+   "name_en": "PSU cover screw",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "fe-xb-screw",
+   "name_he": "בורג הארקה בלוח",
+   "name_en": "Earth cable screw on the xBuddy",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "fe-washer",
+   "name_he": "דסקית M3w של ההארקה",
+   "name_en": "M3w washer",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "chamber-fan-l",
+   "name_he": "מאוורר תא שמאלי",
+   "name_en": "Chamber cooling fan",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "chamber-fan-l-rotor",
+   "name_he": "מאוורר תא שמאלי: להבים",
+   "name_en": "Chamber cooling fan rotor",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "chamber-fan-l-motor",
+   "name_he": "מאוורר תא שמאלי: מנוע",
+   "name_en": "Chamber cooling fan motor",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "chamber-fan-r",
+   "name_he": "מאוורר תא ימני",
+   "name_en": "Chamber cooling fan",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "chamber-fan-r-rotor",
+   "name_he": "מאוורר תא ימני: להבים",
+   "name_en": "Chamber cooling fan rotor",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "chamber-fan-r-motor",
+   "name_he": "מאוורר תא ימני: מנוע",
+   "name_en": "Chamber cooling fan motor",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "fan-grid",
+   "name_he": "סבכת המאווררים",
+   "name_en": "Fan grid",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "fan-screw",
+   "name_he": "בורג מאווררי התא",
+   "name_en": "Chamber fan screw",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*30",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "chamber-ntc",
+   "name_he": "חיישן טמפרטורת התא",
+   "name_en": "Chamber thermistor",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "fan-ziptie",
+   "name_he": "אזיקון חיישן התא",
+   "name_en": "Zip tie, thermistor",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגב",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xb-cover",
+   "name_he": "מכסה מחורץ של האלקטרוניקה",
+   "name_en": "xBuddy cover",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xb-cover-screw",
+   "name_he": "בורג מכסה האלקטרוניקה",
+   "name_en": "xBuddy cover screw",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 13,
+   "quantity": 6,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "back-cover",
+   "name_he": "מכסה אחורי מרכזי",
+   "name_en": "Rear sheet cover",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "psu-front",
+   "name_he": "לוחית מחורצת מול הספק",
+   "name_en": "PSU louvre plate",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "back-cover-screw",
+   "name_he": "בורג המכסה האחורי (מבפנים)",
+   "name_en": "Rear cover screw, from inside",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 13,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "back-cover-post",
+   "name_he": "עמודון המכסה האחורי",
+   "name_en": "Rear cover standoff",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 13,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "nfc-cover",
+   "name_he": "מכסה תיבת החשמל עם אנטנת NFC",
+   "name_en": "Electronics box cover with NFC coil",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "nfc-screw",
+   "name_he": "בורג מכסה תיבת החשמל",
+   "name_en": "Electronics box cover screw",
+   "assembly": "rear",
+   "assembly_he": "גב ואלקטרוניקה",
+   "assembly_step": 13,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-carriage",
+   "name_he": "עגלת המיטה מפח",
+   "name_en": "Heatbed carriage",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "joint-washer",
+   "name_he": "דסקית PTFE M3",
+   "name_en": "PTFE washer M3",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 16,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "expansion-joint",
+   "name_he": "מפרק התפשטות דור 2",
+   "name_en": "Expansion joint, Gen 2",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 8,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "joint-screw",
+   "name_he": "בורג מפרק התפשטות",
+   "name_en": "Expansion joint screw",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-screw",
+   "name_he": "בורג המיטה המחוממת",
+   "name_en": "Heatbed screw",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-spacer",
+   "name_he": "מרווח מרכזי 10 מ״מ",
+   "name_en": "Heatbed spacer 10 mm",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-centre-screw",
+   "name_he": "בורג מרכזי של המיטה",
+   "name_en": "Centre heatbed screw",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*14",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "heatbed",
+   "name_he": "מיטה מחוממת MK52",
+   "name_en": "Heatbed MK52 24 V",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-grid",
+   "name_he": "סימוני משטח ההדפסה",
+   "name_en": "Print area marks",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-magnet",
+   "name_he": "מגנט המיטה",
+   "name_en": "Heatbed magnet",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 12,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "steel-sheet",
+   "name_he": "יריעת פלדה גמישה",
+   "name_en": "Spring steel sheet",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "עמוד השדרוג לדור 2",
+     "url": "https://www.prusa3d.com/product/prusa-core-one-to-prusa-core-one-gen-2/"
+    }
+   ]
+  },
+  {
+   "id": "bed-lug",
+   "name_he": "נעל כבל המיטה",
+   "name_en": "Heatbed cable lug",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-lug-washer",
+   "name_he": "דסקית M3w במיטה",
+   "name_en": "M3w washer, heatbed",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-lug-screw",
+   "name_he": "בורג נעל הכבל",
+   "name_en": "Heatbed cable screw",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-lug-nut",
+   "name_he": "אום נעל הכבל M3nN",
+   "name_en": "M3nN nut, heatbed cable",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "cable-cover-bottom",
+   "name_he": "כיסוי כבלי המיטה, תחתון",
+   "name_en": "Bed cable cover, bottom",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "cable-cover-top",
+   "name_he": "כיסוי כבלי המיטה, עליון",
+   "name_en": "Bed cable cover, top",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "cable-cover-top-screw",
+   "name_he": "בורג כיסוי כבלי המיטה",
+   "name_en": "Bed cable cover screw",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "cable-cover-bed-screw",
+   "name_he": "בורג הכיסוי למיטה",
+   "name_en": "Cable cover to heatbed screw",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "cable-cover-nut-bed",
+   "name_he": "אום M3n של כיסוי המיטה",
+   "name_en": "M3n nut, bed cable cover",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 3,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-ntc",
+   "name_he": "חיישן טמפרטורת המיטה",
+   "name_en": "Heatbed thermistor",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-sleeve",
+   "name_he": "שרוול כבלי המיטה",
+   "name_en": "Heatbed cable sleeve",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "led-strip",
+   "name_he": "פס לד RGB",
+   "name_en": "RGB LED strip",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "led-diffuser",
+   "name_he": "מפזר אור",
+   "name_en": "LED strip diffuser",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "led-cover",
+   "name_he": "כיסוי פס הלד",
+   "name_en": "LED status cover",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "led-spacer",
+   "name_he": "מרווח 3.2/6x5",
+   "name_en": "Spacer 3.2/6x5",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "led-screw",
+   "name_he": "בורג כיסוי הלד",
+   "name_en": "LED cover screw",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-mount-l",
+   "name_he": "תושבת מיטה שמאלית",
+   "name_en": "Bed mount, left",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-mount-r",
+   "name_he": "תושבת מיטה ימנית",
+   "name_en": "Bed mount, right",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lm8uu",
+   "name_he": "מסב לינארי LM8UU",
+   "name_en": "LM8UU linear bearing",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lm8-clamp-screw",
+   "name_he": "בורג הידוק המסב",
+   "name_en": "Bearing clamp screw",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lm8-clamp-nut",
+   "name_he": "אום M3n של הידוק המסב",
+   "name_en": "M3n nut, bearing clamp",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-mount-screw",
+   "name_he": "בורג תושבת לעגלה",
+   "name_en": "Bed mount screw",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-mount-nut",
+   "name_he": "אום M3nN בתושבת המיטה",
+   "name_en": "M3nN nut, bed mount",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "trap-nut",
+   "name_he": "אום טרפזית",
+   "name_en": "Trapezoid nut",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 3,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "trap-screw",
+   "name_he": "בורג אום טרפזית",
+   "name_en": "Trapezoid nut screw",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 6,
+   "type": "screw",
+   "screw_size": "M3*18",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "trap-nut-nut",
+   "name_he": "אום M3nN של האום הטרפזית",
+   "name_en": "M3nN nut, trapezoid nut",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 6,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-spacer-rear",
+   "name_he": "מרווח אחורי",
+   "name_en": "Bed spacer, rear",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-ziptie",
+   "name_he": "אזיקון בעגלת המיטה",
+   "name_en": "Zip tie, bed carriage",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 5,
+   "quantity": 3,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "wiper-holder",
+   "name_he": "מחזיק מגב הנחיר",
+   "name_en": "Nozzle wiper holder",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "wiper-pad",
+   "name_he": "כרית מגב הנחיר",
+   "name_en": "Nozzle wiper pad",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "wiper-joint",
+   "name_he": "מפרק התפשטות של המגב",
+   "name_en": "Expansion joint, wiper",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "wiper-joint-screw",
+   "name_he": "בורג מפרק המגב",
+   "name_en": "Wiper joint screw",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "wiper-nut",
+   "name_he": "אום M3nN במחזיק המגב",
+   "name_en": "M3nN nut, wiper holder",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "wiper-screw",
+   "name_he": "בורג מחזיק המגב",
+   "name_en": "Wiper holder screw",
+   "assembly": "bed",
+   "assembly_he": "מיטה מחוממת",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, המיטה",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-plate",
+   "name_he": "לוח CoreXY",
+   "name_en": "CoreXY plate",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "y-rod",
+   "name_he": "מוט חלק Y בקוטר 10",
+   "name_en": "Smooth rod 325 x 10",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "z-rod",
+   "name_he": "מוט חלק Z בקוטר 8",
+   "name_en": "Smooth rod 330 x 8",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "rod-holder-l",
+   "name_he": "תופס מוטות שמאלי",
+   "name_en": "Rod holder, left",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "rod-holder-r",
+   "name_he": "תופס מוטות ימני",
+   "name_en": "Rod holder, right",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "rod-holder-rear",
+   "name_he": "תופס מוט אחורי",
+   "name_en": "Rod holder, rear",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "rod-clamp-front",
+   "name_he": "בורג הידוק בתופס הקדמי",
+   "name_en": "Front rod holder clamp screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "rod-clamp-rear",
+   "name_he": "בורג הידוק בתופס האחורי",
+   "name_en": "Rear rod holder clamp screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "rod-holder-front-screw",
+   "name_he": "בורג תופס קדמי ללוח",
+   "name_en": "Front rod holder screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "rod-holder-rear-screw",
+   "name_he": "בורג תופס אחורי ללוח",
+   "name_en": "Rear rod holder screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "linear-holder-l",
+   "name_he": "מחזיק לינארי שמאלי",
+   "name_en": "Linear holder, left",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "linear-holder-r",
+   "name_he": "מחזיק לינארי ימני",
+   "name_en": "Linear holder, right",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lm10-flange",
+   "name_he": "בית מסב LM10LUU",
+   "name_en": "LM10LUU bearing housing",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lm10",
+   "name_he": "מסב לינארי LM10LUU",
+   "name_en": "LM10LUU linear bearing",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lm10-screw",
+   "name_he": "בורג מסב למחזיק",
+   "name_en": "Linear bearing screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-carriage-l",
+   "name_he": "עגלת XY מודפסת, שמאל",
+   "name_en": "XY carriage, left",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-carriage-r",
+   "name_he": "עגלת XY מודפסת, ימין",
+   "name_en": "XY carriage, right",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-carriage-screw",
+   "name_he": "בורג עגלת XY למחזיק",
+   "name_en": "XY carriage screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 6,
+   "type": "screw",
+   "screw_size": "M3*18",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "gt2-idler",
+   "name_he": "גלגלת GT2-20",
+   "name_en": "GT2-20 idler pulley",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "carriage-idler-screw",
+   "name_he": "בורג ציר גלגלת בעגלה",
+   "name_en": "Carriage idler screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 7,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*18",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "x-beam",
+   "name_he": "קורת המסילה הלינארית",
+   "name_en": "Linear rail beam",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "x-beam-screw",
+   "name_he": "בורג הקורה למחזיקים",
+   "name_en": "Rail beam screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 6,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "x-rail",
+   "name_he": "מסילה לינארית MGN12",
+   "name_en": "Linear rail",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "x-rail-screw",
+   "name_he": "בורג מסילה לינארית MGN12",
+   "name_en": "Linear rail screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 6,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "x-rail-hole",
+   "name_he": "קדח פנוי במסילה",
+   "name_en": "Free rail hole plug",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 4,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "x-carriage",
+   "name_he": "עגלת המסילה",
+   "name_en": "Linear rail carriage",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "x-carriage-cap",
+   "name_he": "עגלת המסילה: מכסה קצה",
+   "name_en": "Linear rail carriage end cap",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "x-carriage-balls",
+   "name_he": "עגלת המסילה: טור כדוריות",
+   "name_en": "Linear rail carriage ball row",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "nextruder-holder",
+   "name_he": "מחזיק ה-Nextruder",
+   "name_en": "Nextruder holder",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "nextruder-holder-screw",
+   "name_he": "בורג המחזיק לעגלת המסילה",
+   "name_en": "Nextruder holder screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "motor-mount-l",
+   "name_he": "תושבת מנוע XY שמאלית",
+   "name_en": "XY motor mount, left",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "motor-mount-r",
+   "name_he": "תושבת מנוע XY ימנית",
+   "name_en": "XY motor mount, right",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "gt2-idler-rear",
+   "name_he": "גלגלת GT2-20 בתושבת המנוע",
+   "name_en": "GT2-20 idler, motor mount",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 6,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "mount-spacer",
+   "name_he": "מרווח 3.2/6x2",
+   "name_en": "Spacer 3.2/6x2",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "mount-idler-long",
+   "name_he": "בורג ציר גלגלות כפולות",
+   "name_en": "Double idler screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*30",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "mount-idler-short",
+   "name_he": "בורג ציר גלגלת יחידה",
+   "name_en": "Single idler screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*18",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "mount-plate-screw",
+   "name_he": "בורג תושבת המנוע ללוח",
+   "name_en": "Motor mount to plate screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "mount-nut",
+   "name_he": "אום M3nS בתושבת הימנית",
+   "name_en": "M3nS nut, right mount",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "tensioner-l",
+   "name_he": "מותחן רצועה שמאלי",
+   "name_en": "Belt tensioner, left",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "tensioner-r",
+   "name_he": "מותחן רצועה ימני",
+   "name_en": "Belt tensioner, right",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "tensioner-fork",
+   "name_he": "מזלג גלגלת המותחן",
+   "name_en": "Belt tensioner pulley fork",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "gt2-idler-front",
+   "name_he": "גלגלת GT2-20 במותחן",
+   "name_en": "GT2-20 idler, tensioner",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "tensioner-idler-screw",
+   "name_he": "בורג ציר גלגלת המותחן",
+   "name_en": "Tensioner idler screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*18",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "tension-screw",
+   "name_he": "בורג מתיחת הרצועה",
+   "name_en": "Belt tensioning screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*30",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "tension-nut",
+   "name_he": "אום M3nS במזלג המותחן",
+   "name_en": "M3nS nut, tensioner fork",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "tensioner-l-screw",
+   "name_he": "בורג מותחן שמאלי ללוח",
+   "name_en": "Left tensioner screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*30",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "tensioner-l-screw-short",
+   "name_he": "בורג קצר במותחן השמאלי",
+   "name_en": "Left tensioner short screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*18",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "tensioner-r-screw",
+   "name_he": "בורג מותחן ימני ללוח",
+   "name_en": "Right tensioner screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 8,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*30",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "door-sensor",
+   "name_he": "חיישן דלת",
+   "name_en": "Door sensor",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "door-sensor-screw",
+   "name_he": "בורג חיישן הדלת",
+   "name_en": "Door sensor screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M2.5*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "door-sensor-adj",
+   "name_he": "בורג כיוון של חיישן הדלת",
+   "name_en": "Door sensor adjusting screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-stop",
+   "name_he": "מעצור מיטה אחורי",
+   "name_en": "Bed stop, rear",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-stop-screw",
+   "name_he": "בורג מעצור המיטה",
+   "name_en": "Bed stop screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-stop-nut",
+   "name_he": "אום M3nS במעצור",
+   "name_en": "M3nS nut, bed stop",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 3,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bed-stop-back-screw",
+   "name_he": "בורג המעצור לפנל האחורי",
+   "name_en": "Bed stop to back panel",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-motor-l-front",
+   "name_he": "מנוע X (0.9°)",
+   "name_en": "X-axis motor",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "xy-motor-l-stator",
+   "name_he": "מנוע X (0.9°): סטטור",
+   "name_en": "X-axis motor stator",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-motor-l-rotor",
+   "name_he": "מנוע X (0.9°): רוטור",
+   "name_en": "X-axis motor rotor",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-motor-l-shaft",
+   "name_he": "מנוע X (0.9°): ציר",
+   "name_en": "X-axis motor shaft",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-motor-l-bearing",
+   "name_he": "מנוע X (0.9°): מסב",
+   "name_en": "X-axis motor bearing",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-motor-l-rear",
+   "name_he": "מנוע X (0.9°): מכסה אחורי",
+   "name_en": "X-axis motor rear cap",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-motor-l-through",
+   "name_he": "מנוע X (0.9°): בורג ארוך",
+   "name_en": "X-axis motor through screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*37",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-motor-l-pulley",
+   "name_he": "מנוע X (0.9°): גלגל שיניים לרצועה",
+   "name_en": "X-axis motor pulley",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-motor-r-front",
+   "name_he": "מנוע Y (0.9°)",
+   "name_en": "Y-axis motor",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "xy-motor-r-stator",
+   "name_he": "מנוע Y (0.9°): סטטור",
+   "name_en": "Y-axis motor stator",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-motor-r-rotor",
+   "name_he": "מנוע Y (0.9°): רוטור",
+   "name_en": "Y-axis motor rotor",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-motor-r-shaft",
+   "name_he": "מנוע Y (0.9°): ציר",
+   "name_en": "Y-axis motor shaft",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-motor-r-bearing",
+   "name_he": "מנוע Y (0.9°): מסב",
+   "name_en": "Y-axis motor bearing",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-motor-r-rear",
+   "name_he": "מנוע Y (0.9°): מכסה אחורי",
+   "name_en": "Y-axis motor rear cap",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-motor-r-through",
+   "name_he": "מנוע Y (0.9°): בורג ארוך",
+   "name_en": "Y-axis motor through screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*37",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-motor-r-pulley",
+   "name_he": "מנוע Y (0.9°): גלגל שיניים לרצועה",
+   "name_en": "Y-axis motor pulley",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-motor-screw",
+   "name_he": "בורג מנוע XY",
+   "name_en": "XY motor screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*35",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "pulley-grub",
+   "name_he": "בורג נעילה של גלגל השיניים",
+   "name_en": "Pulley grub screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*3",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "belt-y",
+   "name_he": "רצועת Y (תחתונה) GT1.5",
+   "name_en": "Y belt, lower, GT1.5",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "belt-x",
+   "name_he": "רצועת X (עליונה) GT1.5",
+   "name_en": "X belt, upper, GT1.5",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "xy-strut",
+   "name_he": "קורת התאורה",
+   "name_en": "CoreXY strut",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "white-led",
+   "name_he": "פס לד לבן",
+   "name_en": "White LED strip",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "strut-screw",
+   "name_he": "בורג קורת התאורה",
+   "name_en": "CoreXY strut screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bowden-guide",
+   "name_he": "מוביל צינור הפילמנט",
+   "name_en": "Bowden guide",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bowden-guide-screw",
+   "name_he": "בורג מוביל הצינור",
+   "name_en": "Bowden guide screw",
+   "assembly": "xy",
+   "assembly_he": "מערכת CoreXY",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, CoreXY",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "heatsink",
+   "name_he": "גוף קירור מאלומיניום",
+   "name_en": "Heatsink",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-front",
+   "name_he": "מנוע האקסטרודר",
+   "name_en": "Extruder motor",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "e-motor-stator",
+   "name_he": "מנוע האקסטרודר: סטטור",
+   "name_en": "Extruder motor stator",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-rotor",
+   "name_he": "מנוע האקסטרודר: רוטור וציר",
+   "name_en": "Extruder motor rotor and shaft",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-rear",
+   "name_he": "מנוע האקסטרודר: מכסה אחורי",
+   "name_en": "Extruder motor rear cap",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-through",
+   "name_he": "מנוע האקסטרודר: בורג ארוך",
+   "name_en": "Extruder motor through screw",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*18",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "e-shim",
+   "name_he": "דסקית 5x10x0.1",
+   "name_en": "Spacer 5x10x0.1",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "main-plate",
+   "name_he": "לוחית ראשית",
+   "name_en": "Main plate",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "pg-ring",
+   "name_he": "טבעת הגיר הפלנטרי",
+   "name_en": "PG ring",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "pg-carrier",
+   "name_he": "נושא הגלגלים הפלנטריים",
+   "name_en": "Planet carrier with drive gear",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "pg-planet",
+   "name_he": "גלגל פלנטרי",
+   "name_en": "Planet gear",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "pg-sun",
+   "name_he": "גלגל שמש על ציר המנוע",
+   "name_en": "Sun gear",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "pg-bearing",
+   "name_he": "מסב תיבת ההילוכים",
+   "name_en": "Gearbox bearing",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "front-case",
+   "name_he": "מכסה קדמי של האקסטרודר",
+   "name_en": "Front case",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "front-case-screw",
+   "name_he": "בורג המכסה הקדמי",
+   "name_en": "Front case screw",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*25",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "idler-set-screw",
+   "name_he": "בורג ציר של זרוע הלחיצה",
+   "name_en": "Idler pivot set screw",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*25",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "idler-a",
+   "name_he": "זרוע לחיצה, חלק א",
+   "name_en": "Idler lever A",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "idler-b",
+   "name_he": "זרוע לחיצה, חלק ב",
+   "name_en": "Idler lever B",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "idler-bearing",
+   "name_he": "מסב 693 2RS",
+   "name_en": "Bearing 693 2RS",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "idler-pin",
+   "name_he": "פין 2.9x8.5",
+   "name_en": "Pin 2.9x8.5",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "idler-screw",
+   "name_he": "בורג זרוע הלחיצה",
+   "name_en": "Idler lever screw",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "idler-tube",
+   "name_he": "צינורית מרווח 13.2x3.8",
+   "name_en": "Tubular spacer 13.2x3.8x0.35",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "idler-swivel",
+   "name_he": "זרוע סובבת",
+   "name_en": "Idler swivel",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "idler-nut",
+   "name_he": "אום המתיחה",
+   "name_en": "Idler nut",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "swivel-spacer",
+   "name_he": "מרווח 6x3.1x8 בזרוע הסובבת",
+   "name_en": "Spacer 6x3.1x8, swivel",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "swivel-screw",
+   "name_he": "בורג הזרוע הסובבת",
+   "name_en": "Idler swivel screw",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*20",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "swivel-nut",
+   "name_he": "אום M3nN של הזרוע הסובבת",
+   "name_en": "M3nN nut, swivel",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "idler-tension-screw",
+   "name_he": "בורג מתיחת זרוע הלחיצה",
+   "name_en": "Idler tension screw",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*30",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "idler-spring",
+   "name_he": "קפיץ 15x5",
+   "name_en": "Spring 15x5",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "hs-ntc",
+   "name_he": "חיישן טמפרטורה של גוף הקירור",
+   "name_en": "NTC thermistor",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "hs-ntc-grub",
+   "name_he": "בורג נעילת חיישן הטמפרטורה",
+   "name_en": "NTC grub screw",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "fs-ball",
+   "name_he": "כדור פלדה של חיישן הפילמנט",
+   "name_en": "Filament sensor ball",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "fs-board",
+   "name_he": "חיישן פילמנט בראש",
+   "name_en": "Tool-head filament sensor",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "nx-spacer",
+   "name_he": "עמודון משושה 24 מ״מ",
+   "name_en": "Nextruder hex spacer",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 3,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "nx-mount-screw",
+   "name_he": "בורג חיבור ה-Nextruder",
+   "name_en": "Nextruder mounting screw",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "fitting",
+   "name_he": "מחבר M5-4",
+   "name_en": "Fitting M5-4",
+   "assembly": "head",
+   "assembly_he": "אקסטרודר Nextruder",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "hotend-tube",
+   "name_he": "נחיר Prusa עם צינור",
+   "name_en": "Prusa nozzle with tube",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "heat-block",
+   "name_he": "גוש חימום",
+   "name_en": "Heater block",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "hot-ntc",
+   "name_he": "חיישן טמפרטורת הנחיר",
+   "name_en": "Hotend thermistor",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "hot-heater",
+   "name_he": "גוף חימום 40 ואט",
+   "name_en": "Hotend heater",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "sock",
+   "name_he": "גרב סיליקון",
+   "name_en": "Silicone sock",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "hot-cable",
+   "name_he": "כבלי ההוטאנד",
+   "name_en": "Hotend cables",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "thumb-screw",
+   "name_he": "בורג כנף של ההוטאנד",
+   "name_en": "Hotend thumb screw",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "hotend-fan",
+   "name_he": "מאוורר ההוטאנד",
+   "name_en": "Hotend fan",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "hotend-fan-rotor",
+   "name_he": "מאוורר ההוטאנד: להבים",
+   "name_en": "Hotend fan rotor",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "hotend-fan-motor",
+   "name_he": "מאוורר ההוטאנד: מנוע",
+   "name_en": "Hotend fan motor",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "hotend-fan-screw",
+   "name_he": "בורג מאוורר ההוטאנד",
+   "name_en": "Hotend fan screw",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*18",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "hot-clip",
+   "name_he": "תפס כבלים",
+   "name_en": "Hotend cable clip",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "hot-clip-screw",
+   "name_he": "בורג תפס הכבלים",
+   "name_en": "Cable clip screw",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*4",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "print-fan",
+   "name_he": "מאוורר קירור ההדפסה",
+   "name_en": "Print fan",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "print-fan-lid",
+   "name_he": "מאוורר קירור ההדפסה: מכסה",
+   "name_en": "Print fan lid",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "print-fan-rotor",
+   "name_he": "מאוורר קירור ההדפסה: מאיץ",
+   "name_en": "Print fan impeller",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "print-fan-motor",
+   "name_he": "מאוורר קירור ההדפסה: מנוע",
+   "name_en": "Print fan motor",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "fan-shroud",
+   "name_he": "תעלת האוויר סביב הנחיר",
+   "name_en": "Fan shroud",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "shroud-screw",
+   "name_he": "בורג תעלת האוויר",
+   "name_en": "Fan shroud screw",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "print-fan-screw",
+   "name_he": "בורג מאוורר ההדפסה",
+   "name_en": "Print fan screw",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*25",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "shroud-nut",
+   "name_he": "אום M3nS בתעלת האוויר",
+   "name_en": "M3nS nut, fan shroud",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 3,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "loveboard",
+   "name_he": "לוח הראש LoveBoard",
+   "name_en": "LoveBoard",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "love-mount",
+   "name_he": "תושבת LoveBoard",
+   "name_en": "LoveBoard mount",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "loveboard-screw",
+   "name_he": "בורג הלוח לתושבת",
+   "name_en": "LoveBoard screw",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "love-cover",
+   "name_he": "מכסה LoveBoard",
+   "name_en": "Printhead cover",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "love-cover-screw",
+   "name_he": "בורג מכסה LoveBoard",
+   "name_en": "Printhead cover screw",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "love-nut",
+   "name_he": "אום M3nS בתושבת הלוח",
+   "name_en": "M3nS nut, LoveBoard mount",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "love-mount-screw",
+   "name_he": "בורג תושבת הלוח ל-Nextruder",
+   "name_en": "LoveBoard mount screw",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "love-side-l",
+   "name_he": "מכסה צד שמאלי של הראש",
+   "name_en": "Print head cover, left",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "love-side-r",
+   "name_he": "מכסה צד ימני של הראש",
+   "name_en": "Print head cover, right",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "love-side-screw",
+   "name_he": "בורג מכסי הצד",
+   "name_en": "Print head side cover screw",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "love-side-screw-l",
+   "name_he": "בורג המכסה השמאלי",
+   "name_en": "Left cover screw",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "swing-base",
+   "name_he": "תושבת הזרוע הנעה",
+   "name_en": "Swing arm bracket",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "swing-screw",
+   "name_he": "בורג הזרוע הנעה",
+   "name_en": "Swing arm screw",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "swing-arm",
+   "name_he": "הזרוע הנעה",
+   "name_en": "Swing arm",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "swing-pin",
+   "name_he": "ציר הזרוע",
+   "name_en": "Swing arm pivot",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "main-cable",
+   "name_he": "הכבל הראשי של הראש",
+   "name_en": "Extruder main cable",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "head-ptfe",
+   "name_he": "צינור PTFE לאקסטרודר",
+   "name_en": "PTFE tube 710 mm",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "velcro",
+   "name_he": "רצועת סקוץ׳",
+   "name_en": "Velcro cable tie",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 5,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "main-clip",
+   "name_he": "תפס הכבל הראשי",
+   "name_en": "Main cable clip",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "main-clip-screw",
+   "name_he": "בורג תפס הכבל",
+   "name_en": "Main cable clip screw",
+   "assembly": "hot",
+   "assembly_he": "הוטאנד, מאווררים ולוח הראש",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, ה-Nextruder",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "side-l",
+   "name_he": "פנל צד שמאלי",
+   "name_en": "Side panel, left",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "side-r",
+   "name_he": "פנל צד ימני עם שקע לגליל",
+   "name_en": "Side panel, right",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "side-rivet",
+   "name_he": "ניט ניילון של פנל הצד",
+   "name_en": "Nylon rivet, side panel",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 13,
+   "quantity": 22,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "handle-l",
+   "name_he": "ידית נשיאה שמאלית",
+   "name_en": "Handle, left",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "handle-r",
+   "name_he": "ידית נשיאה ימנית",
+   "name_en": "Handle, right",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "handle-l-screw",
+   "name_he": "בורג ידית שמאלית",
+   "name_en": "Left handle screw",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 13,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "handle-r-screw",
+   "name_he": "בורג ידית ימנית",
+   "name_en": "Right handle screw",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 13,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "spool-puck",
+   "name_he": "בסיס מחזיק הגליל",
+   "name_en": "Puck-universal",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "spool-holder-screw",
+   "name_he": "בורג בסיס הגליל (מבפנים)",
+   "name_en": "Puck screw, from inside",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 13,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "spool-oring",
+   "name_he": "טבעת גומי 25x3.5",
+   "name_en": "O-ring 25x3.5 mm",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "spool-holder",
+   "name_he": "מחזיק גליל בהידוק סיבובי",
+   "name_en": "Spool holder, bayonet",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "clear-l",
+   "name_he": "כיסוי שקוף שמאלי",
+   "name_en": "Clear side cover, left",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "clear-r",
+   "name_he": "כיסוי שקוף ימני",
+   "name_en": "Clear side cover, right",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "clear-rivet",
+   "name_he": "ניט של הכיסוי השקוף",
+   "name_en": "Clear cover rivet",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 10,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "sfs-base",
+   "name_he": "חיישן פילמנט צדדי: גוף",
+   "name_en": "Filament sensor body",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "sfs-cover",
+   "name_he": "חיישן פילמנט צדדי: מכסה",
+   "name_en": "Filament sensor cover",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "sfs-lever",
+   "name_he": "מנוף החיישן",
+   "name_en": "Filament sensor lever",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "sfs-ball",
+   "name_he": "כדור פלדה 7 מ״מ",
+   "name_en": "Steel ball 7 mm",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "sfs-magnet",
+   "name_he": "מגנט 10x6x2",
+   "name_en": "Magnet 10x6x2",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "sfs-switch",
+   "name_he": "מתג החיישן",
+   "name_en": "Filament sensor switch",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "sfs-board",
+   "name_he": "לוח חיישן אינפרא אדום",
+   "name_en": "IR sensor board",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "collet",
+   "name_he": "קולט לצינור PTFE",
+   "name_en": "PTFE collet",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "sfs-screw-a",
+   "name_he": "בורג המנוף M3x10",
+   "name_en": "Sensor lever screw",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "sfs-washer",
+   "name_he": "דסקית M3 במנוף",
+   "name_en": "M3 washer, lever",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "sfs-screw-b",
+   "name_he": "בורג המכסה M3x8",
+   "name_en": "Sensor cover screw",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "sfs-board-screw",
+   "name_he": "בורג לוח החיישן",
+   "name_en": "Sensor board screw",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M2*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "sfs-nut",
+   "name_he": "אום M3nS בחיישן",
+   "name_en": "M3nS nut, side sensor",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "side-ptfe",
+   "name_he": "צינור PTFE 45 מ״מ",
+   "name_en": "PTFE tube 45 mm",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "sfs-cable",
+   "name_he": "כבל חיישן הפילמנט",
+   "name_en": "Filament sensor cable",
+   "assembly": "panels",
+   "assembly_he": "פנלים וידיות",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הגוף",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "seal-side",
+   "name_he": "רצועת איטום ארוכה",
+   "name_en": "Door seal, long",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "seal-top",
+   "name_he": "רצועת איטום קצרה",
+   "name_en": "Door seal, short",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "magnet-holder",
+   "name_he": "תושבת מגנט הדלת",
+   "name_en": "Door magnet holder",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "door-magnet",
+   "name_he": "מגנט 20x6x2",
+   "name_en": "Magnet 20x6x2",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "magnet-nut",
+   "name_he": "אום M3nS בתושבת המגנט",
+   "name_en": "M3nS nut, magnet holder",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "magnet-screw",
+   "name_he": "בורג תושבת המגנט",
+   "name_en": "Magnet holder screw",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "hinge-in",
+   "name_he": "ציר דלת, חלק פנימי",
+   "name_en": "Inner hinge",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "hinge-out",
+   "name_he": "ציר דלת, חלק חיצוני",
+   "name_en": "Outer hinge",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "hinge-pin",
+   "name_he": "פין ציר 2x40",
+   "name_en": "Hinge pin 2x40",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "hinge-in-screw",
+   "name_he": "בורג ציר פנימי",
+   "name_en": "Inner hinge screw",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "door-screw",
+   "name_he": "בורג הדלת לציר",
+   "name_en": "Door to hinge screw",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "door",
+   "name_he": "דלת שקופה",
+   "name_en": "Door plexi",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "door-strip",
+   "name_he": "רצועת אחיזה כתומה",
+   "name_en": "Door handle strip",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "strip-tape",
+   "name_he": "סרט דו-צדדי",
+   "name_en": "Adhesive strip",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "door-name",
+   "name_he": "שם הדגם על הדלת",
+   "name_en": "Model name on the door",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bezel",
+   "name_he": "מסגרת פח תחתונה",
+   "name_en": "Bezel",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lcd-cover",
+   "name_he": "מארז המסך",
+   "name_en": "xLCD front cover",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lcd-mount",
+   "name_he": "גב המסך",
+   "name_en": "Display mount",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lcd-board",
+   "name_he": "לוח המסך",
+   "name_en": "xLCD board",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lcd-panel",
+   "name_he": "מסך מגע 3.5 אינץ׳",
+   "name_en": "3.5 inch touch screen",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lcd-knob",
+   "name_he": "כפתור סיבוב",
+   "name_en": "Knob",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lcd-encoder",
+   "name_he": "מקודד סיבובי",
+   "name_en": "Rotary encoder",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lcd-reset",
+   "name_he": "כפתור איפוס",
+   "name_en": "Reset button",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lcd-usb",
+   "name_he": "שקע USB",
+   "name_en": "USB socket",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lcd-screw",
+   "name_he": "בורג המסך 3x8",
+   "name_en": "Display screw 3x8",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bezel-screw",
+   "name_he": "בורג תושבת המסך",
+   "name_en": "Bezel screw",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "bezel-nut",
+   "name_he": "אום M3nS בתושבת המסך",
+   "name_en": "M3nS nut, bezel",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lcd-cable",
+   "name_he": "כבל המסך",
+   "name_en": "xLCD cable",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "lcd-faston",
+   "name_he": "חיבור הארקה של המסך",
+   "name_en": "Faston connector, display",
+   "assembly": "front",
+   "assembly_he": "דלת ומסך",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "top-clear",
+   "name_he": "מכסה עליון שקוף",
+   "name_en": "Top cover",
+   "assembly": "lid",
+   "assembly_he": "מכסה עליון ואוורור",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "vent-slide",
+   "name_he": "כיסוי אוורור נע",
+   "name_en": "Vent cover",
+   "assembly": "lid",
+   "assembly_he": "מכסה עליון ואוורור",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "vent-insert",
+   "name_he": "תותב כיסוי האוורור",
+   "name_en": "Insulating insert",
+   "assembly": "lid",
+   "assembly_he": "מכסה עליון ואוורור",
+   "assembly_step": 15,
+   "quantity": 3,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "vent-screw",
+   "name_he": "בורג כיסוי האוורור",
+   "name_en": "Vent cover screw",
+   "assembly": "lid",
+   "assembly_he": "מכסה עליון ואוורור",
+   "assembly_step": 15,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "vent-block",
+   "name_he": "ידית האוורור לראש ההדפסה",
+   "name_en": "Vent block",
+   "assembly": "lid",
+   "assembly_he": "מכסה עליון ואוורור",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "vent-nut",
+   "name_he": "אום M3nN של כיסוי האוורור",
+   "name_en": "M3nN nut, vent cover",
+   "assembly": "lid",
+   "assembly_he": "מכסה עליון ואוורור",
+   "assembly_step": 15,
+   "quantity": 3,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "cover-latch",
+   "name_he": "תפס המכסה העליון",
+   "name_en": "Top cover latch",
+   "assembly": "lid",
+   "assembly_he": "מכסה עליון ואוורור",
+   "assembly_step": 15,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  },
+  {
+   "id": "cover-latch-screw",
+   "name_he": "בורג תפס המכסה",
+   "name_en": "Top cover latch screw",
+   "assembly": "lid",
+   "assembly_he": "מכסה עליון ואוורור",
+   "assembly_step": 15,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ההרכבה של CORE One+ דור 2, הדלת והמסך",
+     "url": "https://help.prusa3d.com/manual/prusa-core-one-gen-2-kit-assembly_2454"
+    }
+   ]
+  }
+ ]
+}

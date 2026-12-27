@@ -1,0 +1,36 @@
+import { cs,rect,circ,ext,box,rbox,cyl,cone,tube,U,H,gear,CrossSection,T,RX,RY,RZ,mat } from '../../engine/lib.mjs';
+import { P,S as S0,ctx } from '../../engine/reg.mjs';
+import { motor,loc } from '../../engine/std.mjs';
+import { PI,I,ZA,XS,XR,ZF,sg,mirX,nuts,rodAt,lm8,h623,AX_X,AX_Z } from '../../shared/i3.mjs';
+import { XB,YL,ZR } from './dims.mjs';
+const S=(id,he,en,sp,l,o)=>S0(id,he,en,sp,l,{m:'zinc',...o});
+const yU=YL+45,H0=XB,H1=XB+58,ym=XB+28.5;
+ctx({asm:'x',step:8,src:['x'],basis:'doc'});
+// right hand X-end: block with the two X rods, bearing tube around the Z rod, nut cup around the lead screw
+const base=()=>U(box(153.5,192.5,H0,H1,ZR-8.5,ZR+8.5),cyl('y',XR,ZA,12.5-1.6,H0,H1,44),box(XR-9,XR+9,H0,H1,ZR+2,ZA),cyl('y',XS,ZA,12.4,H0,H0+16,44)).subtract(U(cyl('y',XR,ZA,7.6,H0-1,H1+1,40),box(XR-1.2,XR+1.2,H0-1,H1+1,ZA+4,ZA+20),cyl('y',XS,ZA,6.7,H0-1,H0+15,30),cyl('y',XS,ZA,9.4,H0+15.9,H1+1,30),cyl('y',XS,ZA,11.15,H0+15.95,H0+20.2,40),box(150,XS+7,H0+16.1,H1+1,ZR+8.6,ZA+20),
+  ...[YL,yU].map(y=>cyl('x',y,ZR,4.02,140,189,24)),ext('z',cs([[140,ym-13],[210,ym-13],[210,ym+13],[140,ym+13]]),ZR-5.6,ZR+5.6),...[YL,yU].map(y=>box(140,190,y-.5,y+.5,ZR-10,ZR-3.5))));
+const ix=XR-7;
+P('x-end-idler','קצה X, צד הגלגלת','X-end-idler',{d:[1,0,0],k:20,geo:'doc'},[[base().add(U(box(188.8,192.5,ym-13.2,ym+13.2,ZR-6,ZR+6),box(155,192.5,ym-8.2,ym+13.2,ZR+5.5,ZR+8.5))).subtract(cyl('z',ix,ym,1.55,-99,99,12)),'porange']]);
+const mx=-(XR+33);
+const arm=U(box(mx-20,-190,H1-13,H1,ZR-8.5,ZR+1).intersect(box(mx-20,-190,H1-13,H1-2,ZR-8.5,ZR+1)),box(-206,-190,H0+4,H1-2,ZR-8.5,ZR+6),H(box(-206,-190,H0+6,H0+8,ZR-8.5,ZR-3),box(mx+10,-190,H0+8,H0+18,ZR-8.5,ZR-3))).subtract(U(cyl('z',mx,ym,11.8,-99,99,36),box(mx,-180,ym-9,ym+9,ZR-5,ZR+30),...[[1,1],[-1,1],[1,-1]].map(([a,b])=>cyl('z',mx+a*15.5,ym+b*15.5,1.7,-99,99,10))));
+P('x-end-motor','קצה X, צד המנוע','X-end-motor',{d:[-1,0,0],k:20,geo:'doc'},[[mirX(base()).add(arm),'porange']]);
+P('z-bearing','מסב לינארי LM8UU בקצה X','LM8UU linear bearing in the X-end',{d:[0,1,0],k:22,spec:'LM8UU',geo:'doc'},lm8(),sg.flatMap(s=>[13,42].map(y=>T(s*XR,H0+y,ZA))));
+ctx({asm:'x',step:9,src:['z'],basis:'doc'});
+P('trapez-nut','אום טרפזי','Trapezoidal nut',{d:[0,1,0],k:28},[[U(cyl('y',0,0,6.4,-12,0,28),cyl('y',0,0,11,0,3.6,32)).subtract(U(cyl('y',0,0,4.05,-20,20,16),...sg.map(s=>cyl('y',8*s*.7071,8*s*.7071,1.65,-20,20,10)))),'black']],sg.map(s=>T(s*XS,H0+16.05,ZA)));
+const tn=(s,q)=>[s*XS+8*q*.7071,ZA+8*q*.7071];
+S('trapez-screw','בורג אום טרפזי','Trapezoidal nut screw','M3*18',sg.flatMap(s=>sg.map(q=>{const [x,z]=tn(s,q);return [[x,H0+19.65,z],[0,1,0]];})),{parent:'trapez-nut'});
+nuts('trapez-n','M3n','אום טרפזי','Trapezoidal nut',sg.flatMap(s=>sg.map(q=>{const [x,z]=tn(s,q);return [[x,H0+5,z],[0,1,0]];})),{d:[0,-1,0],k:19});
+ctx({asm:'x',step:8,src:['x'],basis:'doc'});
+rodAt('x-rod','מוט ציר X','X smooth rod, 8 x 370 mm',4,370,{d:[0,-1,0],k:10,spec:'8x370 mm',geo:'doc'},[mat(T(0,YL,ZR),AX_X),mat(T(0,yU,ZR),AX_X)]);
+S('x-tension-screw','בורג מתיחת רצועה X','X belt tension screw','M3*30',[[[mx+15.5+0,H1-7,ZR-8.5],[0,0,-1]]].map(()=>[[-206,ym+16,ZR-4],[-1,0,0]]),{parent:'x-end-motor'});
+nuts('x-tension-nut','M3nS','מתיחת רצועה X','X belt tension',[[[-188,ym+16,ZR-4],[1,0,0]]],{parent:'x-end-motor',d:[0,0,-1],k:19});
+h623('x-idler','ציר X','X axis',{d:[0,1,0],k:21},mat(T(ix,ym,ZR),AX_Z));
+S('x-idler-screw','בורג גלגלת X','X idler screw','M3*18',[[[ix,ym,ZR+8.5],[0,0,1]]],{parent:'x-end-idler'});
+nuts('x-idler-nut','M3nN','גלגלת X','X idler',[[[ix,ym,ZR-7.2],[0,0,-1]]],{parent:'x-end-idler',d:[0,0,-1],k:19});
+motor('x-motor','מנוע ציר X','X axis motor',{d:[0,0,-1],k:40},mat(T(mx,ym,ZR-8.55),RX(PI/2)),{len:40,shaft:22});
+S('x-motor-screw','בורג מנוע X','X motor screw','M3*18',[[1,1,3],[-1,1,1],[1,-1,3]].map(([a,b,z])=>[[mx+a*15.5,ym+b*15.5,ZR+(a>0?6:1)],[0,0,1]]),{parent:'x-end-motor'});
+P('x-pulley','גלגל שיניים GT2-16','GT2-16 pulley, X axis',{d:[0,0,1],k:44},[[U(gear('z',mx,ym,5.1,16,ZR-3.6,ZR+3.6,2.55,.7),tube('z',mx,ym,6.8,2.55,ZR-4.6,ZR-3.6,24),tube('z',mx,ym,6.8,2.55,ZR+3.6,ZR+10,24)),'alu']]);
+S('x-pulley-grub','בורג עצירה לגלגל X','X pulley set screw','M3*4',[[[mx,ym+6.8,ZR+6.8],[0,1,0]],[[mx+6.8,ym,ZR+6.8],[1,0,0]]],{head:'grub',parent:'x-pulley',specBasis:'est'});
+ctx({asm:'x',step:13,src:['e'],basis:'doc'});
+const loop=CrossSection.hull([circ(mx,ym,6.6,28),circ(ix,ym,7.75,28)]).subtract(CrossSection.hull([circ(mx,ym,5.2,28),circ(ix,ym,6.35,28)])).subtract(rect(-14,14,ym-20,ym));
+P('x-belt','רצועת שיניים X','GT2 belt, X axis, 850 mm',{d:[0,0,-1],k:14,spec:'850 mm'},[[ext('z',loop,ZR-3,ZR+3),'rubber']]);

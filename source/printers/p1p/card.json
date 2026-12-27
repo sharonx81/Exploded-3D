@@ -1,0 +1,15 @@
+{
+ "id": "p1p",
+ "brand": "bambu",
+ "name": "P1P",
+ "sub": "שלדה פתוחה, בלי AMS",
+ "series": "P",
+ "theme": {
+  "c": "#6b755f",
+  "e": "#1c2019",
+  "a": "#c9dca0"
+ },
+ "items": 519,
+ "screws": 221,
+ "bytes": 1980876
+}

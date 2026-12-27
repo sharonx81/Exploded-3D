@@ -1,0 +1,15 @@
+{
+ "id": "ht90",
+ "brand": "prusa",
+ "name": "Pro HT90",
+ "sub": "דלתא עם תא מחומם",
+ "series": "Pro",
+ "theme": {
+  "c": "#586b72",
+  "e": "#171e21",
+  "a": "#f3bb92"
+ },
+ "items": 739,
+ "screws": 379,
+ "bytes": 2596334
+}

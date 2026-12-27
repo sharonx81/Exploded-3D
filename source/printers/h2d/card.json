@@ -1,0 +1,15 @@
+{
+ "id": "h2d",
+ "brand": "bambu",
+ "name": "H2D",
+ "sub": "שני נחירים · AMS 2 Pro",
+ "series": "H",
+ "theme": {
+  "c": "#6a6158",
+  "e": "#1f1c19",
+  "a": "#ecc2a0"
+ },
+ "items": 1123,
+ "screws": 393,
+ "bytes": 4232873
+}

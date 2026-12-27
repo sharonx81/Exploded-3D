@@ -1,0 +1,15 @@
+{
+ "id": "core1indx",
+ "brand": "prusa",
+ "name": "CORE One+ INDX",
+ "sub": "8 כלים",
+ "series": "CORE One",
+ "theme": {
+  "c": "#5a5267",
+  "e": "#1a1820",
+  "a": "#f5b0a0"
+ },
+ "items": 1075,
+ "screws": 413,
+ "bytes": 2984158
+}

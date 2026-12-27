@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Exploded 3D</title>
+<link rel="artifact-thumbnail" href="preview.jpg">
+<meta name="claude:search" content="Exploded 3D, אפליקציה עם הדמיה תלת-ממדית מתפרקת של מדפסות Bambu Lab ו-Prusa. בוחרים חברה ומדפסת לפי התמונות, מפוצצים אותה לכל הברגים, המסילות והחלקים, רואים אותה נבנית פריט אחר פריט, וחותכים אותה בקרן לייזר זוהרת. Interactive 3D exploded views, assembly animations and glowing laser section cuts of Bambu Lab and Prusa 3D printers, made for touch.">
+<meta name="theme-color" content="#15181c">
+<link rel="preload" href="fonts/rubik-hebrew-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script>
+</head>
+<body data-screen="blank" data-mode="load">
+
+<div id="open">
+  <h1 class="ex">Exploded 3D</h1>
+  <button class="round cfg" type="button" aria-label="הגדרות" title="הגדרות"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button>
+  <main id="cos"></main>
+  <a id="tape" href="#nostalgia" aria-label="פינת הנוסטלגיה" title="פינת הנוסטלגיה" hidden><svg viewBox="0 0 48 48" aria-hidden="true"><path class="cb" d="M9.5 13h29a2.5 2.5 0 0 1 2.5 2.5v17a2.5 2.5 0 0 1-2.5 2.5h-29A2.5 2.5 0 0 1 7 32.5v-17A2.5 2.5 0 0 1 9.5 13z"/><path class="cl" d="M11 16.5h26v11H11z"/><path class="cs" d="M11 25.200h26v2.300H11z"/><path class="cw" d="M17 19.200h14a3 3 0 0 1 0 6H17a3 3 0 0 1 0-6z"/><g class="reel" style="transform-origin:17.5px 22.200px"><circle cx="17.5" cy="22.200" r="2.5"/><path d="M17.5 20v4.400M15.600 21.100l3.800 2.200M15.600 23.300l3.800-2.200"/></g><g class="reel" style="transform-origin:30.5px 22.200px"><circle cx="30.5" cy="22.200" r="2.5"/><path d="M30.5 20v4.400M28.600 21.100l3.800 2.200M28.600 23.300l3.800-2.200"/></g><path class="ct" d="M15.5 35l1.700-5h13.600l1.700 5z"/></svg></a>
+  <div id="seam" aria-hidden="true"><i></i></div><canvas id="sparks" aria-hidden="true"></canvas>
+</div>
+
+<div id="homes">
+  <header class="top">
+    <button id="up" class="round" type="button" aria-label="חזרה לבחירת חברה" title="חזרה לבחירת חברה"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <h1><small id="cosm">Exploded 3D</small><b id="coname"></b></h1>
+    <button class="round cfg" type="button" aria-label="הגדרות" title="הגדרות"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button>
+  </header>
+  <main id="grid"></main>
+</div>
+
+<div id="app">
+<main id="stage">
+  <canvas id="view" aria-label="דגם תלת-ממדי של המדפסת. גרירה מסובבת, צביטה מקרבת."></canvas>
+  <header class="ph">
+    <button id="back" class="round" type="button" aria-label="חזרה לכל המדפסות" title="חזרה לכל המדפסות"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <div><h2 id="pname"></h2><p id="sub"></p></div>
+  </header>
+  <div id="count" aria-live="off"><b id="n"></b><span id="of"></span></div>
+  <button id="home" class="round" type="button" aria-label="איפוס זווית המבט" title="איפוס זווית המבט"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  <button id="info" class="round" type="button" aria-label="על הדגם והמקורות" title="על הדגם והמקורות"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v6M12 7v.2"/><circle cx="12" cy="12" r="9"/></svg></button>
+  <div id="load" role="status"><img id="loadimg" alt=""><p id="loadt">טוען את הדגם</p><div class="bar"><i id="bar"></i></div><button id="retry" type="button" hidden>לנסות שוב</button></div>
+</main>
+<section id="panel" aria-label="שליטה">
+  <div id="tourp"><p><b id="tcap">מתחילים מבורג אחד</b><span id="tnum"></span></p><button id="skip" type="button">דלג לשליטה חופשית</button></div>
+  <div id="ctl">
+    <nav role="tablist" aria-label="מצב תצוגה">
+      <button role="tab" data-m="explode" type="button">פיצוץ</button><button role="tab" data-m="build" type="button">הרכבה</button><button role="tab" data-m="section" type="button">חתך לייזר</button>
+    </nav>
+    <div class="pane" data-p="explode">
+      <div class="row"><button id="xplay" class="round" type="button" aria-label="הפעלת הפיצוץ"></button><label class="sl"><span>מורכב</span><input id="xr" type="range" min="0" max="1000" value="0" aria-label="מידת הפיצוץ"><span>מפוצץ</span></label></div>
+    </div>
+    <div class="pane" data-p="build">
+      <div class="row"><button id="bprev" class="round" type="button" aria-label="השלב הקודם"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><button id="bplay" class="round" type="button" aria-label="הפעלת ההרכבה"></button><label class="sl"><input id="br" type="range" min="1" max="100" value="1" aria-label="התקדמות ההרכבה"></label><button id="bnext" class="round" type="button" aria-label="השלב הבא"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button></div>
+      <p id="bcap" class="cap"></p>
+    </div>
+    <div class="pane" data-p="section">
+      <div class="row"><div class="seg" role="group" aria-label="כיוון החתך"><button type="button" data-ax="0">צד</button><button type="button" data-ax="2">עומק</button><button type="button" data-ax="1">גובה</button></div><label class="sl"><input id="sr" type="range" min="0" max="1000" value="500" aria-label="מיקום החתך"></label><button id="flip" class="round" type="button" aria-label="היפוך צד החתך" title="היפוך צד החתך"><svg viewBox="0 0 24 24"><path d="M12 3v18M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg></button></div>
+    </div>
+    <div id="chips" role="group" aria-label="מכלול להצגה"></div>
+  </div>
+</section>
+</div>
+
+<div id="about" class="sheet" hidden><div role="dialog" aria-modal="true" aria-labelledby="abt">
+  <h2 id="abt"></h2>
+  <p id="facts"></p>
+  <p id="note"></p>
+  <h3>המקורות</h3><ul id="srcs"></ul>
+  <button id="close" class="main" type="button">סגירה</button>
+</div></div>
+
+<div id="settings" class="sheet" hidden><div role="dialog" aria-modal="true" aria-labelledby="sett">
+  <h2 id="sett">אילו מדפסות להציג?</h2>
+  <div class="two"><button id="all" type="button">להציג הכול</button><button id="none" type="button">לנקות הכול</button></div>
+  <div id="picks"></div>
+  <div class="credit"><h3>אודות</h3><p>מאת שרון ואלון סולומון</p><p>נוצר בעת חופשה משפחתית בתל אביב בדצמבר 2026</p></div>
+  <button id="done" class="main" type="button">סיום</button>
+</div></div>
+<p id="by">מאת שרון ואלון סולומון</p>
+<script type="module" src="app.js"></script>
+</body>
+</html>

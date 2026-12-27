@@ -1,0 +1,14 @@
+import { T } from '../../engine/lib.mjs';
+import { sources } from '../../engine/reg.mjs';
+const W='https://wiki.bambulab.com/en/p2s/';
+sources({ intro:[W+'manual/p2s-intro','P2S: מבוא והיכרות עם החלקים'], screws:['https://wiki.bambulab.com/en/filament-acc/acc/screw-kit-p2s','P2S: רשימת הברגים'], bed:[W+'maintenance/replace-heatbed','P2S: החלפת משטח מחומם'], mc:[W+'maintenance/replace-mc-and-ac-boards','P2S: החלפת לוחות MC ו-AC'], extr:[W+'maintenance/replace-extruder-components','P2S: חלקי האקסטרודר'], th:[W+'maintenance/replace-th-boards-and-fpc-cable','P2S: לוחות ראש ההדפסה'], xaxis:[W+'maintenance/replace-x-axis-assembly-and-toolhead-carriage','P2S: ציר X וגררת הראש'], left:[W+'maintenance/replace-left-side-panel','P2S: פאנל צד שמאלי'], right:[W+'maintenance/replace-right-side-panel','P2S: פאנל צד ימני'], airflow:[W+'maintenance/replace-adaptive-airflow-switching-unit','P2S: יחידת זרימת האוויר'] });
+import { SRC } from '../../engine/reg.mjs';
+Object.assign(SRC,{ rear:SRC.airflow, psu:SRC.mc, yrod:SRC.intro, chain:SRC.intro, tube:SRC.intro, heat:SRC.screws, house:SRC.screws, fcover:SRC.intro });
+const o={ id:'p2s', name:'P2S', body:'anod', base:'dark' };
+const { chassis }=await import('../../shared/p2x/chassis.mjs'), { motion }=await import('../../shared/p2x/motion.mjs'), { rear }=await import('../../shared/p2x/rear.mjs'), { skin }=await import('../../shared/p2x/skin.mjs'), { headcore }=await import('../../shared/p2x/headcore.mjs'), { ams2pro }=await import('../../shared/ams2pro.mjs');
+chassis(o); motion(o); headcore(o); await import('./p_head.mjs'); rear(o); skin(o);
+(await import('../../shared/h2extra.mjs')).screenUI('screen-glass',-60,60,7,71,10.6);
+ams2pro({ M:T(0,479.8,-15), steps:[14,15,16] });
+export const meta={ glow:[0,400,-20,240,12], name:'P2S', sub:'Combo עם AMS 2 Pro', series:'P', first:'panel-back-st', cut:[.5,.5,.5], view:[-.6,.3,1], note:'לא נכללים גלילי פילמנט, אריזה וכלי עבודה. מידות וכמויות של ברגי השלדה הפנימית, המגב והתושבות הן הערכה, וגם החלקים הפנימיים של מנועים ומאווררים.' };
+export const steps=['','בסיס, רגליות ורצועת ציר Z','ברגי הנעה ומוטות של ציר Z','שלדת הפלדה','המשטח המחומם','מנועים, גלגלות ורצועות CoreXY','גררות Y ומוטות X','גררת הראש והאקסטרודר','הוטאנד, חותך ומאוורר','לוחות הראש, שרשרת הכבלים והמכסה','דופן פנימית, סינון וזרימת אוויר','ספק כוח ולוחות','פאנלים, מכסה עליון וחוצץ','חזית: מסך, דלת ומצלמה','AMS 2 Pro: מארז ומכסה','AMS 2 Pro: גלגלות, רכזת וייבוש','AMS 2 Pro: ארבעה מזינים וחיבור למדפסת'];
+export const layout=[['frame',[0,0,0]],['front',[-1,0,0]],['air',[1,0,0]],['xy',[0,1,0]],['bed',[-1,.95,0]],['elec',[1,.62,0]],['z',[-1,1.9,0]],['head',[1,2.2,0]],['amsin',[0,1,0]],['ams',[-1,2.9,0]],['amsfeed',[0,1,0]]];

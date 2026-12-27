@@ -1,0 +1,120 @@
+import { cs,rect,circ,stad,ext,cham,soft,box,rbox,cyl,cone,tube,U,H,gear,path,spring,belt,grid,sph,CrossSection,T,RX,RY,RZ,place,mat,THREE } from '../../engine/lib.mjs';
+import { P,S,ctx,asm,STORE } from './reg.mjs';
+import { Y0,HX } from './p_x.mjs';
+import { motor,bearing } from './p_yz.mjs';
+const PI=Math.PI, h=HX, NZ=12;
+const bx=(a,b,...r)=>box(h+a,h+b,...r), rb=(a,b,...r)=>rbox(h+a,h+b,...r);
+asm('head','ראש ההדפסה');
+ctx({asm:'head',step:9,src:['head']});
+// ---- block
+let tb=rb(-26,26,204,262,-10.9,-4,3,.5,'z').subtract(U(bx(-18,-13,240,258,-8,0),bx(-8,-3,250,258,-8,0),bx(3,8,250,258,-8,0),bx(13,18,240,258,-8,0),bx(-23,-13,208,214,-8,0),bx(13,23,208,214,-8,0)));
+const upO=soft('z',rect(h-25,h+25,252,304,4),-66,-4,0,0), up=upO.subtract(ext('z',rect(h-22.6,h+22.6,254.4,301.6,2),-90,20));
+const tri=(s)=>U(ext('x',cs([[-58,262],[-58,294],[-26,294]]),h+s*30-8,h+s*30+8),ext('x',cs([[-50,260],[-14,260],[-14,292]]),h+s*30-8,h+s*30+8));
+tb=U(tb,up.subtract(U(tri(1),tri(-1),bx(-14,14,300,306,-30,-27))),rb(-9,9,303.8,318,-57,-39,3,1),...[-20,20].map(x=>cyl('z',h+x,297,4.4,-16,-4,16))).subtract(U(cyl('y',h,-48,5.4,300,330,18)));
+P('toolhead-block','גוף ראש ההדפסה','Toolhead Block',{d:[0,0,0],k:0,store:'https://www.3djake.com/bambu-lab/toolhead-block'},[tb,'white']);
+S('toolhead-block-screw','בורג גוף הראש','Toolhead Block screw','M3*8',[[-10,-10],[10,-10],[-10,10],[10,10]].map(([a,b])=>[[h+a,Y0+b,-7],[0,0,1]]),{parent:'toolhead-block',code:'B0061',head:'pan'});
+P('heater-insert','תבריג פליז','Brass threaded insert',{d:[0,0,1],k:1,basis:'photo'},[tube('z',0,0,2.6,1.5,-9.5,-4,14),'gold'],[[-6,221],[6,221],[0,211]].map(([a,y])=>T(h+a,y,0)));
+P('belt-clamp-left','תפס רצועה שמאלי','Belt Tensioning End Cap (left)',{d:[-1,0,0],k:2},[bx(-40,-27,Y0+9,Y0+21,-51.8,-37.2).subtract(bx(-41,-26,Y0+5.8,Y0+7.8,-47,-40)),'white']);
+P('belt-clamp-right','תפס רצועה ימני','Belt Tensioning End Cap (right)',{d:[1,0,0],k:2},[bx(27,40,Y0+9,Y0+21,-51.8,-37.2),'white']);
+P('belt-tensioner','מותחן רצועת X','X-axis belt tensioner',{d:[1,0,0],k:3,src:['gloss','xax']},[bx(18,26.6,Y0+9,Y0+16,-49,-38),'dark']);
+S('belt-clamp-screw','בורג תפס הרצועה','Belt Tensioning End Cap screw','M3*8',[[[h-40,Y0+18,-48],[-1,0,0]],[[h-40,Y0+18,-41],[-1,0,0]],[[h+40,Y0+18,-48],[1,0,0]],[[h+40,Y0+18,-41],[1,0,0]]],{parent:'belt-clamp-left',code:'B00274',m:'zinc',specBasis:'est',note:'המדריך נותן קוד בלי מידה'});
+P('x-anti-rotation','לוחית מניעת סיבוב','Anti-rotation Disk',{d:[0,0,-1],k:3},[rb(-13,13,Y0+10,Y0+17,-60,-58.2,2,.3,'z'),'zinc']);
+S('x-tension-screw','בורג מתיחת רצועת X','Anti-rotation Disk screw','M3*14',[[[h+6,Y0+13.4,-60],[0,0,-1]]],{parent:'x-anti-rotation',code:'B00209'});
+// ---- hot side
+ctx({asm:'head',step:9,src:['head']});
+P('heater-base','בסיס מכלול החימום','Hotend Heating Assembly base',{d:[0,0,1],k:4,store:STORE.heater},[[rb(-10,10,205,227,-3.9,1.6,2,.4,'z'),'black']]);
+P('heater-plate','גוף חימום קרמי','Ceramic heater',{d:[0,0,1],k:5,basis:'doc',src:['head','extr'],store:STORE.heater,note:'חלק ממכלול החימום'},[[bx(-5.4,5.4,186,203.6,3.2,5.4),'ceramic'],[bx(-7,7,184,204.9,1.7,3.15),'zinc'],[bx(-1.2,1.2,184.6,190,5.42,6.2),'copper']]);
+P('heater-clip','תפס קפיצי של ההוטאנד','Hotend latch',{d:[0,0,1],k:10,store:STORE.heater},[path([[h-8.6,203,4],[h-8.8,196,12],[h-7.4,193,18.6],[h,192.4,19.4],[h+7.4,193,18.6],[h+8.8,196,12],[h+8.6,203,4]],.8,{n:6,seg:26}),'zinc']);
+P('heater-hinge','ציר התפס','Hotend latch hinge',{d:[0,0,1],k:6,basis:'photo'},[U(bx(-10.4,-7.1,197,205,1.7,6),bx(7.1,10.4,197,205,1.7,6)),'zinc']);
+P('heater-wires','חוטי חימום ומחבר','Heater wires and connector',{d:[1,0,0],k:6},[[U(path([[h+8,188,2.6],[h+20,196,1],[h+24.6,222,0],[h+27.4,250,-10],[h+24,262,-40],[h+18,272,-62.6]],.9,{n:6}),path([[h+8,190.6,2.6],[h+18.6,200,1.6],[h+23,224,2],[h+27.4,253,-8],[h+22,266,-40],[h+16,274,-62.6]],.9,{n:6})),'ptfe'],[rb(12,21,270,280,-66.4,-62.7,1,.2,'z'),'black']]);
+S('heater-screw','בורג מכלול החימום','Hotend Heating Assembly screw','M3*10',[[-6,221],[6,221],[0,211]].map(([a,y])=>[[h+a,y,1.6],[0,0,1]]),{parent:'heater-base',code:'B00208',head:'pan'});
+const fins=U([...Array(9)].map((_,i)=>bx(-8,8,207+i*1.9,208+i*1.9,NZ-8,NZ+8)));
+P('hotend-heatsink','גוף קירור של ההוטאנד','Hotend heat sink',{d:[0,-.2,1],k:14,store:STORE.hotend},[[U(fins,cyl('y',h,NZ,4.2,205,223.4,16),bx(-8,8,204.6,207,NZ-6,NZ+8)).subtract(cyl('y',h,NZ,2.1,200,230,12)),'alu']]);
+P('hotend-tube','צינור מעבר חום','Heat break tube',{d:[0,-1,0],k:15,basis:'photo',store:STORE.hotend},[[tube('y',h,NZ,2.05,1,200.2,224,14),'steel']]);
+P('hotend-block','גוף ההוטאנד','Hotend body',{d:[0,-1,0],k:16,store:STORE.hotend},[[H(cyl('y',h,NZ,6,187,204,24),cyl('y',h,NZ,4,184.2,187,24)).subtract(U(cyl('y',h,NZ,2.1,200.1,206,12),cyl('y',h,NZ,1,180,201,10),bx(-9,9,180,206,0,5.6))),'steel']]);
+P('nozzle','נחיר 0.4 מ״מ','0.4 mm nozzle',{d:[0,-1,0],k:18,store:STORE.hotend,note:'בפועל משולב בהוטאנד ונמכר איתו'},[[cone('y',h,NZ,.8,3.2,179.4,183,16).add(ext('y',CrossSection.circle(3.4,6).translate([h,NZ]),183,184.15)).subtract(cyl('y',h,NZ,.45,170,190,8)),'gold']]);
+P('silicone-sock','גרב סיליקון','Hotend Silicone Sock',{d:[0,-.4,1],k:20,store:STORE.sock},[[H(rb(-11.5,11.5,186,204.4,NZ+7.6,NZ+13,2,.6,'z'),rb(-8,8,182.4,188,NZ-3,NZ+11,2,.6)).subtract(H(rb(-9.6,9.6,186.4,207,NZ+5,NZ+11.4,1.4,0,'z'),rb(-6.6,6.6,184.1,189,NZ-8,NZ+9.4,1.4,0))).subtract(cyl('y',h,NZ,3.6,176,190,16)),'black'],[bx(-3,3,194,199,NZ+13,NZ+13.4),'orange']]);
+// ---- fans
+P('hotend-fan-housing','תושבת מאוורר ההוטאנד','Hotend fan duct',{d:[-1,0,0],k:6,store:STORE.hotfan},[[rb(-39,-27,198,232,-3,23,2.4,.5,'x').subtract(U(rb(-37.2,-24,200,230,-1.2,21.2,1.6,0,'x'),grid('x',2,18,5,204,226,7,1.2,h-40,h-30))).add(U(bx(-30,-25.4,229.4,235,16.6,22.6),bx(-30,-22,196.6,200.6,16.6,22.6))),'white']]);
+P('hotend-fan','מאוורר ההוטאנד','Cooling Fan for Hotend',{d:[1,.0,0],k:7,parent:'hotend-fan-housing',store:STORE.hotfan},[[rb(-36.8,-29.6,202.6,227.4,-1,21,2,.3,'x').subtract(cyl('x',215,10,9.8,h-40,h-20,28)),'black'],[U(cyl('x',215,10,4.2,h-36,h-30,18),...[...Array(7)].map((_,i)=>box(-35.4,-30.4,3.6,9.2,-.5,.5).rotate([0,16,0]).rotate([i*360/7,0,0]).translate([h,215,10]))),'dark']]);
+S('hotend-fan-screw','בורג מאוורר ההוטאנד','Cooling Fan for Hotend screw','BT2*4',[[[h-27.6,232.4,22.6],[0,0,1]],[[h-24,198.6,22.6],[0,0,1]]],{parent:'hotend-fan-housing',code:'B00238'});
+const fc=-40, duct=(g,r)=>{ const pr=(s)=>H(cyl('y',h+s*18,-18,8+r,194+g-r*0,211-g,16),cyl('y',h+s*21,8,7+r,188+g,205-g,16),cyl('y',h+s*19,23,5+r,185+g,194-g,16)); return U(cham('y',circ(h,fc,27.5+r,36),190+g,213-g,g?0:2.4),H(cyl('y',h-17,fc,9+r,191+g,212-g,16),cyl('y',h-18,-18,8+r,194+g,211-g,16)),H(cyl('y',h+17,fc,9+r,191+g,212-g,16),cyl('y',h+18,-18,8+r,194+g,211-g,16)),pr(1),pr(-1)); };
+let pf=duct(0,0).subtract(duct(1.8,-1.8)).subtract(U(cyl('y',h,fc,15,205,220,28),bx(-24,-9,180,188,16,25).add(bx(9,24,180,188,16,25)))).subtract(bx(-12,12,180,216,-9.4,40)).add(bx(-12,12,196,210,-12.6,-10.6)).add(U(bx(-29,-26.2,199,213,-12,-3),bx(26.2,29,199,213,-12,-3)));
+P('part-fan-duct','תעלת מאוורר קירור החלק','Part Cooling Fan duct',{d:[0,-1,0],k:22,src:['head','intro'],store:STORE.partfan,note:'מאוורר צנטריפוגלי 5015 עם שתי יציאות'},[[pf,'dark']]);
+P('part-fan-impeller','מאיץ מאוורר החלק','Part Cooling Fan impeller',{d:[0,-1,0],k:23,parent:'part-fan-duct',basis:'est',store:STORE.partfan},[[U(cyl('y',h,fc,21,192.4,193.8,32),...[...Array(18)].map((_,i)=>box(14,21,193.6,204,-.5,.5).rotate([0,i*20,0]).translate([h,0,fc])),tube('y',h,fc,10.6,8.8,193.7,203,24)),'black']]);
+P('part-fan-motor','מנוע מאוורר החלק','Part Cooling Fan motor',{d:[0,1,0],k:23,parent:'part-fan-duct',basis:'est',store:STORE.partfan},[[tube('y',h,fc,7.6,1.4,194.4,203.4,20),'copper'],[cyl('y',h,fc,1.2,193.9,204.4,10),'steel'],[cyl('y',h,fc,8.6,203.5,204.4,20),'pcb']]);
+S('part-fan-screw-side','בורג צד של מאוורר החלק','Part Cooling Fan side screw','BT2*5',[[[h-29,208,-7.4],[-1,0,0]],[[h+29,208,-7.4],[1,0,0]]],{parent:'toolhead-block',code:'B00220',note:'בטבלה "3 או 2", בשלבים 2'});
+S('part-fan-screw-rear','בורג אחורי של מאוורר החלק','Part Cooling Fan rear screw','BT2*5',[[[h+20,209,-59.4],[.32,0,-.95]]],{parent:'part-fan-duct',code:'B00219'});
+P('part-fan-wire','כבל מאוורר החלק','Part Cooling Fan cable',{d:[1,0,0],k:5},[path([[h+22,206,-26],[h+28.6,214,-14],[h+29,240,-12],[h+27.6,256,-30],[h+12,259,-61]],1,{n:6}),'black']);
+// ---- board and covers
+ctx({asm:'head',step:11,src:['head']});
+const hd=(x0,x1,y0,y1)=>bx(x0,x1,y0,y1,-66.6,-61.75);
+P('th-board','לוח ראש ההדפסה','TH Board',{d:[0,0,-1],k:4,store:STORE.thboard},[[rb(-21.8,21.8,256,300,-61.7,-60.1,2,0,'z').subtract(U(cyl('z',h-18,296,1.7,-70,-50),cyl('z',h+18,296,1.7,-70,-50),cyl('z',h-14,260,1.7,-70,-50),cyl('y',h,-48,5.6,250,310))),'pcb'],
+  [U(hd(-20,-13,274,290),hd(-10,2,289,295),hd(-9,5,257.4,263)),'cream'],[U(hd(14,20,281,293),bx(-5,5,272,282,-63,-61.75),bx(-12,-8,268,274,-62.8,-61.75)),'chip'],[cyl('z',h+8,268,3.6,-69,-61.75,16).add(bx(5,13,290,298,-66,-61.75)),'zinc']]);
+S('th-board-screw','בורג לוח הראש','TH Board screw','BT2*5',[[[h-18,296,-61.8],[0,0,-1]],[[h+18,296,-61.8],[0,0,-1]],[[h-14,260,-61.8],[0,0,-1]]],{parent:'th-board',code:'B00219',note:'בטבלה 2, בשלבים ובתמונה 3'});
+S('coil-screw','בורג חוטי הסליל','Coil screw','M2*2.5',[[[h-6,266.4,-61.8],[0,0,-1]],[[h-1.4,266.4,-61.8],[0,0,-1]]],{parent:'th-board',code:'B00222',m:'zinc',head:'pan'});
+P('th-rear-cover','מכסה אחורי של הראש','Toolhead Rear Cover',{d:[0,0,-1],k:12,store:STORE.rear},[[soft('z',rect(h-25,h+25,252,304,4),-74,-66.1,2.6,0).subtract(ext('z',rect(h-22.8,h+22.8,254.2,301.8,2.4),-71.8,-60)),'white']]);
+P('th-side-cover-left','מכסה כבלים שמאלי','Cable cover (left)',{d:[-1,0,0],k:13},[[bx(-31.4,-29.9,244,257,-62,-4).add(bx(-30,-25.3,251.6,253,-62,-4)),'white']]);
+P('th-side-cover-right','מכסה כבלים ימני','Cable cover (right)',{d:[1,0,0],k:13},[[bx(30.6,32.1,244,257,-62,-4).add(bx(25.3,30.7,251.6,253,-62,-4)),'white']]);
+P('th-front-cover','מכסה קדמי של הראש','Toolhead Front Cover',{d:[0,0,1],k:44,store:STORE.front},[[soft('z',rect(h-27,h+27,223,291,5),12,31,0,2.4).subtract(U(ext('z',rect(h-25.4,h+25.4,224.6,289.4,3.6),0,29.2),cyl('z',h+6,262,12.6,20,40,32),bx(-28,28,220,226,0,22),bx(24,30,220,293,0,17))),'body'],[bx(-14,20,232,236.4,31,31.15),'dark']]);
+P('th-front-window','חלון שקוף במכסה הקדמי','Front cover window',{d:[0,0,1],k:46,basis:'photo',store:STORE.front},[[H(cyl('z',h+6,262,12.5,29.3,31.2,28),cyl('z',h+6,262,9,34,34.4,28)).subtract(H(cyl('z',h+6,262,11.6,28,30.4,28),cyl('z',h+6,262,8.4,33.2,33.6,28))),'clear']]);
+P('usb-socket','תושבת מחבר ה-USB','USB cable head connector',{d:[0,1,0],k:14,store:STORE.usb},[[rb(-8.6,8.6,318.1,323.8,-56.6,-39.4,2.4,.8).subtract(U(cyl('y',h,-48,2,310,330,10),...[[-6.4,-54.4],[6.4,-54.4],[-6.4,-41.6],[6.4,-41.6]].map(([a,z])=>cyl('y',h+a,z,2,321.4,330,12)))),'black']]);
+S('usb-socket-screw','בורג כבל ה-USB','USB Cable screw','BT2*8',[[-6.4,-54.4],[6.4,-54.4],[-6.4,-41.6],[6.4,-41.6]].map(([a,z])=>[[h+a,321.4,z],[0,1,0]]),{parent:'usb-socket',code:'B00255',specBasis:'est',note:'המדריך נותן קוד בלי מידה'});
+
+// =============== extruder ===============
+asm('ext','אקסטרודר');
+ctx({asm:'ext',step:10,src:['extr']});
+const gx=h+6, gy=262, mx=h+2, my=280.8;
+const rearS=CrossSection.union([rect(h-26,h+26,228,292,3),rect(h+20,h+36,222,246,4),circ(h-20,297,5,16),circ(h+20,297,5,16),rect(h-25,h-15,288,297),rect(h+15,h+25,288,297),rect(h-22,h-12,222,230,2)]);
+let er=ext('z',rearS,-3.6,1).add(ext('z',rect(h-26,h+26,228,292,3).subtract(rect(h-23.8,h+23.8,230.2,289.8,2)),1,9)).subtract(U(cyl('z',mx,my,8.2,-9,9,24),cyl('z',gx,gy,5.05,-2,9,20),cyl('z',gx,gy,3,-9,9,14),bx(-4,4,226,231,4,20),bx(-3,3,286,295,6,20)));
+er=er.subtract(bx(23,27,236,287,1.5,20));
+P('extruder-rear','גוף אחורי של האקסטרודר','Extruder Rear Cover',{d:[0,0,0],k:0,store:STORE.extruder},[er,'body']);
+P('extruder-insert','תבריג פליז באקסטרודר','Extruder brass insert',{d:[0,0,1],k:1,basis:'photo'},[tube('z',0,0,2.1,1.1,1,8.8,12).subtract(box(-3,3,-3,3,-1,1)),'gold'],[[-22,286],[22,286],[-22,234],[20,234]].map(([a,y])=>T(h+a,y,.02)));
+let ef=ext('z',rect(h-26,h+26,228,292,3),17.6,20.4).add(ext('z',rect(h-26,h+26,228,292,3).subtract(rect(h-23.8,h+23.8,230.2,289.8,2)),9.1,17.7)).subtract(U(cyl('z',gx,gy,3.2,10,30,16),cyl('z',gx,gy,5.05,14,18.6,20),bx(-4,4,226,231,4,20),bx(-3,3,286,295,6,18),bx(23,27,236,287,1.5,30),cyl('z',h+15,281,3,10,30,16)));
+P('extruder-front','מכסה קדמי של האקסטרודר','Extruder Front Cover',{d:[0,0,1],k:24,store:STORE.extruder},[ef.add(U([[-22,286],[22,286],[-22,234],[20,234]].map(([a,y])=>cyl('z',h+a,y,2.6,9.2,18,12)))),'body']);
+S('extruder-front-screw','בורג המכסה הקדמי','Extruder Front Cover screw','BT2.3*7',[[-22,286],[22,286],[-22,234],[20,234]].map(([a,y])=>[[h+a,y,20.4],[0,0,1]]),{parent:'extruder-front',code:'B00246',m:'zinc'});
+P('extruder-label','מדבקת הוראות','Hotend removal label',{d:[0,0,1],k:27,src:['extr'],basis:'photo'},[[bx(-17,-1,244,284,20.45,20.6),'label'],[U(...[0,1,2,3].map(i=>bx(-15.6,-11.4,276-i*8,280-i*8,20.6,20.7)),...[0,1,2,3].map(i=>bx(-10,-3,277-i*8,278-i*8,20.6,20.7))),'chip']]);
+motor('e-motor','מנוע האקסטרודר','Extruder Motor',{asm:'ext',step:10,src:['extr'],d:[0,0,-1],k:2},mat(T(mx,my,-3.8),RX(PI/2)),{len:32,shaft:11,size:28,store:'https://www.3djake.com/bambu-lab/extruder-motor'});
+S('e-motor-screw','בורג מנוע האקסטרודר','Extruder Motor screw','M2.5*5',[[-10.3,-10.3],[10.3,-10.3],[-10.3,8],[10.3,8]].map(([a,b])=>[[mx+a,my+b,1],[0,0,1]]),{d:[0,0,1],k:6,parent:null,code:'B00202',m:'zinc',head:'pan'});
+P('e-pinion','גלגל שיניים של המנוע','Motor pinion',{d:[0,0,1],k:7,basis:'photo'},[gear('z',mx,my,4.4,9,1.6,8.6,1.7,1.2),'gold']);
+P('e-drive-gear','גלגל שיניים גדול','Extruder drive gear',{d:[0,0,1],k:9,store:STORE.gears},[[gear('z',gx,gy,15.6,44,3.4,8.2,2.05,1),'yellow'],[gear('z',gx,gy,5.2,20,8.3,15,2.05,.6),'blackox']]);
+P('e-drive-shaft','ציר גלגל ההנעה','Drive gear shaft',{d:[0,0,1],k:16,store:STORE.gears},[cyl('z',gx,gy,2,-2,26,14,.4),'steel']);
+P('e-bearing','מסב האקסטרודר','Extruder bearing',{d:[0,0,1],k:18,basis:'photo',store:STORE.gears},bearing(5,2.05,3),[mat(T(gx,gy,1),RX(-PI/2)),mat(T(gx,gy,18.4),RX(-PI/2))].map((m,i)=>mat(T(gx,gy,i?15.3:-1.9),RX(PI/2))));
+const idl=U(rb(-22,-3.6,238,284,4,8,2,.4,'z'),rb(-22,-3.6,238,284,14.6,17.4,2,.4,'z'),rb(-22,-14,238,284,7.9,14.7,2,0,'z')).subtract(U(cyl('z',h-6,gy,1.55,0,20,12),cyl('z',h-18,242,1.6,0,20,12),cyl('z',gx,gy,5.7,8.2,20,24),cyl('z',gx,gy,16,0,8.1,32),bx(-2.3,2.3,230,290,8,16)));
+P('e-idler-arm','זרוע גלגל הלחיצה','Extruder Idler Lever',{d:[-.3,0,1],k:12,src:['extr','gloss'],store:STORE.gears},[idl,'body']);
+P('e-idler-gear','גלגל לחיצה','Extruder driven (idler) gear',{d:[-.3,0,1],k:14,store:STORE.gears},[gear('z',h-6.2,gy,5,20,8.3,14.4,1.55,.6),'blackox']);
+P('e-idler-pin','פין גלגל הלחיצה','Idler pin',{d:[-.3,0,1],k:15,basis:'est'},[cyl('z',h-6,gy,1.5,4,17.2,12),'steel']);
+P('e-idler-pivot','ציר זרוע הלחיצה','Idler arm pivot pin',{d:[0,0,1],k:16,basis:'photo'},[cyl('z',h-18,242,1.5,1,17.4,12),'steel']);
+P('e-spring','קפיץ האקסטרודר','Extrusion spring',{d:[-1,0,0],k:13,store:STORE.screws,spec:'0.9*11',note:'המידה מדף ערכת הברגים'},[spring('x',277,11.2,3,.45,h-32.6,h-22.3,5),'zinc']);
+P('e-spring-cap','כובע מתכת לקפיץ','Metal spring cap',{d:[-1,0,0],k:14},[cyl('x',277,11.2,3.4,h-34.2,h-32.8,18),'zinc']);
+S('e-tension-screw','בורג לחץ האקסטרודר','Extruder Driven Wheel screw','M3*11',[[[h-45.4,277,11.2],[-1,0,0]]],{parent:null,d:[-1,0,0],k:15,code:'B00276',m:'zinc'});
+P('e-knob','גלגל סיבוב','Rotating wheel',{d:[0,0,1],k:32},[[U(cyl('z',gx,gy,3.4,22,25,16),gear('z',gx,gy,9,5,24,27,0,2.6)).subtract(cyl('z',gx,gy,2.05,20,26.1,12)),'dark'],[U(cyl('z',gx,gy,2,27.02,27.5,12),...[...Array(5)].map((_,i)=>{const a=i/5*2*PI+.9;return cyl('z',gx+6.4*Math.cos(a),gy+6.4*Math.sin(a),1.3,27.02,27.5,10);})),'orange']]);
+P('press-block','בלוק לחיצת פילמנט','Filament Press Block',{d:[0,0,1],k:26},[rb(-9,9,231,241,20.5,23,1.4,.4,'z'),'body']);
+S('press-block-screw','בורג בלוק הלחיצה','Filament Tension Block screw','BT2*8',[[[h-6,236,23],[0,0,1]],[[h+6,236,23],[0,0,1]]],{parent:'press-block',code:'B00248'});
+// cutter
+P('cutter-pivot','פין ציר הידית','Lever pivot pin',{d:[0,0,1],k:2,basis:'photo'},[cyl('z',h+30,234,1.9,1,14.6,12,.3),'steel']);
+P('cutter-spring','קפיץ ידית החיתוך','Filament Cutter Lever spring',{d:[1,0,1],k:20,store:STORE.lever},[[spring('z',h+30,234,3.1,.4,1.2,4.6,3),'zinc']]);
+P('cutter-lever','ידית חיתוך הפילמנט','Filament Cutter Lever',{d:[1,0,0],k:22,store:STORE.lever},[[U(H(cyl('z',h+30,234,5,4.8,11.8,18),cyl('z',h+31.4,262,3.4,4.8,11.8,14)),H(cyl('z',h+31.4,262,3.4,4.8,11.8,14),cyl('z',h+30.6,286,3,4.8,11.8,14)),bx(9,30,229.4,231.4,8.4,10.8)).subtract(U(cyl('z',h+30,234,2,0,20,14),H(cyl('z',h+31.4,250,1.6,10,20,10),cyl('z',h+31.2,280,1.4,10,20,10)))),'body']]);
+P('cutter-washer','דסקית הידית','Lever washer',{d:[1,0,1],k:23,store:STORE.lever},[tube('z',h+30,234,3.4,1.95,12,12.8,18),'zinc']);
+P('cutter-eclip','טבעת E','E-type retaining clip',{d:[1,0,1],k:24,store:STORE.lever},[tube('z',h+30,234,3,1.6,13,13.7,18).subtract(box(h+28.8,h+31.2,236,240,12,15)),'blackox']);
+P('cutter-blade','סכין חיתוך','Replacement filament cutter',{d:[-.4,-1,0],k:20,store:STORE.cutter},[ext('z',cs([[h+2.4,226.6],[h+9,226.6],[h+9,229.2],[h+5,229.2]]),8.6,10.6),'zinc']);
+S('cutter-lever-screw','בורג ידית החיתוך','Filament Cutter Lever screw','BT2.6*14',[[[h+24.6,226,8.6],[0,0,1]]],{d:[0,0,1],k:28,parent:null,code:'B00205'});
+// mount screws
+S('extruder-mount-upper','בורג עליון של האקסטרודר','Extruder upper screw','BT3*12',[[[h-20,297,1],[0,0,1]],[[h+20,297,1],[0,0,1]]],{d:[0,0,1],k:4,parent:null,src:['head'],code:'B00206'});
+S('extruder-mount-lower','בורג תחתון של האקסטרודר','Extruder lower screw','BT2.3*7',[[[h-17,225,1],[0,0,1]],[[h+24,228,1],[0,0,1]]],{d:[0,0,1],k:4,parent:null,src:['head'],code:'B00246'});
+// force/eddy coil
+P('head-eddy-coil','סליל זרמי ערבולת','Eddy current coil',{d:[0,-1,0],k:22,src:['head','intro']},[[tube('y',h,NZ,7,4.6,224.6,226.4,24),'copper'],[path([[h-6.6,225.4,NZ-2],[h-24,226,-1],[h-28.8,236,-6],[h-28.4,250,-24],[h-20,258,-60]],.8,{n:6}),'black']]);
+// hub
+ctx({asm:'ext',step:10,src:['extr']});
+P('feeding-bracket','תושבת הזנה','Feeding Bracket (filament sensor base)',{d:[0,1,0],k:30,store:'https://www.3djake.com/bambu-lab/filament-sensor-base'},[rb(-13,13,292.2,295,2,20.4,2,.3).add(rb(-9,9,295,304,3.4,20,3,.4)).subtract(U(cyl('y',h,NZ,6.4,296.4,310,20),cyl('y',h,NZ,1.3,280,310,10))),'body']);
+S('feeding-bracket-screw','בורג תושבת ההזנה','Feeding Bracket screw','BT2.6*5',[[[h-11,295,4.6],[0,1,0]],[[h+11,295,4.6],[0,1,0]]],{parent:'feeding-bracket',code:'B00204',m:'zinc'});
+P('filament-sensor','חיישן פילמנט','Filament Sensor (Hall board)',{d:[0,1,0],k:28,store:STORE.sensor},[[rb(-9,9,290.4,291.4,5,18,1,0).subtract(cyl('y',h,NZ,1.6,280,300,10)),'pcb'],[bx(3,6,289.5,290.38,9,13),'chip']]);
+S('filament-sensor-screw','בורג חיישן הפילמנט','Filament Sensor screw','BT2*5',[[[h-7,290.4,7],[0,-1,0]],[[h+7,290.4,16.4],[0,-1,0]]],{parent:'filament-sensor',code:'B0017'});
+P('sensor-ribbon','כבל שטוח של החיישן','Filament sensor FPC cable',{d:[0,1,0],k:29,store:STORE.sensor,src:['head','extr']},[U(bx(9.1,15,290.6,290.9,6,12),bx(11,15,290.6,308.4,5.7,6),bx(11,15,308.1,308.4,-64.6,6),bx(11,15,292,308.4,-64.9,-64.6)),'chip']);
+P('hub-spring','קפיץ מפצל הפילמנט','Filament Hub spring',{d:[0,1,0],k:32},[spring('y',h,NZ,4.8,.45,296.5,304,4.5,6),'zinc']);
+P('hub-magnet','מגנט במפצל','Buffer magnet',{d:[0,1,0],k:33,basis:'doc',src:['intro','extr']},[tube('y',h,NZ,3.4,1.4,300.4,303.4,16).translate([0,0,0]),'magnet']);
+P('hub-cap','טבעת מפצל הפילמנט','Filament Hub Cap',{d:[0,1,0],k:34,store:STORE.hub},[rb(-10.6,10.6,304.2,307.4,2.4,22,3.4,.4).subtract(cyl('y',h,NZ,7,300,310,24)),'body']);
+const hubPos=[[-4.6,-4.6],[4.6,-4.6],[-4.6,4.6],[4.6,4.6]];
+P('filament-hub','מפצל פילמנט 4 ל-1','Filament Hub',{d:[0,1,0],k:36,store:STORE.hub},[soft('y',rect(h-10.6,h+10.6,NZ-10.6,NZ+10.6,5),310,346,1,1.6).add(cyl('y',h,NZ,6.6,304.3,311,24)).subtract(U(...hubPos.map(([a,b])=>H(sph(h,306,NZ,1.4,8),sph(h+a,327,NZ+b,1.5,8))),...hubPos.map(([a,b])=>cyl('y',h+a,NZ+b,2.15,326,340.1,14)),...hubPos.map(([a,b])=>cyl('y',h+a,NZ+b,3.85,340,350,16)),cyl('y',h,NZ,1.4,300,308,8))),'body']);
+P('hub-coupler','מחבר צינור במפצל','Hub tube coupler',{d:[0,1,0],k:38,basis:'photo',store:STORE.hub},[tube('y',0,0,3.8,2.1,340.3,348.4,16).add(tube('y',0,0,4.2,2.1,347.4,349,16)),'black'],hubPos.map(([a,b])=>T(h+a,0,NZ+b)));
+export { hubPos, NZ };

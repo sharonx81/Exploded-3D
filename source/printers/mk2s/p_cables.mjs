@@ -1,0 +1,20 @@
+import { T,RX,RZ,mat } from '../../engine/lib.mjs';
+import { P,ctx } from '../../engine/reg.mjs';
+import { cable } from '../../engine/std.mjs';
+import { PI,fy,ZB,ZF,ZA,zips } from '../../shared/i3.mjs';
+import { cy,ZMF,ZMR } from '../../shared/mk2.mjs';
+export const cablesMk2=({HD,BC,PC,EB,SP,YL,ZR,step=16,src=['ein','man'],nylon=true})=>{ ctx({asm:'cable',step,src,basis:'doc'});
+const C=(id,he,en,pts,r,m='braid',o={})=>P(id,he,en,{d:[0,1,0],k:50,...o},[cable(pts,r,m,o.n||10)]);
+const [ex,ey,ez]=HD.cable, [tx,ty,tz]=EB.top, [rx,ry,rz]=EB.rear, [ox,oy,oz]=EB.bot;
+C('c-ext','שרוול ספירלה של כבל הראש','Spiral wrap, extruder cable',[[ex,ey-22,ez],[ex,ey,ez],[ex-4,ey+34,ez-6],[ex-28,ey+66,ez-24],[-86,ey+66,ez-44],[-136,ey+30,tz+12],[tx,ty+44,tz],[tx,ty,tz]],5.4,'black',{k:40,n:12});
+if(nylon) C('c-ext-nylon','חוט ניילון 3 מ"מ, 50 ס"מ','Nylon filament, 3 mm, 50 cm',[[ex+7,ey-20,ez],[ex+7,ey,ez],[ex+4,ey+38,ez-6],[ex-24,ey+74,ez-24],[-88,ey+75,ez-46],[-143,ey+38,tz+12],[tx-7.4,ty+48,tz],[tx-7,ty+8,tz]],1.5,'white',{k:42,n:7,spec:'3 mm x 50 cm'});
+const [bx,by,bz]=BC;
+C('c-bed','שרוול ספירלה של כבל המשטח','Spiral wrap, heatbed cable',[[bx,by,bz],[bx-6,by+2,bz-30],[bx-50,by+24,bz-58],[-116,fy(98),bz-60],[rx+6,ry+4,rz-44],[rx,ry,rz-24],[rx,ry,rz]],4.2,'black',{d:[0,0,-1],k:44,n:10});
+C('c-xm','כבל מנוע X','X motor cable',[[-215,YL+22,ZR-52],[-216,YL+30,ZR-70],[-204,YL+4,ZR-104],[-176,ry+34,rz-26],[rx-5,ry+10,rz-14],[rx-5,ry+10,rz+1]],1.8,'black',{k:30,n:7});
+const lo=(v)=>cy(v), xr=ox;
+[['c-psu','red',0],['c-psu2','black',6]].forEach(([id,m,d],i)=>C(id,'זוג כבלי מתח '+(i+1),'PSU cable pair '+(i+1),[[PC[0],PC[1]+6,ZB-80+i*14],[PC[0]-2,lo(12),ZB-80+i*10],[112,lo(5),ZB-84-d],[60,lo(4.4),ZB-86-d],[-60,lo(4.4),ZB-86-d],[-128,lo(6),ZB-72-d],[xr,lo(22),oz-d-6],[xr,oy+1,oz-d-6]],2,m,{d:[0,-1,0],k:30+i,n:7}));
+[0,1].forEach(i=>C('c-lcd'+i,'כבל שטוח של המסך '+(i+1),'LCD ribbon cable '+(i+1),[[-34+i*14,lo(20),ZMF+38],[-30+i*8,lo(6),ZMF+20],[-22-i*5,lo(4),ZMF-14],[-18-i*4,lo(6),ZF+60],[-9.5-i*1.6,fy(28.5+i*4),ZF+8],[-9.5-i*1.6,fy(28.5+i*4),ZB-8],[-30-i*4,lo(7+i*4),ZB-26],[-124,lo(4+i*4),ZB-36],[xr-6-i*4.4,lo(22),oz+16],[xr-6-i*4.4,oy+1,oz+16]],1.7,'wire',{d:[0,-1,0],k:35+i,n:6}));
+for(const s of [-1,1]) C(s<0?'c-zl':'c-zr','כבל מנוע Z '+(s<0?'שמאלי':'ימני'),'Z motor cable '+(s<0?'left':'right'),s<0?[[-165,fy(12),ZA-25],[-182,fy(10),ZF+3.4],[-192,fy(12),ZF],[-193,fy(16),ZB-8],[-180,lo(10),ZB-24],[xr-2,lo(20),oz+24],[xr-2,oy+1,oz+24]]:[[165,fy(12),ZA-25],[148,fy(9),ZF+3.4],[132,fy(16),ZF+4],[126,fy(40),ZF+4],[124,fy(53),ZF+3],[122,fy(53),ZB-5],[104,lo(10),ZB-14],[66,lo(3),ZB-32],[-112,lo(2.4),ZB-26],[xr+4,lo(18),oz+22],[xr+4,oy+1,oz+22]],1.6,'black',{d:[0,-1,0],k:37+s,n:6});
+C('c-ym','כבל מנוע Y','Y motor cable',[[54,lo(6),ZMR+29],[50,lo(3.6),ZMR+24],[20,lo(3.6),ZMR+20],[-60,lo(3.6),ZMR+20],[-126,lo(5),ZB-96],[xr+1,lo(20),oz-18],[xr+1,oy+1,oz-18]],1.6,'black',{d:[0,-1,0],k:39,n:6});
+if(SP){ const [ix,iy,iz]=HD.in; C('c-filament','חוט הדפסה מהגליל לראש','Filament from the spool to the extruder',[[8,SP.sy+20,SP.sz+86],[8,SP.sy-20,SP.sz+92],[4,iy+110,iz+10],[0,iy+40,iz+2],[ix,iy+1,iz]],.9,'red',{k:60,n:6,basis:'photo'}); }
+zips('c-zip','אזיקון לכבלים','Zip tie, lower cable bundle',6,{d:[0,-1,0],k:32},[-50,0,84].map(x=>mat(T(x,lo(4.4),ZB-88.5),RZ(PI/2)))); };

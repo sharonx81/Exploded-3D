@@ -1,0 +1,15 @@
+{
+ "id": "a2l",
+ "brand": "bambu",
+ "name": "A2L",
+ "sub": "Combo עם AMS lite",
+ "series": "A",
+ "theme": {
+  "c": "#72625a",
+  "e": "#211b18",
+  "a": "#efb18e"
+ },
+ "items": 798,
+ "screws": 309,
+ "bytes": 3063809
+}

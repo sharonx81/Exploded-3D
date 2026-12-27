@@ -1,0 +1,15 @@
+{
+ "id": "mk4s",
+ "brand": "prusa",
+ "name": "MK4S",
+ "sub": "עם MMU3 לחמישה צבעים",
+ "series": "i3",
+ "theme": {
+  "c": "#4a5f63",
+  "e": "#141d1f",
+  "a": "#ffa370"
+ },
+ "items": 881,
+ "screws": 309,
+ "bytes": 2861935
+}

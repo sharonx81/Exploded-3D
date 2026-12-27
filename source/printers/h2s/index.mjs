@@ -1,0 +1,13 @@
+import { sources } from '../../engine/reg.mjs';
+import { T } from '../../engine/lib.mjs';
+import { ams2pro } from '../../shared/ams2pro.mjs';
+import { SRC } from '../../shared/h2util.mjs';
+import { h2sSources, screenUI, singleHead, singleTubes } from '../../shared/h2extra.mjs';
+import frame from '../../shared/h2frame.mjs'; import xy,{ bed } from '../../shared/h2xy.mjs'; import rear from '../../shared/h2rear.mjs'; import shell from '../../shared/h2shell.mjs';
+sources(SRC); sources(h2sSources);
+const o={ name:'H2S', oneChannel:true, clampX:31 };
+frame(o); xy(o); rear(o); shell({...o,tubes:singleTubes}); screenUI(); bed(o); singleHead(o);
+ams2pro({ M:T(0,625.5,-10), steps:[19,20,21] });
+export const meta={ name:'H2S', sub:'נחיר אחד · AMS 2 Pro', series:'H', first:'corner-fl-screw', cut:[.5,.5,.5], view:[.62,.36,1], glow:[0,440,0,300,12], note:'ראש ההדפסה והאקסטרודר לפי מדריכי ההחלפה של H2S. הגוף באותן מידות כמו H2D, ולכן השלדה, הצירים והחלק האחורי נבנו לפי מדריכי סדרת H2. מידות פנימיות נמדדו מתמונות או הוערכו. לא נכללו: מודול הלייזר ומודול החיתוך.' };
+export const steps=['', 'לוח הבסיס והעמודים', 'שלד עליון', 'ציר Z: ברגי הנעה ומנוע', 'מערכת XY: מוטות, מסילה ורצועות', 'ראש ההדפסה', 'דופן שמאלית ולוחות', 'ספק כוח ושקע', 'חימום התא וסינון', 'מאווררי פליטה ותריסים', 'מאוורר עזר וניקוי נחיר', 'משטח חימום', 'מסגרת עליונה', 'לוח AP ותאורה', 'מסך, חוצץ וכבלים', 'טבעת הבסיס', 'פאנלים', 'דלת זכוכית', 'רגליות ומכסה עליון','AMS 2 Pro: מארז', 'AMS 2 Pro: הנעה וייבוש', 'AMS 2 Pro: מזינים'];
+export const layout=[['frame',[0,0,0]],['air',[1,0,0]],['elec',[-1,0,0]],['xy',[0,1,0]],['z',[-.12,-1,0]],['shell',[1,-1,0]],['bed',[0,-1,0]],['head',[1,.75,0]],['ext',[-1,.75,0]],['top',[0,1,0]],['ams',[0,1,0]],['amsin',[-.35,1,0]],['amsfeed',[.8,.5,0]],['feed',[-1,.6,0]]];

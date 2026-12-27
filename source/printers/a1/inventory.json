@@ -1,0 +1,7654 @@
+{
+ "about_he": "מצאי החלקים של Bambu Lab A1. doc = שם החלק מופיע במקור כתוב, photo = נראה בתמונה רשמית, est = הערכה הנדסית. הצורות והמידות בדגם הן הערכה, מלבד מידות הברגים שמסומנות doc.",
+ "summary": {
+  "items": 774,
+  "part_types": 366,
+  "screws": 287,
+  "screw_types": 38,
+  "by_basis": {
+   "doc": 471,
+   "photo": 194,
+   "est": 109
+  },
+  "screws_size_documented": 162
+ },
+ "parts": [
+  {
+   "id": "beam-channel",
+   "name_he": "קורת הבסיס",
+   "name_en": "Printer Frame lower beam",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 1,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-boot",
+   "name_he": "מגף העמוד",
+   "name_en": "Z-axis column base",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 1,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-column",
+   "name_he": "עמוד Z",
+   "name_en": "Z-axis column",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ],
+   "note_he": "פרופיל אלומיניום; מבנה הדופן הפנימי מוערך"
+  },
+  {
+   "id": "lead-screw",
+   "name_he": "בורג הנעה Z",
+   "name_en": "Z lead screw",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך בורגי ההנעה",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/a1-z-axis-leadscrew-kit-replacement-guides"
+    },
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "lead-bearing",
+   "name_he": "מסב בורג ההנעה",
+   "name_en": "Lead screw bearing",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך בורגי ההנעה",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/a1-z-axis-leadscrew-kit-replacement-guides"
+    },
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "lead-flange",
+   "name_he": "תושבת מסב בורג ההנעה",
+   "name_en": "Lead screw bearing holder",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך בורגי ההנעה",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/a1-z-axis-leadscrew-kit-replacement-guides"
+    },
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "lead-fix-screw",
+   "name_he": "בורג קיבוע של בורג ההנעה",
+   "name_en": "Lead screw fixing screw",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M2.5*8",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך בורגי ההנעה",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/a1-z-axis-leadscrew-kit-replacement-guides"
+    },
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ],
+   "note_he": "המדריך מוציא 2 ברגים לכל בורג הנעה עם מפתח 1.5, בלי מידה"
+  },
+  {
+   "id": "z-rod",
+   "name_he": "מוט מוביל Z",
+   "name_en": "Z guide rod",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מבוא ל-A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/intro-a1"
+    }
+   ],
+   "note_he": "המבוא מתאר מוטות מוביל ומסבים לינאריים; המידות מוערכות"
+  },
+  {
+   "id": "z-rod-clamp",
+   "name_he": "תושבת מוט מוביל",
+   "name_en": "Guide rod holder",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מבוא ל-A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/intro-a1"
+    }
+   ]
+  },
+  {
+   "id": "z-lin-bearing",
+   "name_he": "מסב לינארי Z",
+   "name_en": "Z linear bearing",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מבוא ל-A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/intro-a1"
+    }
+   ]
+  },
+  {
+   "id": "lead-nut",
+   "name_he": "אום בורג ההנעה",
+   "name_en": "Lead screw nut",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 2,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מבוא ל-A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/intro-a1"
+    }
+   ]
+  },
+  {
+   "id": "z-slider-right",
+   "name_he": "עגלת Z ימנית",
+   "name_en": "Z slider (right)",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-slider-left",
+   "name_he": "עגלת Z שמאלית",
+   "name_en": "Z slider (left)",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "lead-nut-screw",
+   "name_he": "בורג אום ההנעה",
+   "name_en": "Lead nut screw",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 2,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M2.5*8",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-label-right",
+   "name_he": "תווית אזהרה, עגלה ימנית",
+   "name_en": "Warning label (right)",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-pin-right",
+   "name_he": "פין מיקום של ציר X (ימין)",
+   "name_en": "X-axis locating pin (right)",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-label-left",
+   "name_he": "תווית אזהרה, עגלה שמאלית",
+   "name_en": "Warning label (left)",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-pin-left",
+   "name_he": "פין מיקום של ציר X (שמאל)",
+   "name_en": "X-axis locating pin (left)",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 2,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-mount-screw",
+   "name_he": "בורג חיבור ציר X",
+   "name_en": "X-axis mounting screw",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 10,
+   "quantity": 6,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "bambu_code": "B0063",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ],
+   "note_he": "המדריך נותן קוד בורג בלי מידה"
+  },
+  {
+   "id": "top-beam",
+   "name_he": "קורה עליונה",
+   "name_en": "Top beam",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "top-joint",
+   "name_he": "מחבר פינה עליון",
+   "name_en": "Upper corner joint",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 4,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "top-joint-screw",
+   "name_he": "בורג מחבר הפינה",
+   "name_en": "Upper corner joint screw",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 4,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "top-beam-screw",
+   "name_he": "בורג הקורה העליונה",
+   "name_en": "Top beam screw",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 4,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-top-cover",
+   "name_he": "מכסה עליון של העמוד",
+   "name_en": "Z-axis Top Cover",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 4,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-pulley",
+   "name_he": "גלגל רצועה של בורג ההנעה",
+   "name_en": "Lead screw pulley",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך בורגי ההנעה",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/a1-z-axis-leadscrew-kit-replacement-guides"
+    },
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-pulley-screw",
+   "name_he": "בורג גלגל הרצועה",
+   "name_en": "Lead screw pulley screw",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M4*8",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך בורגי ההנעה",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/a1-z-axis-leadscrew-kit-replacement-guides"
+    },
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-belt",
+   "name_he": "רצועת Z",
+   "name_en": "Z Belt",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-plate",
+   "name_he": "תושבת מנוע Z",
+   "name_en": "Z motor plate",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-front",
+   "name_he": "מנוע Z",
+   "name_en": "Z Motor",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "z-motor-stator",
+   "name_he": "מנוע Z: סטטור",
+   "name_en": "Z Motor stator",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-rotor",
+   "name_he": "מנוע Z: רוטור",
+   "name_en": "Z Motor rotor",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-shaft",
+   "name_he": "מנוע Z: ציר",
+   "name_en": "Z Motor shaft",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-bearing",
+   "name_he": "מנוע Z: מסב",
+   "name_en": "Z Motor bearing",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-rear",
+   "name_he": "מנוע Z: מכסה אחורי",
+   "name_en": "Z Motor rear cap",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-through",
+   "name_he": "מנוע Z: בורג ארוך",
+   "name_en": "Z Motor through screw",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*35",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-pulley",
+   "name_he": "מנוע Z: גלגל שיניים לרצועה",
+   "name_en": "Z Motor pulley",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-screw",
+   "name_he": "בורג מנוע Z",
+   "name_en": "Z motor screw",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "bambu_code": "B0010",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מנוע Z",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-motor-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "z-tensioner",
+   "name_he": "גוף מותחן Z",
+   "name_en": "Z-Axis Tensioner",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-tensioner-screw",
+   "name_he": "בורג מותחן Z",
+   "name_en": "Z-Axis Tensioner screw",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "ST3*10",
+   "bambu_code": "B00243",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-tension-fork",
+   "name_he": "מזלג המותחן",
+   "name_en": "Tensioner fork",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-tension-spring",
+   "name_he": "קפיץ מותחן Z",
+   "name_en": "Tensioner spring",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-idler",
+   "name_he": "גלגלת מותחן Z",
+   "name_en": "Tensioner idler",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-idler-pin",
+   "name_he": "פין גלגלת המותחן",
+   "name_en": "Tensioner idler pin",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-tension-washer",
+   "name_he": "דסקית מניעת סיבוב",
+   "name_en": "Anti-rotation washer",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-tension-screw",
+   "name_he": "בורג מתיחת Z",
+   "name_en": "Z belt tension screw",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 3,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "BT3*10",
+   "bambu_code": "B00214",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "reinforce-top",
+   "name_he": "לוחית חיזוק עליונה",
+   "name_en": "Reinforcing sheet metal (upper)",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "reinforce-bottom",
+   "name_he": "לוחית חיזוק תחתונה",
+   "name_en": "Reinforcing sheet metal (lower)",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "reinforce-screw",
+   "name_he": "בורג לוחית החיזוק",
+   "name_en": "Reinforcing sheet metal screw",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 4,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "ST3*4.5",
+   "bambu_code": "B0023",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ],
+   "note_he": "8 סביב הלוחית; המיקום המדויק לפי התמונות"
+  },
+  {
+   "id": "beam-cover",
+   "name_he": "לוחית תחתונה של ציר Z",
+   "name_en": "Metal base plate (Z-axis cover)",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 4,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "column-screw",
+   "name_he": "בורג עמוד Z",
+   "name_en": "Z-axis column screw",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 4,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*18",
+   "bambu_code": "B00299",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "base-plate-screw",
+   "name_he": "בורג קצר בלוחית התחתונה",
+   "name_en": "Metal base plate short screw",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 4,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "ST3*4.5",
+   "bambu_code": "B00269",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "reinforce-bottom-screw",
+   "name_he": "בורג תחתון בלוחית החיזוק",
+   "name_en": "Reinforcing sheet metal bottom screw",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 4,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "ST3*8",
+   "bambu_code": "B00270",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Z של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/z-axis"
+    }
+   ]
+  },
+  {
+   "id": "z-foot",
+   "name_he": "רגלית גומי תחת העמוד",
+   "name_en": "Column rubber foot",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 9,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מארז הבסיס של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/bottom-base"
+    }
+   ]
+  },
+  {
+   "id": "tongue-foot",
+   "name_he": "רגלית גומי בלוחית החיזוק",
+   "name_en": "Reinforcing plate rubber foot",
+   "assembly": "frame",
+   "assembly_he": "שלד וציר Z",
+   "assembly_step": 9,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מארז הבסיס של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/bottom-base"
+    }
+   ]
+  },
+  {
+   "id": "y-rail",
+   "name_he": "מסילת Y",
+   "name_en": "Y-axis rail",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ],
+   "note_he": "פרופיל אלומיניום חלול; החתך הפנימי מוערך"
+  },
+  {
+   "id": "y-shaft",
+   "name_he": "מוט פלדה במסילת Y",
+   "name_en": "Y rail steel shaft",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "y-rail-screw",
+   "name_he": "בורג ארוך של מסילת Y",
+   "name_en": "Y rail long screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 8,
+   "type": "screw",
+   "screw_size": "M3*23",
+   "bambu_code": "B00235",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ],
+   "note_he": "במדריכים מופיעות שתי מידות סמוכות לאותו מקום"
+  },
+  {
+   "id": "y-rail-end-screw",
+   "name_he": "בורג קצה של מסילת Y",
+   "name_en": "Y rail end screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 5,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "BT3*23",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-holder",
+   "name_he": "תושבת מנוע Y",
+   "name_en": "Y motor holder",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מנוע Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-motor-replacement-guide"
+    },
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-holder-screw",
+   "name_he": "בורג תושבת מנוע Y",
+   "name_en": "Y motor holder screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "bambu_code": "B0063",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מנוע Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-motor-replacement-guide"
+    },
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ],
+   "note_he": "המדריך נותן קוד בורג בלי מידה"
+  },
+  {
+   "id": "y-motor-front",
+   "name_he": "מנוע Y",
+   "name_en": "Y Motor",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מנוע Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-motor-replacement-guide"
+    },
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "y-motor-stator",
+   "name_he": "מנוע Y: סטטור",
+   "name_en": "Y Motor stator",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מנוע Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-motor-replacement-guide"
+    },
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-rotor",
+   "name_he": "מנוע Y: רוטור",
+   "name_en": "Y Motor rotor",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מנוע Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-motor-replacement-guide"
+    },
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-shaft",
+   "name_he": "מנוע Y: ציר",
+   "name_en": "Y Motor shaft",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מנוע Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-motor-replacement-guide"
+    },
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-bearing",
+   "name_he": "מנוע Y: מסב",
+   "name_en": "Y Motor bearing",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מנוע Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-motor-replacement-guide"
+    },
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-rear",
+   "name_he": "מנוע Y: מכסה אחורי",
+   "name_en": "Y Motor rear cap",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מנוע Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-motor-replacement-guide"
+    },
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-through",
+   "name_he": "מנוע Y: בורג ארוך",
+   "name_en": "Y Motor through screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*33",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מנוע Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-motor-replacement-guide"
+    },
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-pulley",
+   "name_he": "מנוע Y: גלגל שיניים לרצועה",
+   "name_en": "Y Motor pulley",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מנוע Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-motor-replacement-guide"
+    },
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-screw",
+   "name_he": "בורג מנוע Y",
+   "name_en": "Y motor screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "bambu_code": "B0011",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מנוע Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-motor-replacement-guide"
+    },
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ],
+   "note_he": "המדריך נותן קוד בורג בלי מידה"
+  },
+  {
+   "id": "y-belt",
+   "name_he": "רצועת Y",
+   "name_en": "Y Belt",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך רצועת Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/a1-y-belt-replacement-guide"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/collections/spare-parts-for-a1-series/products/y-belt-a1-2"
+  },
+  {
+   "id": "y-tensioner",
+   "name_he": "מותחן Y",
+   "name_en": "Y-axis Tensioner",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך רצועת Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/a1-y-belt-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "y-tensioner-screw",
+   "name_he": "בורג מותחן Y",
+   "name_en": "Y tensioner screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "bambu_code": "B0063",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך רצועת Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/a1-y-belt-replacement-guide"
+    }
+   ],
+   "note_he": "המדריך נותן קוד בורג בלי מידה"
+  },
+  {
+   "id": "y-idler",
+   "name_he": "גלגלת מותחן Y",
+   "name_en": "Y tensioner pulley",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך רצועת Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/a1-y-belt-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "y-idler-bearing",
+   "name_he": "מסב גלגלת Y",
+   "name_en": "Y pulley bearing",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך רצועת Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/a1-y-belt-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "y-idler-shaft",
+   "name_he": "ציר גלגלת Y",
+   "name_en": "Y tensioner shaft",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך רצועת Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/a1-y-belt-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "y-tension-spring",
+   "name_he": "קפיץ מתיחה של Y",
+   "name_en": "Y tension spring",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך רצועת Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/a1-y-belt-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "y-spring-hook",
+   "name_he": "וו של קפיץ המתיחה",
+   "name_en": "Y tension spring hook",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך רצועת Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/a1-y-belt-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "y-spring-hook-screw",
+   "name_he": "בורג וו הקפיץ",
+   "name_en": "Spring hook screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "bambu_code": "B0063",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך רצועת Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/a1-y-belt-replacement-guide"
+    }
+   ],
+   "note_he": "המדריך נותן קוד בורג בלי מידה"
+  },
+  {
+   "id": "y-tension-screw",
+   "name_he": "בורג נעילת מתיחת Y",
+   "name_en": "Y Tensioning Screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "bambu_code": "B0039",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך רצועת Y",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/a1-y-belt-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "y-slider",
+   "name_he": "עגלת ציר Y",
+   "name_en": "Y-axis slider",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "y-track-bearing",
+   "name_he": "מסב מסילת Y",
+   "name_en": "Y-axis Track Bearing",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ],
+   "store": "https://www.3djake.com/bambu-lab/y-axis-track-bearing"
+  },
+  {
+   "id": "y-bearing-nut",
+   "name_he": "אום מסב Y",
+   "name_en": "Track bearing nut",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "y-bearing-screw",
+   "name_he": "בורג מסב Y",
+   "name_en": "Y track bearing screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M4*16",
+   "bambu_code": "B00250",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "y-bearing-adjust",
+   "name_he": "בורג כוונון המסבים",
+   "name_en": "Bearing adjusting screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "bambu_code": "B00267",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "y-slider-foam",
+   "name_he": "רפידת ספוג בעגלת Y",
+   "name_en": "Slider foam pad",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "y-belt-plate",
+   "name_he": "לוחית קיבוע רצועת Y",
+   "name_en": "Y belt fixing plate",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "y-belt-plate-screw",
+   "name_he": "בורג לוחית הרצועה",
+   "name_en": "Y belt plate screw",
+   "assembly": "y",
+   "assembly_he": "ציר Y",
+   "assembly_step": 6,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "ST3*4.5",
+   "bambu_code": "B0023",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר Y של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/y-axis"
+    }
+   ]
+  },
+  {
+   "id": "base-housing",
+   "name_he": "מארז הבסיס",
+   "name_en": "Base Housing",
+   "assembly": "base",
+   "assembly_he": "מארז הבסיס",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מארז הבסיס של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/bottom-base"
+    }
+   ]
+  },
+  {
+   "id": "base-housing-screw",
+   "name_he": "בורג חיבור המארז לשלד",
+   "name_en": "Base housing to frame screw",
+   "assembly": "base",
+   "assembly_he": "מארז הבסיס",
+   "assembly_step": 7,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "ST3*23",
+   "bambu_code": "B00235",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מארז הבסיס של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/bottom-base"
+    }
+   ]
+  },
+  {
+   "id": "y-cover",
+   "name_he": "מכסה ציר Y",
+   "name_en": "Y-axis cover",
+   "assembly": "base",
+   "assembly_he": "מארז הבסיס",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מארז הבסיס של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/bottom-base"
+    }
+   ]
+  },
+  {
+   "id": "y-cover-screw",
+   "name_he": "בורג מכסה ציר Y",
+   "name_en": "Y-axis cover screw",
+   "assembly": "base",
+   "assembly_he": "מארז הבסיס",
+   "assembly_step": 9,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "BT3*8",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מארז הבסיס של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/bottom-base"
+    }
+   ]
+  },
+  {
+   "id": "bed-cable-grommet",
+   "name_he": "טבעת גומי לכבל המיטה",
+   "name_en": "Heatbed cable grommet",
+   "assembly": "base",
+   "assembly_he": "מארז הבסיס",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מארז הבסיס של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/bottom-base"
+    }
+   ]
+  },
+  {
+   "id": "bottom-cover-rear",
+   "name_he": "מכסה תחתון אחורי",
+   "name_en": "Bottom cover (rear)",
+   "assembly": "base",
+   "assembly_he": "מארז הבסיס",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מארז הבסיס של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/bottom-base"
+    }
+   ]
+  },
+  {
+   "id": "bottom-cover-front",
+   "name_he": "מכסה תחתון קדמי",
+   "name_en": "Bottom cover (front)",
+   "assembly": "base",
+   "assembly_he": "מארז הבסיס",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מארז הבסיס של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/bottom-base"
+    }
+   ]
+  },
+  {
+   "id": "bottom-cover-screw",
+   "name_he": "בורג המכסה התחתון",
+   "name_en": "Bottom cover screw",
+   "assembly": "base",
+   "assembly_he": "מארז הבסיס",
+   "assembly_step": 9,
+   "quantity": 6,
+   "type": "screw",
+   "screw_size": "BT3*8",
+   "bambu_code": "B0022",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מארז הבסיס של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/bottom-base"
+    }
+   ]
+  },
+  {
+   "id": "bottom-cover-front-screw",
+   "name_he": "בורג המכסה התחתון הקדמי",
+   "name_en": "Bottom cover screw (front)",
+   "assembly": "base",
+   "assembly_he": "מארז הבסיס",
+   "assembly_step": 9,
+   "quantity": 10,
+   "type": "screw",
+   "screw_size": "BT3*8",
+   "bambu_code": "B0022",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מארז הבסיס של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/bottom-base"
+    }
+   ]
+  },
+  {
+   "id": "base-foot",
+   "name_he": "רגלית גומי בבסיס",
+   "name_en": "Base rubber foot",
+   "assembly": "base",
+   "assembly_he": "מארז הבסיס",
+   "assembly_step": 9,
+   "quantity": 4,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מארז הבסיס של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/bottom-base"
+    }
+   ]
+  },
+  {
+   "id": "cable-buckle",
+   "name_he": "תפס הכבלים",
+   "name_en": "Cable bracket",
+   "assembly": "base",
+   "assembly_he": "מארז הבסיס",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מארז הבסיס של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/bottom-base"
+    }
+   ]
+  },
+  {
+   "id": "cable-buckle-screw",
+   "name_he": "בורג תפס הכבלים",
+   "name_en": "Cable bracket screw",
+   "assembly": "base",
+   "assembly_he": "מארז הבסיס",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "BT3*27",
+   "bambu_code": "B00240",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מארז הבסיס של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/bottom-base"
+    }
+   ]
+  },
+  {
+   "id": "psu",
+   "name_he": "ספק הכוח",
+   "name_en": "Power supply",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ספק הכוח",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/power-supply-replacement-guide"
+    }
+   ],
+   "note_he": "בתמונת המדריך נראה דגם MORNSUN LM150"
+  },
+  {
+   "id": "psu-board",
+   "name_he": "ספק הכוח: מעגל",
+   "name_en": "Power supply board",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ספק הכוח",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/power-supply-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "psu-terminal",
+   "name_he": "ספק הכוח: מהדקים",
+   "name_en": "Power supply terminal block",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ספק הכוח",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/power-supply-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "psu-cover",
+   "name_he": "ספק הכוח: מכסה מחורר",
+   "name_en": "Power supply cover",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ספק הכוח",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/power-supply-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "psu-cover-screw",
+   "name_he": "בורג מכסה ספק הכוח",
+   "name_en": "Power supply cover screw",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ספק הכוח",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/power-supply-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "psu-ear",
+   "name_he": "אוזן קיבוע של הספק",
+   "name_en": "Power supply mounting ear",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ספק הכוח",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/power-supply-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "psu-screw",
+   "name_he": "בורג ספק הכוח",
+   "name_en": "Power supply screw",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "BT3*5",
+   "bambu_code": "B0020",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ספק הכוח",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/power-supply-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "ac-board",
+   "name_he": "לוח מתח רשת",
+   "name_en": "AC board",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח המתח",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/ac-board-replacement"
+    }
+   ]
+  },
+  {
+   "id": "ac-relay",
+   "name_he": "ממסר בלוח המתח",
+   "name_en": "AC board relay",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח המתח",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/ac-board-replacement"
+    }
+   ]
+  },
+  {
+   "id": "ac-choke",
+   "name_he": "סליל סינון בלוח המתח",
+   "name_en": "AC board common-mode choke",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח המתח",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/ac-board-replacement"
+    }
+   ]
+  },
+  {
+   "id": "ac-capacitor",
+   "name_he": "קבל בלוח המתח",
+   "name_en": "AC board capacitor",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח המתח",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/ac-board-replacement"
+    }
+   ]
+  },
+  {
+   "id": "ac-board-screw",
+   "name_he": "בורג לוח המתח",
+   "name_en": "AC board screw",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "BT3*8",
+   "bambu_code": "B0022",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח המתח",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/ac-board-replacement"
+    }
+   ]
+  },
+  {
+   "id": "power-inlet",
+   "name_he": "שקע חשמל",
+   "name_en": "AC power socket",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח המתח",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/ac-board-replacement"
+    }
+   ]
+  },
+  {
+   "id": "power-switch",
+   "name_he": "מתג הפעלה",
+   "name_en": "Power Switch",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח המתח",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/ac-board-replacement"
+    }
+   ]
+  },
+  {
+   "id": "mainboard",
+   "name_he": "לוח האם",
+   "name_en": "Mainboard",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח האם",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/mainboard-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "mainboard-screw",
+   "name_he": "בורג לוח האם",
+   "name_en": "Mainboard screw",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 6,
+   "type": "screw",
+   "screw_size": "BT3*8",
+   "bambu_code": "B0018",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח האם",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/mainboard-replacement-guide"
+    }
+   ],
+   "note_he": "המדריך נותן קוד בורג בלי מידה"
+  },
+  {
+   "id": "mainboard-heatsink",
+   "name_he": "לוחית פיזור חום",
+   "name_en": "Heatsink plate",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח האם",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/mainboard-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "heatsink-screw",
+   "name_he": "בורג לוחית פיזור החום",
+   "name_en": "Heatsink plate screw",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "bambu_code": "B0063",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח האם",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/mainboard-replacement-guide"
+    }
+   ],
+   "note_he": "המדריך נותן קוד בורג בלי מידה"
+  },
+  {
+   "id": "heatsink-small-screw",
+   "name_he": "בורג קטן בלוחית פיזור החום",
+   "name_en": "Heatsink plate small screw",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M2*2.5",
+   "bambu_code": "B00222",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח האם",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/mainboard-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "thermal-pad",
+   "name_he": "רפידה תרמית",
+   "name_en": "Thermal pad",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 3,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח האם",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/mainboard-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "ams-board",
+   "name_he": "לוח חיבורי ה-AMS",
+   "name_en": "AMS connection board",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח האם",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/mainboard-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "ams-board-screw",
+   "name_he": "בורג לוח ה-AMS",
+   "name_en": "AMS board screw",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "BT3*8",
+   "bambu_code": "B0018",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח האם",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/mainboard-replacement-guide"
+    }
+   ],
+   "note_he": "המדריך נותן קוד בורג בלי מידה"
+  },
+  {
+   "id": "ams-socket",
+   "name_he": "שקע AMS",
+   "name_en": "AMS socket",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח האם",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/mainboard-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "wifi-antenna",
+   "name_he": "אנטנת Wi-Fi",
+   "name_en": "WiFi antenna",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 7,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך לוח האם",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/mainboard-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "screen-bezel",
+   "name_he": "מסגרת המסך",
+   "name_en": "Touch screen shell",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מסך המגע",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/touchscreen-replacement-guide"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/collections/spare-parts-for-a1-series/products/touch-screen-a1-1"
+  },
+  {
+   "id": "screen-glass",
+   "name_he": "זכוכית מסך המגע",
+   "name_en": "Touch screen glass",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מסך המגע",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/touchscreen-replacement-guide"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/collections/spare-parts-for-a1-series/products/touch-screen-a1-1"
+  },
+  {
+   "id": "screen-panel",
+   "name_he": "פנל LCD",
+   "name_en": "LCD panel",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מסך המגע",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/touchscreen-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "screen-board",
+   "name_he": "לוח המסך",
+   "name_en": "Touch screen board",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מסך המגע",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/touchscreen-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "screen-board-screw",
+   "name_he": "בורג לוח המסך",
+   "name_en": "Touch screen board screw",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 8,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M2*4",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מסך המגע",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/touchscreen-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "screen-arm",
+   "name_he": "זרוע המסך",
+   "name_en": "Touch screen arm",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מסך המגע",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/touchscreen-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "screen-hinge-spring",
+   "name_he": "קפיץ ציר המסך",
+   "name_en": "Screen hinge spring",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מסך המגע",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/touchscreen-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "screen-hinge-plate",
+   "name_he": "לוחית ציר המסך",
+   "name_en": "Screen hinge plate",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 8,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מסך המגע",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/touchscreen-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "screen-hinge-screw",
+   "name_he": "בורג ציר המסך",
+   "name_en": "Screen hinge screw",
+   "assembly": "elec",
+   "assembly_he": "ספק כוח ואלקטרוניקה",
+   "assembly_step": 8,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "bambu_code": "B0026",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך מסך המגע",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/touchscreen-replacement-guide"
+    }
+   ]
+  },
+  {
+   "id": "bed-sleeve",
+   "name_he": "שרוול סיליקון",
+   "name_en": "Heatbed silicone sleeve",
+   "assembly": "bed",
+   "assembly_he": "משטח החימום",
+   "assembly_step": 14,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המיטה המחוממת",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/heatbed"
+    }
+   ]
+  },
+  {
+   "id": "bed-frame",
+   "name_he": "מסגרת המיטה",
+   "name_en": "Heatbed frame",
+   "assembly": "bed",
+   "assembly_he": "משטח החימום",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המיטה המחוממת",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/heatbed"
+    }
+   ]
+  },
+  {
+   "id": "heatbed-screw",
+   "name_he": "בורג המיטה",
+   "name_en": "Heatbed screw",
+   "assembly": "bed",
+   "assembly_he": "משטח החימום",
+   "assembly_step": 14,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המיטה המחוממת",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/heatbed"
+    }
+   ],
+   "note_he": "כל בורג עובר דרך שרוול סיליקון"
+  },
+  {
+   "id": "bed-tray",
+   "name_he": "מגש פלסטיק מתחת למיטה",
+   "name_en": "Heatbed plastic tray",
+   "assembly": "bed",
+   "assembly_he": "משטח החימום",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המיטה המחוממת",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/heatbed"
+    }
+   ]
+  },
+  {
+   "id": "bed-insulation",
+   "name_he": "בידוד תחתון של המיטה",
+   "name_en": "Heatbed insulation",
+   "assembly": "bed",
+   "assembly_he": "משטח החימום",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המיטה המחוממת",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/heatbed"
+    }
+   ]
+  },
+  {
+   "id": "bed-heater",
+   "name_he": "שכבת החימום",
+   "name_en": "Heatbed heater layer",
+   "assembly": "bed",
+   "assembly_he": "משטח החימום",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המיטה המחוממת",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/heatbed"
+    }
+   ]
+  },
+  {
+   "id": "bed-thermistor",
+   "name_he": "חיישן טמפרטורה של המיטה",
+   "name_en": "Heatbed thermistor",
+   "assembly": "bed",
+   "assembly_he": "משטח החימום",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המיטה המחוממת",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/heatbed"
+    }
+   ]
+  },
+  {
+   "id": "heatbed",
+   "name_he": "לוח המיטה המחוממת",
+   "name_en": "Heatbed",
+   "assembly": "bed",
+   "assembly_he": "משטח החימום",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המיטה המחוממת",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/heatbed"
+    }
+   ]
+  },
+  {
+   "id": "bed-magnet",
+   "name_he": "מגנט במיטה",
+   "name_en": "Heatbed magnet",
+   "assembly": "bed",
+   "assembly_he": "משטח החימום",
+   "assembly_step": 14,
+   "quantity": 26,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המיטה המחוממת",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/heatbed"
+    }
+   ]
+  },
+  {
+   "id": "build-plate",
+   "name_he": "משטח הדפסה PEI",
+   "name_en": "Textured PEI build plate",
+   "assembly": "bed",
+   "assembly_he": "משטח החימום",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    },
+    {
+     "title_he": "מבוא ל-A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/intro-a1"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/bambu-dual-sided-textured-pei-plate"
+  },
+  {
+   "id": "bed-locator",
+   "name_he": "לשונית יישור של הלוח",
+   "name_en": "Build plate locating tab",
+   "assembly": "bed",
+   "assembly_he": "משטח החימום",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המיטה המחוממת",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/heatbed"
+    }
+   ]
+  },
+  {
+   "id": "nozzle-wiper-base",
+   "name_he": "בסיס מנגב הנחיר",
+   "name_en": "Heatbed nozzle wiper base",
+   "assembly": "bed",
+   "assembly_he": "משטח החימום",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המיטה המחוממת",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/heatbed"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/collections/spare-parts-for-a1-series/products/heatbed-nozzle-wiper-a1"
+  },
+  {
+   "id": "nozzle-wiper-comb",
+   "name_he": "מסרק מנגב הנחיר",
+   "name_en": "Heatbed nozzle wiper comb",
+   "assembly": "bed",
+   "assembly_he": "משטח החימום",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המיטה המחוממת",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/heatbed"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/collections/spare-parts-for-a1-series/products/heatbed-nozzle-wiper-a1"
+  },
+  {
+   "id": "x-beam",
+   "name_he": "קורת ציר X",
+   "name_en": "X-axis beam",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ],
+   "note_he": "פרופיל אלומיניום פתוח מלמעלה, הרצועה עוברת בתוכו"
+  },
+  {
+   "id": "x-rail",
+   "name_he": "מסילה לינארית X",
+   "name_en": "X-axis Linear Rail",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-rail-screw",
+   "name_he": "בורג מסילה לינארית X",
+   "name_en": "X-axis Linear Rail screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 10,
+   "quantity": 15,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-carriage",
+   "name_he": "עגלת מסילה X",
+   "name_en": "X rail slider block",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-carriage-cap",
+   "name_he": "עגלת מסילה X: מכסה קצה",
+   "name_en": "X rail slider block end cap",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-carriage-balls",
+   "name_he": "עגלת מסילה X: טור כדוריות",
+   "name_en": "X rail slider block ball row",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-idler",
+   "name_he": "גלגלת X",
+   "name_en": "X pulley",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-idler-bearing",
+   "name_he": "מסב גלגלת X",
+   "name_en": "Pulley bearing",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-idler-washer",
+   "name_he": "דסקית גלגלת X",
+   "name_en": "Pulley washer",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-idler-shaft",
+   "name_he": "ציר גלגלת X",
+   "name_en": "X Pulley shaft screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "MG3*19",
+   "bambu_code": "B00213",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-belt",
+   "name_he": "רצועת X",
+   "name_en": "X Belt",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/collections/spare-parts-for-a1-series/products/x-belt-a1"
+  },
+  {
+   "id": "x-end-cover",
+   "name_he": "מכסה קצה ציר X",
+   "name_en": "X-axis cover",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-end-cover-screw",
+   "name_he": "בורג מכסה הקצה",
+   "name_en": "X-axis Cover screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "bambu_code": "B00268",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-weight",
+   "name_he": "משקולת איזון",
+   "name_en": "Weight block",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 10,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-weight-screw",
+   "name_he": "בורג המשקולת",
+   "name_en": "Weight block screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 10,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-holder",
+   "name_he": "תושבת מנוע X",
+   "name_en": "X motor holder",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-holder-screw",
+   "name_he": "בורג תושבת מנוע X",
+   "name_en": "X motor holder screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "BT3*8",
+   "bambu_code": "B0022",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-front",
+   "name_he": "מנוע X",
+   "name_en": "X Motor",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ],
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "x-motor-stator",
+   "name_he": "מנוע X: סטטור",
+   "name_en": "X Motor stator",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-rotor",
+   "name_he": "מנוע X: רוטור",
+   "name_en": "X Motor rotor",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-shaft",
+   "name_he": "מנוע X: ציר",
+   "name_en": "X Motor shaft",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-bearing",
+   "name_he": "מנוע X: מסב",
+   "name_en": "X Motor bearing",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-rear",
+   "name_he": "מנוע X: מכסה אחורי",
+   "name_en": "X Motor rear cap",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-through",
+   "name_he": "מנוע X: בורג ארוך",
+   "name_en": "X Motor through screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*35",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-pulley",
+   "name_he": "מנוע X: גלגל שיניים לרצועה",
+   "name_en": "X Motor pulley",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-screw",
+   "name_he": "בורג מנוע X",
+   "name_en": "X motor screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*6",
+   "bambu_code": "B0011",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ],
+   "note_he": "המדריך נותן קוד בורג בלי מידה"
+  },
+  {
+   "id": "x-motor-cover",
+   "name_he": "מכסה מנוע X",
+   "name_en": "X Motor Cover",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-emblem",
+   "name_he": "סמל עגול על מכסה המנוע",
+   "name_en": "Motor cover emblem",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-cover-lid",
+   "name_he": "מכסה קדמי של מנוע X",
+   "name_en": "Motor cover front lid",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-cover-rear",
+   "name_he": "מכסה אחורי של מנוע X",
+   "name_en": "X motor rear cover",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-cover-name",
+   "name_he": "שם הדגם על מכסה המנוע",
+   "name_en": "Model name on the motor cover",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-cover-screw",
+   "name_he": "בורג קדמי במכסה מנוע X",
+   "name_en": "X motor cover front screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "bambu_code": "B00268",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-rear-screw",
+   "name_he": "בורג המכסה האחורי",
+   "name_en": "X motor rear cover screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "bambu_code": "B0035",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "x-wire-clamp",
+   "name_he": "תפס כבלים במכסה המנוע",
+   "name_en": "Wire clamp",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "ptfe-connector",
+   "name_he": "מוביל צינור PTFE",
+   "name_en": "PTFE Tube Connector",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "camera-shell",
+   "name_he": "מצלמה: מעטפת",
+   "name_en": "Live View Camera",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/collections/spare-parts-for-a1-series/products/live-view-camera-a1-mini"
+  },
+  {
+   "id": "camera-lens",
+   "name_he": "עדשת המצלמה",
+   "name_en": "Camera lens",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "camera-board",
+   "name_he": "לוח המצלמה",
+   "name_en": "Camera board",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "purge-wiper",
+   "name_he": "מנגב הניקוי",
+   "name_en": "Purge Wiper",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/purge-wiper-a1-series"
+  },
+  {
+   "id": "purge-chute",
+   "name_he": "מגלש הפסולת",
+   "name_en": "Purge chute",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/purge-wiper-a1-series"
+  },
+  {
+   "id": "purge-flap",
+   "name_he": "להב מנגב הניקוי",
+   "name_en": "Purge wiper flap",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/purge-wiper-a1-series"
+  },
+  {
+   "id": "purge-lever",
+   "name_he": "ידית לחיצה של החותך",
+   "name_en": "Cutter lever post",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/purge-wiper-a1-series"
+  },
+  {
+   "id": "purge-wiper-screw",
+   "name_he": "בורג מנגב הניקוי",
+   "name_en": "Purge Wiper screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*12",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/purge-wiper-a1-series"
+  },
+  {
+   "id": "purge-small-screw",
+   "name_he": "בורג קטן במנגב הניקוי",
+   "name_en": "Purge wiper small screw",
+   "assembly": "x",
+   "assembly_he": "ציר X",
+   "assembly_step": 11,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "BT2*5",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/purge-wiper-a1-series"
+  },
+  {
+   "id": "toolhead-block",
+   "name_he": "גוף ראש ההדפסה",
+   "name_en": "Toolhead Block",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://www.3djake.com/bambu-lab/toolhead-block"
+  },
+  {
+   "id": "toolhead-block-screw",
+   "name_he": "בורג גוף הראש",
+   "name_en": "Toolhead Block screw",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "bambu_code": "B0061",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "heater-insert",
+   "name_he": "תבריג פליז",
+   "name_en": "Brass threaded insert",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 3,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "belt-clamp-left",
+   "name_he": "תפס רצועה שמאלי",
+   "name_en": "Belt Tensioning End Cap (left)",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "belt-clamp-right",
+   "name_he": "תפס רצועה ימני",
+   "name_en": "Belt Tensioning End Cap (right)",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "belt-tensioner",
+   "name_he": "מותחן רצועת X",
+   "name_en": "X-axis belt tensioner",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    },
+    {
+     "title_he": "מדריך ציר X של A1",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/x-axis"
+    }
+   ]
+  },
+  {
+   "id": "belt-clamp-screw",
+   "name_he": "בורג תפס הרצועה",
+   "name_en": "Belt Tensioning End Cap screw",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*8",
+   "bambu_code": "B00274",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "note_he": "המדריך נותן קוד בלי מידה"
+  },
+  {
+   "id": "x-anti-rotation",
+   "name_he": "לוחית מניעת סיבוב",
+   "name_en": "Anti-rotation Disk",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "x-tension-screw",
+   "name_he": "בורג מתיחת רצועת X",
+   "name_en": "Anti-rotation Disk screw",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*14",
+   "bambu_code": "B00209",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "heater-base",
+   "name_he": "בסיס מכלול החימום",
+   "name_en": "Hotend Heating Assembly base",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/hotend-heating-assembly-a1-series"
+  },
+  {
+   "id": "heater-plate",
+   "name_he": "גוף חימום קרמי",
+   "name_en": "Ceramic heater",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    },
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/hotend-heating-assembly-a1-series",
+   "note_he": "חלק ממכלול החימום"
+  },
+  {
+   "id": "heater-clip",
+   "name_he": "תפס קפיצי של ההוטאנד",
+   "name_en": "Hotend latch",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/hotend-heating-assembly-a1-series"
+  },
+  {
+   "id": "heater-hinge",
+   "name_he": "ציר התפס",
+   "name_en": "Hotend latch hinge",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "heater-wires",
+   "name_he": "חוטי חימום ומחבר",
+   "name_en": "Heater wires and connector",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "heater-screw",
+   "name_he": "בורג מכלול החימום",
+   "name_en": "Hotend Heating Assembly screw",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "M3*10",
+   "bambu_code": "B00208",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "hotend-heatsink",
+   "name_he": "גוף קירור של ההוטאנד",
+   "name_en": "Hotend heat sink",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/hotend-with-0-4-mm-nozzle-a1-series"
+  },
+  {
+   "id": "hotend-tube",
+   "name_he": "צינור מעבר חום",
+   "name_en": "Heat break tube",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/hotend-with-0-4-mm-nozzle-a1-series"
+  },
+  {
+   "id": "hotend-block",
+   "name_he": "גוף ההוטאנד",
+   "name_en": "Hotend body",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/hotend-with-0-4-mm-nozzle-a1-series"
+  },
+  {
+   "id": "nozzle",
+   "name_he": "נחיר 0.4 מ״מ",
+   "name_en": "0.4 mm nozzle",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/hotend-with-0-4-mm-nozzle-a1-series",
+   "note_he": "בפועל משולב בהוטאנד ונמכר איתו"
+  },
+  {
+   "id": "silicone-sock",
+   "name_he": "גרב סיליקון",
+   "name_en": "Hotend Silicone Sock",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/hotend-silicone-sock-a1-series"
+  },
+  {
+   "id": "hotend-fan-housing",
+   "name_he": "תושבת מאוורר ההוטאנד",
+   "name_en": "Hotend fan duct",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/hotend-cooling-fan-a1-series"
+  },
+  {
+   "id": "hotend-fan",
+   "name_he": "מאוורר ההוטאנד",
+   "name_en": "Cooling Fan for Hotend",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/hotend-cooling-fan-a1-series"
+  },
+  {
+   "id": "hotend-fan-screw",
+   "name_he": "בורג מאוורר ההוטאנד",
+   "name_en": "Cooling Fan for Hotend screw",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "BT2*4",
+   "bambu_code": "B00238",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "part-fan-duct",
+   "name_he": "תעלת מאוורר קירור החלק",
+   "name_en": "Part Cooling Fan duct",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    },
+    {
+     "title_he": "מבוא ל-A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/intro-a1"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/part-cooling-fan-a1-series",
+   "note_he": "מאוורר צנטריפוגלי 5015 עם שתי יציאות"
+  },
+  {
+   "id": "part-fan-impeller",
+   "name_he": "מאיץ מאוורר החלק",
+   "name_en": "Part Cooling Fan impeller",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/part-cooling-fan-a1-series"
+  },
+  {
+   "id": "part-fan-motor",
+   "name_he": "מנוע מאוורר החלק",
+   "name_en": "Part Cooling Fan motor",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/part-cooling-fan-a1-series"
+  },
+  {
+   "id": "part-fan-screw-side",
+   "name_he": "בורג צד של מאוורר החלק",
+   "name_en": "Part Cooling Fan side screw",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "BT2*5",
+   "bambu_code": "B00220",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "note_he": "בטבלה \"3 או 2\", בשלבים 2"
+  },
+  {
+   "id": "part-fan-screw-rear",
+   "name_he": "בורג אחורי של מאוורר החלק",
+   "name_en": "Part Cooling Fan rear screw",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "BT2*5",
+   "bambu_code": "B00219",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "part-fan-wire",
+   "name_he": "כבל מאוורר החלק",
+   "name_en": "Part Cooling Fan cable",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 12,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "th-board",
+   "name_he": "לוח ראש ההדפסה",
+   "name_en": "TH Board",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/collections/spare-parts-for-a1-series/products/toolhead-board-a1-series"
+  },
+  {
+   "id": "th-board-screw",
+   "name_he": "בורג לוח הראש",
+   "name_en": "TH Board screw",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 14,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "BT2*5",
+   "bambu_code": "B00219",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "note_he": "בטבלה 2, בשלבים ובתמונה 3"
+  },
+  {
+   "id": "coil-screw",
+   "name_he": "בורג חוטי הסליל",
+   "name_en": "Coil screw",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 14,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "M2*2.5",
+   "bambu_code": "B00222",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "th-rear-cover",
+   "name_he": "מכסה אחורי של הראש",
+   "name_en": "Toolhead Rear Cover",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/print-head-rear-cover-a1-series"
+  },
+  {
+   "id": "th-side-cover-left",
+   "name_he": "מכסה כבלים שמאלי",
+   "name_en": "Cable cover (left)",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "th-side-cover-right",
+   "name_he": "מכסה כבלים ימני",
+   "name_en": "Cable cover (right)",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "th-front-cover",
+   "name_he": "מכסה קדמי של הראש",
+   "name_en": "Toolhead Front Cover",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/print-head-front-cover-a1-series"
+  },
+  {
+   "id": "th-front-window",
+   "name_he": "חלון שקוף במכסה הקדמי",
+   "name_en": "Front cover window",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/print-head-front-cover-a1-series"
+  },
+  {
+   "id": "usb-socket",
+   "name_he": "תושבת מחבר ה-USB",
+   "name_en": "USB cable head connector",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 14,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/collections/spare-parts-for-a1-series/products/bambu-usb-c-cable-a1"
+  },
+  {
+   "id": "usb-socket-screw",
+   "name_he": "בורג כבל ה-USB",
+   "name_en": "USB Cable screw",
+   "assembly": "head",
+   "assembly_he": "ראש ההדפסה",
+   "assembly_step": 14,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "BT2*8",
+   "bambu_code": "B00255",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ],
+   "note_he": "המדריך נותן קוד בלי מידה"
+  },
+  {
+   "id": "extruder-rear",
+   "name_he": "גוף אחורי של האקסטרודר",
+   "name_en": "Extruder Rear Cover",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/extruder-unit-a1-series"
+  },
+  {
+   "id": "extruder-insert",
+   "name_he": "תבריג פליז באקסטרודר",
+   "name_en": "Extruder brass insert",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 4,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "extruder-front",
+   "name_he": "מכסה קדמי של האקסטרודר",
+   "name_en": "Extruder Front Cover",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/extruder-unit-a1-series"
+  },
+  {
+   "id": "extruder-front-screw",
+   "name_he": "בורג המכסה הקדמי",
+   "name_en": "Extruder Front Cover screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "BT2.3*7",
+   "bambu_code": "B00246",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "extruder-label",
+   "name_he": "מדבקת הוראות",
+   "name_en": "Hotend removal label",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-front",
+   "name_he": "מנוע האקסטרודר",
+   "name_en": "Extruder Motor",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://www.3djake.com/bambu-lab/extruder-motor",
+   "note_he": "החלקים הפנימיים של המנוע הם הערכה"
+  },
+  {
+   "id": "e-motor-stator",
+   "name_he": "מנוע האקסטרודר: סטטור",
+   "name_en": "Extruder Motor stator",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-rotor",
+   "name_he": "מנוע האקסטרודר: רוטור",
+   "name_en": "Extruder Motor rotor",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-shaft",
+   "name_he": "מנוע האקסטרודר: ציר",
+   "name_en": "Extruder Motor shaft",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-bearing",
+   "name_he": "מנוע האקסטרודר: מסב",
+   "name_en": "Extruder Motor bearing",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-rear",
+   "name_he": "מנוע האקסטרודר: מכסה אחורי",
+   "name_en": "Extruder Motor rear cap",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-through",
+   "name_he": "מנוע האקסטרודר: בורג ארוך",
+   "name_en": "Extruder Motor through screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M2.5*29",
+   "basis": "est",
+   "quantity_basis": "est",
+   "size_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "e-motor-screw",
+   "name_he": "בורג מנוע האקסטרודר",
+   "name_en": "Extruder Motor screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M2.5*5",
+   "bambu_code": "B00202",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "e-pinion",
+   "name_he": "גלגל שיניים של המנוע",
+   "name_en": "Motor pinion",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "e-drive-gear",
+   "name_he": "גלגל שיניים גדול",
+   "name_en": "Extruder drive gear",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/hardened-steel-extruder-gear-assembly-a1-series"
+  },
+  {
+   "id": "e-drive-shaft",
+   "name_he": "ציר גלגל ההנעה",
+   "name_en": "Drive gear shaft",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/hardened-steel-extruder-gear-assembly-a1-series"
+  },
+  {
+   "id": "e-bearing",
+   "name_he": "מסב האקסטרודר",
+   "name_en": "Extruder bearing",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/hardened-steel-extruder-gear-assembly-a1-series"
+  },
+  {
+   "id": "e-idler-arm",
+   "name_he": "זרוע גלגל הלחיצה",
+   "name_en": "Extruder Idler Lever",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/hardened-steel-extruder-gear-assembly-a1-series"
+  },
+  {
+   "id": "e-idler-gear",
+   "name_he": "גלגל לחיצה",
+   "name_en": "Extruder driven (idler) gear",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/hardened-steel-extruder-gear-assembly-a1-series"
+  },
+  {
+   "id": "e-idler-pin",
+   "name_he": "פין גלגל הלחיצה",
+   "name_en": "Idler pin",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "e-idler-pivot",
+   "name_he": "ציר זרוע הלחיצה",
+   "name_en": "Idler arm pivot pin",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "e-spring",
+   "name_he": "קפיץ האקסטרודר",
+   "name_en": "Extrusion spring",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "spec": "0.9*11",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/screws-kit-a1-series-and-ams-lite",
+   "note_he": "המידה מדף ערכת הברגים"
+  },
+  {
+   "id": "e-spring-cap",
+   "name_he": "כובע מתכת לקפיץ",
+   "name_en": "Metal spring cap",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "e-tension-screw",
+   "name_he": "בורג לחץ האקסטרודר",
+   "name_en": "Extruder Driven Wheel screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "M3*11",
+   "bambu_code": "B00276",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "e-knob",
+   "name_he": "גלגל סיבוב",
+   "name_en": "Rotating wheel",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "press-block",
+   "name_he": "בלוק לחיצת פילמנט",
+   "name_en": "Filament Press Block",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "press-block-screw",
+   "name_he": "בורג בלוק הלחיצה",
+   "name_en": "Filament Tension Block screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "BT2*8",
+   "bambu_code": "B00248",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "cutter-pivot",
+   "name_he": "פין ציר הידית",
+   "name_en": "Lever pivot pin",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "cutter-spring",
+   "name_he": "קפיץ ידית החיתוך",
+   "name_en": "Filament Cutter Lever spring",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/filament-cutter-lever-a1-series"
+  },
+  {
+   "id": "cutter-lever",
+   "name_he": "ידית חיתוך הפילמנט",
+   "name_en": "Filament Cutter Lever",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/filament-cutter-lever-a1-series"
+  },
+  {
+   "id": "cutter-washer",
+   "name_he": "דסקית הידית",
+   "name_en": "Lever washer",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/filament-cutter-lever-a1-series"
+  },
+  {
+   "id": "cutter-eclip",
+   "name_he": "טבעת E",
+   "name_en": "E-type retaining clip",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/filament-cutter-lever-a1-series"
+  },
+  {
+   "id": "cutter-blade",
+   "name_he": "סכין חיתוך",
+   "name_en": "Replacement filament cutter",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/replacement-filament-cutter-3-pcs"
+  },
+  {
+   "id": "cutter-lever-screw",
+   "name_he": "בורג ידית החיתוך",
+   "name_en": "Filament Cutter Lever screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "screw",
+   "screw_size": "BT2.6*14",
+   "bambu_code": "B00205",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "extruder-mount-upper",
+   "name_he": "בורג עליון של האקסטרודר",
+   "name_en": "Extruder upper screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "BT3*12",
+   "bambu_code": "B00206",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "extruder-mount-lower",
+   "name_he": "בורג תחתון של האקסטרודר",
+   "name_en": "Extruder lower screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "BT2.3*7",
+   "bambu_code": "B00246",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    }
+   ]
+  },
+  {
+   "id": "head-eddy-coil",
+   "name_he": "סליל זרמי ערבולת",
+   "name_en": "Eddy current coil",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    },
+    {
+     "title_he": "מבוא ל-A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/intro-a1"
+    }
+   ]
+  },
+  {
+   "id": "feeding-bracket",
+   "name_he": "תושבת הזנה",
+   "name_en": "Feeding Bracket (filament sensor base)",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://www.3djake.com/bambu-lab/filament-sensor-base"
+  },
+  {
+   "id": "feeding-bracket-screw",
+   "name_he": "בורג תושבת ההזנה",
+   "name_en": "Feeding Bracket screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "BT2.6*5",
+   "bambu_code": "B00204",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "filament-sensor",
+   "name_he": "חיישן פילמנט",
+   "name_en": "Filament Sensor (Hall board)",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/filament-sensor-a1-series"
+  },
+  {
+   "id": "filament-sensor-screw",
+   "name_he": "בורג חיישן הפילמנט",
+   "name_en": "Filament Sensor screw",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "BT2*5",
+   "bambu_code": "B0017",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "sensor-ribbon",
+   "name_he": "כבל שטוח של החיישן",
+   "name_en": "Filament sensor FPC cable",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך ראש ההדפסה (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/toolhead"
+    },
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/filament-sensor-a1-series"
+  },
+  {
+   "id": "hub-spring",
+   "name_he": "קפיץ מפצל הפילמנט",
+   "name_en": "Filament Hub spring",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "hub-magnet",
+   "name_he": "מגנט במפצל",
+   "name_en": "Buffer magnet",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מבוא ל-A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/intro-a1"
+    },
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ]
+  },
+  {
+   "id": "hub-cap",
+   "name_he": "טבעת מפצל הפילמנט",
+   "name_en": "Filament Hub Cap",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/ams-lite-filament-hub"
+  },
+  {
+   "id": "filament-hub",
+   "name_he": "מפצל פילמנט 4 ל-1",
+   "name_en": "Filament Hub",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/ams-lite-filament-hub"
+  },
+  {
+   "id": "hub-coupler",
+   "name_he": "מחבר צינור במפצל",
+   "name_en": "Hub tube coupler",
+   "assembly": "ext",
+   "assembly_he": "אקסטרודר",
+   "assembly_step": 13,
+   "quantity": 4,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך האקסטרודר (סדרת A1)",
+     "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/a1-extruder"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/products/ams-lite-filament-hub"
+  },
+  {
+   "id": "ams-body-left",
+   "name_he": "חצי שמאלי של הגוף",
+   "name_en": "AMS lite main body, left housing",
+   "assembly": "ams",
+   "assembly_he": "AMS lite: גוף ומעמד",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך גוף ה-AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-body"
+    }
+   ]
+  },
+  {
+   "id": "ams-body-right",
+   "name_he": "חצי ימני של הגוף",
+   "name_en": "AMS lite main body, right housing",
+   "assembly": "ams",
+   "assembly_he": "AMS lite: גוף ומעמד",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך גוף ה-AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-body"
+    }
+   ]
+  },
+  {
+   "id": "ams-body-screw",
+   "name_he": "בורג גוף ה-AMS",
+   "name_en": "AMS lite body screw",
+   "assembly": "ams",
+   "assembly_he": "AMS lite: גוף ומעמד",
+   "assembly_step": 15,
+   "quantity": 6,
+   "type": "screw",
+   "screw_size": "BT3*23",
+   "bambu_code": "B00236",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך גוף ה-AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-body"
+    }
+   ]
+  },
+  {
+   "id": "ams-shaft",
+   "name_he": "ציר גלילים",
+   "name_en": "Spool shaft",
+   "assembly": "ams",
+   "assembly_he": "AMS lite: גוף ומעמד",
+   "assembly_step": 15,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך גוף ה-AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-body"
+    }
+   ],
+   "note_he": "צינור אלומיניום"
+  },
+  {
+   "id": "ams-plug-green",
+   "name_he": "פקק ציר ירוק",
+   "name_en": "Shaft end plug (green)",
+   "assembly": "ams",
+   "assembly_he": "AMS lite: גוף ומעמד",
+   "assembly_step": 15,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך גוף ה-AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-body"
+    }
+   ]
+  },
+  {
+   "id": "ams-plug-yellow",
+   "name_he": "פקק ציר צהוב",
+   "name_en": "Shaft end plug (yellow)",
+   "assembly": "ams",
+   "assembly_he": "AMS lite: גוף ומעמד",
+   "assembly_step": 15,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך גוף ה-AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-body"
+    }
+   ]
+  },
+  {
+   "id": "ams-shaft-screw",
+   "name_he": "בורג ציר הגלילים",
+   "name_en": "Spool shaft screw",
+   "assembly": "ams",
+   "assembly_he": "AMS lite: גוף ומעמד",
+   "assembly_step": 15,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "BT3*29",
+   "bambu_code": "B00201",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך גוף ה-AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-body"
+    }
+   ]
+  },
+  {
+   "id": "ams-mainboard",
+   "name_he": "לוח ה-AMS lite",
+   "name_en": "AMS lite Mainboard",
+   "assembly": "ams",
+   "assembly_he": "AMS lite: גוף ומעמד",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך גוף ה-AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-body"
+    }
+   ]
+  },
+  {
+   "id": "ams-mainboard-screw",
+   "name_he": "בורג לוח ה-AMS",
+   "name_en": "AMS lite Mainboard screw",
+   "assembly": "ams",
+   "assembly_he": "AMS lite: גוף ומעמד",
+   "assembly_step": 15,
+   "quantity": 3,
+   "type": "screw",
+   "screw_size": "BT2*5",
+   "bambu_code": "B0017",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך גוף ה-AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-body"
+    }
+   ]
+  },
+  {
+   "id": "ams-rfid-left",
+   "name_he": "אנטנת RFID שמאלית",
+   "name_en": "RFID coil (left)",
+   "assembly": "ams",
+   "assembly_he": "AMS lite: גוף ומעמד",
+   "assembly_step": 15,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך גוף ה-AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-body"
+    }
+   ]
+  },
+  {
+   "id": "ams-rfid-right",
+   "name_he": "אנטנת RFID ימנית",
+   "name_en": "RFID coil (right)",
+   "assembly": "ams",
+   "assembly_he": "AMS lite: גוף ומעמד",
+   "assembly_step": 15,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך גוף ה-AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-body"
+    }
+   ]
+  },
+  {
+   "id": "ams-stand",
+   "name_he": "מעמד AMS lite",
+   "name_en": "AMS lite Stand",
+   "assembly": "ams",
+   "assembly_he": "AMS lite: גוף ומעמד",
+   "assembly_step": 15,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "ams-stand-screw",
+   "name_he": "בורג המעמד",
+   "name_en": "AMS lite Stand screw",
+   "assembly": "ams",
+   "assembly_he": "AMS lite: גוף ומעמד",
+   "assembly_step": 15,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "BT3*6",
+   "bambu_code": "B0021",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "ams-rod",
+   "name_he": "תושבת המזינים",
+   "name_en": "AMS Filament Holder Rod",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "ams-rod-screw",
+   "name_he": "בורג תושבת המזינים",
+   "name_en": "AMS Filament Holder Rod screw",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "BT3*6",
+   "bambu_code": "B0021",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "feeder-housing-left",
+   "name_he": "מארז מזין שמאלי (1 ו-2)",
+   "name_en": "AMS Left Feeder Unit housing",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    }
+   ]
+  },
+  {
+   "id": "feeder-housing-right",
+   "name_he": "מארז מזין ימני (3 ו-4)",
+   "name_en": "AMS Right Feeder Unit housing",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    }
+   ]
+  },
+  {
+   "id": "feeder-cap-left",
+   "name_he": "מכסה מזין שמאלי",
+   "name_en": "Feeder cap (left)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    }
+   ]
+  },
+  {
+   "id": "feeder-cap-right",
+   "name_he": "מכסה מזין ימני",
+   "name_en": "Feeder cap (right)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    }
+   ]
+  },
+  {
+   "id": "feeder-rod-screw-left",
+   "name_he": "בורג מזין שמאלי",
+   "name_en": "AMS Left Feeder Unit screw",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "BT2*5",
+   "bambu_code": "B0017",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "feeder-rod-screw-right",
+   "name_he": "בורג מזין ימני",
+   "name_en": "AMS Right Feeder Unit screw",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "screw",
+   "screw_size": "BT2*5",
+   "bambu_code": "B0017",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "feeder-motor-left",
+   "name_he": "מנוע המזין (מזין שמאלי)",
+   "name_en": "Feeder motor (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    }
+   ]
+  },
+  {
+   "id": "feeder-motor-right",
+   "name_he": "מנוע המזין (מזין ימני)",
+   "name_en": "Feeder motor (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    }
+   ]
+  },
+  {
+   "id": "feeder-worm-left",
+   "name_he": "חלזון המנוע (מזין שמאלי)",
+   "name_en": "Feeder motor worm (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    }
+   ]
+  },
+  {
+   "id": "feeder-worm-right",
+   "name_he": "חלזון המנוע (מזין ימני)",
+   "name_en": "Feeder motor worm (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    }
+   ]
+  },
+  {
+   "id": "feeder-motor-screw-left",
+   "name_he": "בורג מנוע המזין (מזין שמאלי)",
+   "name_en": "Feeder motor screw (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "bambu_code": "B0010",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    }
+   ]
+  },
+  {
+   "id": "feeder-motor-screw-right",
+   "name_he": "בורג מנוע המזין (מזין ימני)",
+   "name_en": "Feeder motor screw (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 4,
+   "type": "screw",
+   "screw_size": "M3*5",
+   "bambu_code": "B0010",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    }
+   ]
+  },
+  {
+   "id": "funnel-shell-left",
+   "name_he": "מעטפת שקופה של יחידת המשפך (מזין שמאלי)",
+   "name_en": "Filament funnel unit shell (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-shell-right",
+   "name_he": "מעטפת שקופה של יחידת המשפך (מזין ימני)",
+   "name_en": "Filament funnel unit shell (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-screw-left",
+   "name_he": "בורג יחידת המשפך (מזין שמאלי)",
+   "name_en": "Filament funnel unit screw (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 6,
+   "type": "screw",
+   "screw_size": "BT2*13",
+   "bambu_code": "B00200",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-screw-right",
+   "name_he": "בורג יחידת המשפך (מזין ימני)",
+   "name_en": "Filament funnel unit screw (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 6,
+   "type": "screw",
+   "screw_size": "BT2*13",
+   "bambu_code": "B00200",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "size_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-left",
+   "name_he": "משפך (מזין שמאלי)",
+   "name_en": "Filament funnel (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-right",
+   "name_he": "משפך (מזין ימני)",
+   "name_en": "Filament funnel (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-coupler-left",
+   "name_he": "מחבר צינור במשפך (מזין שמאלי)",
+   "name_en": "Feeder tube coupler (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-coupler-right",
+   "name_he": "מחבר צינור במשפך (מזין ימני)",
+   "name_en": "Feeder tube coupler (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-button-left",
+   "name_he": "לחצן שחרור (מזין שמאלי)",
+   "name_en": "Release button (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-button-right",
+   "name_he": "לחצן שחרור (מזין ימני)",
+   "name_en": "Release button (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-worm-wheel-left",
+   "name_he": "גלגל חלזון (מזין שמאלי)",
+   "name_en": "Worm gear wheel (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-worm-wheel-right",
+   "name_he": "גלגל חלזון (מזין ימני)",
+   "name_en": "Worm gear wheel (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "swing-gear-outer-left",
+   "name_he": "גלגל תנופה חיצוני (מזין שמאלי)",
+   "name_en": "Outer swing gear (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "swing-gear-outer-right",
+   "name_he": "גלגל תנופה חיצוני (מזין ימני)",
+   "name_en": "Outer swing gear (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "swing-gear-inner-left",
+   "name_he": "גלגל תנופה פנימי (מזין שמאלי)",
+   "name_en": "Inner swing gear (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "swing-gear-inner-right",
+   "name_he": "גלגל תנופה פנימי (מזין ימני)",
+   "name_en": "Inner swing gear (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "swing-arm-left",
+   "name_he": "מסגרת גלגלי התנופה (מזין שמאלי)",
+   "name_en": "Swing gear frame (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "swing-arm-right",
+   "name_he": "מסגרת גלגלי התנופה (מזין ימני)",
+   "name_en": "Swing gear frame (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "swing-pin-left",
+   "name_he": "פין גלגלי התנופה (מזין שמאלי)",
+   "name_en": "Swing gear pin (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 6,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "swing-pin-right",
+   "name_he": "פין גלגלי התנופה (מזין ימני)",
+   "name_en": "Swing gear pin (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 6,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-idler-left",
+   "name_he": "גלגלת נגדית (מזין שמאלי)",
+   "name_en": "Funnel idler bearing (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-idler-right",
+   "name_he": "גלגלת נגדית (מזין ימני)",
+   "name_en": "Funnel idler bearing (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-spring-left",
+   "name_he": "קפיץ יחידת המשפך (מזין שמאלי)",
+   "name_en": "Funnel unit spring (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-spring-right",
+   "name_he": "קפיץ יחידת המשפך (מזין ימני)",
+   "name_en": "Funnel unit spring (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-sensor-left",
+   "name_he": "לוח חיישן המשפך (מזין שמאלי)",
+   "name_en": "Funnel sensor board (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "funnel-sensor-right",
+   "name_he": "לוח חיישן המשפך (מזין ימני)",
+   "name_en": "Funnel sensor board (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "feeder-light-guide-left",
+   "name_he": "מוליך אור (מזין שמאלי)",
+   "name_en": "Light guide (left feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "feeder-light-guide-right",
+   "name_he": "מוליך אור (מזין ימני)",
+   "name_en": "Light guide (right feeder)",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המזין של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-feeder"
+    },
+    {
+     "title_he": "מדריך יחידת המשפך",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-filament-funnel"
+    }
+   ]
+  },
+  {
+   "id": "feeder-cable-left",
+   "name_he": "כבל המזין השמאלי (שחור-אדום)",
+   "name_en": "Left feeder cable, black and red",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "feeder-cable-right",
+   "name_he": "כבל המזין הימני (כחול-לבן)",
+   "name_en": "Right feeder cable, blue and white",
+   "assembly": "feeder",
+   "assembly_he": "AMS lite: מזינים",
+   "assembly_step": 16,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "spool-bottom",
+   "name_he": "מכסה תחתון של התופסן",
+   "name_en": "Spool holder bottom cover",
+   "assembly": "spool",
+   "assembly_he": "AMS lite: תופסני גלילים",
+   "assembly_step": 17,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך תופסן הגליל",
+     "url": "https://wiki.bambulab.com/en/ams-lite/squeaky-spool-claw"
+    },
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "spool-inner",
+   "name_he": "גליל פנימי",
+   "name_en": "Spool holder inner spool",
+   "assembly": "spool",
+   "assembly_he": "AMS lite: תופסני גלילים",
+   "assembly_step": 17,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך תופסן הגליל",
+     "url": "https://wiki.bambulab.com/en/ams-lite/squeaky-spool-claw"
+    },
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "spool-seat-green",
+   "name_he": "תושבת קפיץ ירוקה",
+   "name_en": "Spring seat (green)",
+   "assembly": "spool",
+   "assembly_he": "AMS lite: תופסני גלילים",
+   "assembly_step": 17,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך תופסן הגליל",
+     "url": "https://wiki.bambulab.com/en/ams-lite/squeaky-spool-claw"
+    },
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "spool-seat-yellow",
+   "name_he": "תושבת קפיץ צהובה",
+   "name_en": "Spring seat (yellow)",
+   "assembly": "spool",
+   "assembly_he": "AMS lite: תופסני גלילים",
+   "assembly_step": 17,
+   "quantity": 2,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך תופסן הגליל",
+     "url": "https://wiki.bambulab.com/en/ams-lite/squeaky-spool-claw"
+    },
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "spool-spring",
+   "name_he": "קפיץ פיתול",
+   "name_en": "Spool holder torsion spring",
+   "assembly": "spool",
+   "assembly_he": "AMS lite: תופסני גלילים",
+   "assembly_step": 17,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך תופסן הגליל",
+     "url": "https://wiki.bambulab.com/en/ams-lite/squeaky-spool-claw"
+    },
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "spool-clip",
+   "name_he": "תפס פלסטיק",
+   "name_en": "Spool holder plastic clip",
+   "assembly": "spool",
+   "assembly_he": "AMS lite: תופסני גלילים",
+   "assembly_step": 17,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך תופסן הגליל",
+     "url": "https://wiki.bambulab.com/en/ams-lite/squeaky-spool-claw"
+    },
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "spool-shell",
+   "name_he": "מעטפת התופסן",
+   "name_en": "Spool holder outer shell",
+   "assembly": "spool",
+   "assembly_he": "AMS lite: תופסני גלילים",
+   "assembly_step": 17,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך תופסן הגליל",
+     "url": "https://wiki.bambulab.com/en/ams-lite/squeaky-spool-claw"
+    },
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "spool-top",
+   "name_he": "מכסה עליון של התופסן",
+   "name_en": "Spool holder top cover",
+   "assembly": "spool",
+   "assembly_he": "AMS lite: תופסני גלילים",
+   "assembly_step": 17,
+   "quantity": 4,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך תופסן הגליל",
+     "url": "https://wiki.bambulab.com/en/ams-lite/squeaky-spool-claw"
+    },
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "claw-lever",
+   "name_he": "טופר",
+   "name_en": "Spool claw",
+   "assembly": "spool",
+   "assembly_he": "AMS lite: תופסני גלילים",
+   "assembly_step": 17,
+   "quantity": 12,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך תופסן הגליל",
+     "url": "https://wiki.bambulab.com/en/ams-lite/squeaky-spool-claw"
+    },
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "claw-frame",
+   "name_he": "מסגרת הטופר",
+   "name_en": "Claw frame",
+   "assembly": "spool",
+   "assembly_he": "AMS lite: תופסני גלילים",
+   "assembly_step": 17,
+   "quantity": 12,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך תופסן הגליל",
+     "url": "https://wiki.bambulab.com/en/ams-lite/squeaky-spool-claw"
+    },
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "claw-slider",
+   "name_he": "מחליק הטופר",
+   "name_en": "Claw slider",
+   "assembly": "spool",
+   "assembly_he": "AMS lite: תופסני גלילים",
+   "assembly_step": 17,
+   "quantity": 12,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך תופסן הגליל",
+     "url": "https://wiki.bambulab.com/en/ams-lite/squeaky-spool-claw"
+    },
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "claw-pin",
+   "name_he": "פין הטופר",
+   "name_en": "Claw pin",
+   "assembly": "spool",
+   "assembly_he": "AMS lite: תופסני גלילים",
+   "assembly_step": 17,
+   "quantity": 24,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך תופסן הגליל",
+     "url": "https://wiki.bambulab.com/en/ams-lite/squeaky-spool-claw"
+    },
+    {
+     "title_he": "מדריך הפירוק של AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-com"
+    }
+   ]
+  },
+  {
+   "id": "usb-c-cable",
+   "name_he": "כבל USB-C לראש ההדפסה",
+   "name_en": "Bambu USB-C Cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ],
+   "store": "https://us.store.bambulab.com/collections/spare-parts-for-a1-series/products/bambu-usb-c-cable-a1"
+  },
+  {
+   "id": "usb-plug",
+   "name_he": "פקק גומי לכבל",
+   "name_en": "USB cable rubber plug",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ]
+  },
+  {
+   "id": "ferrite",
+   "name_he": "ליבת פריט",
+   "name_en": "Ferrite core half",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 2,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ]
+  },
+  {
+   "id": "cable-braid",
+   "name_he": "שרוול ניילון קלוע",
+   "name_en": "Nylon mesh sleeve",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ]
+  },
+  {
+   "id": "cable-braid-end",
+   "name_he": "תופסן שרוול הכבלים",
+   "name_en": "Cable sleeve clamp",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ]
+  },
+  {
+   "id": "camera-cable",
+   "name_he": "כבל המצלמה",
+   "name_en": "Camera cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ]
+  },
+  {
+   "id": "x-motor-cable",
+   "name_he": "כבל מנוע X",
+   "name_en": "X motor cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ]
+  },
+  {
+   "id": "y-motor-cable",
+   "name_he": "כבל מנוע Y",
+   "name_en": "Y motor cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ]
+  },
+  {
+   "id": "z-motor-cable",
+   "name_he": "כבל מנוע Z",
+   "name_en": "Z motor cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ]
+  },
+  {
+   "id": "dc-wire-red",
+   "name_he": "כבל מתח חיובי",
+   "name_en": "24V positive wire",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ]
+  },
+  {
+   "id": "dc-wire-black",
+   "name_he": "כבל מתח שלילי",
+   "name_en": "24V negative wire",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ]
+  },
+  {
+   "id": "ac-wire",
+   "name_he": "כבל רשת פנימי",
+   "name_en": "AC supply wire",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ]
+  },
+  {
+   "id": "ac-psu-wire",
+   "name_he": "כבל מלוח המתח לספק",
+   "name_en": "AC board to supply wire",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ]
+  },
+  {
+   "id": "ams-board-cable",
+   "name_he": "כבל לוח ה-AMS",
+   "name_en": "AMS board cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "est",
+   "quantity_basis": "est",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ]
+  },
+  {
+   "id": "bed-cable",
+   "name_he": "כבל המיטה",
+   "name_en": "Heatbed Cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך המיטה המחוממת",
+     "url": "https://wiki.bambulab.com/en/a1/maintenance/heatbed"
+    }
+   ]
+  },
+  {
+   "id": "power-cord",
+   "name_he": "כבל חשמל",
+   "name_en": "Bambu Power Cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מילון הרכיבים של A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/glossary"
+    }
+   ]
+  },
+  {
+   "id": "ptfe-1",
+   "name_he": "צינור PTFE לערוץ 1 (580 מ״מ)",
+   "name_en": "PTFE tube, channel 1, 580 mm",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מבוא ל-A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/intro-a1"
+    }
+   ],
+   "note_he": "קוטר חוץ 4 מ״מ, קוטר פנים 2.5 מ״מ. חלוקת האורכים בין הערוצים היא הערכה"
+  },
+  {
+   "id": "ptfe-2",
+   "name_he": "צינור PTFE לערוץ 2 (580 מ״מ)",
+   "name_en": "PTFE tube, channel 2, 580 mm",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מבוא ל-A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/intro-a1"
+    }
+   ],
+   "note_he": "קוטר חוץ 4 מ״מ, קוטר פנים 2.5 מ״מ. חלוקת האורכים בין הערוצים היא הערכה"
+  },
+  {
+   "id": "ptfe-3",
+   "name_he": "צינור PTFE לערוץ 3 (700 מ״מ)",
+   "name_en": "PTFE tube, channel 3, 700 mm",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מבוא ל-A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/intro-a1"
+    }
+   ],
+   "note_he": "קוטר חוץ 4 מ״מ, קוטר פנים 2.5 מ״מ. חלוקת האורכים בין הערוצים היא הערכה"
+  },
+  {
+   "id": "ptfe-4",
+   "name_he": "צינור PTFE לערוץ 4 (700 מ״מ)",
+   "name_en": "PTFE tube, channel 4, 700 mm",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    },
+    {
+     "title_he": "מבוא ל-A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/intro-a1"
+    }
+   ],
+   "note_he": "קוטר חוץ 4 מ״מ, קוטר פנים 2.5 מ״מ. חלוקת האורכים בין הערוצים היא הערכה"
+  },
+  {
+   "id": "ams-cable",
+   "name_he": "כבל 4 פינים של ה-AMS lite",
+   "name_en": "AMS lite 4-pin cable",
+   "assembly": "cable",
+   "assembly_he": "כבלים וצינורות",
+   "assembly_step": 18,
+   "quantity": 1,
+   "type": "part",
+   "basis": "doc",
+   "quantity_basis": "doc",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מדריך גוף ה-AMS lite",
+     "url": "https://wiki.bambulab.com/en/ams/maintenance/ams-lite-body"
+    },
+    {
+     "title_he": "מדריך פתיחת האריזה של A1 Combo",
+     "url": "https://wiki.bambulab.com/en/a1/manual/unboxing-a1-combo"
+    }
+   ]
+  },
+  {
+   "id": "front-label",
+   "name_he": "תווית ירוקה בחזית",
+   "name_en": "Green front label",
+   "assembly": "base",
+   "assembly_he": "מארז הבסיס",
+   "assembly_step": 9,
+   "quantity": 1,
+   "type": "part",
+   "basis": "photo",
+   "quantity_basis": "photo",
+   "geometry_basis": "est",
+   "sources": [
+    {
+     "title_he": "מבוא ל-A1",
+     "url": "https://wiki.bambulab.com/en/a1/manual/intro-a1"
+    }
+   ]
+  }
+ ]
+}

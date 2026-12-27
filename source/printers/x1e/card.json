@@ -1,0 +1,15 @@
+{
+ "id": "x1e",
+ "brand": "bambu",
+ "name": "X1E",
+ "sub": "עם AMS",
+ "series": "X",
+ "theme": {
+  "c": "#596a7a",
+  "e": "#171e26",
+  "a": "#9cc4e6"
+ },
+ "items": 812,
+ "screws": 316,
+ "bytes": 3025060
+}
