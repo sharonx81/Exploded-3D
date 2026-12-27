@@ -40,6 +40,8 @@
   <div id="count" aria-live="off"><b id="n"></b><span id="of"></span></div>
   <button id="home" class="round" type="button" aria-label="איפוס זווית המבט" title="איפוס זווית המבט"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
   <button id="info" class="round" type="button" aria-label="על הדגם והמקורות" title="על הדגם והמקורות"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v6M12 7v.2"/><circle cx="12" cy="12" r="9"/></svg></button>
+  <div id="helps" hidden><button id="guides" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 6.200a4.300 4.300 0 0 1 5.500-1.300l-2.900 2.900.4 2 2 .4 2.500-2.500a4.300 4.300 0 0 1-6 5.300L8.500 20.500a2 2 0 0 1-3-3L13 10a4.300 4.300 0 0 1 1.500-3.800z"/></svg>מדריכים</button><button id="care" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3.500 2"/><circle cx="12" cy="12" r="8.500"/></svg>תחזוקה</button></div>
+  <section id="part" aria-labelledby="ptn" hidden><button id="ptx" class="round" type="button" aria-label="סגירת כרטיס החלק"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><h3 id="ptn"></h3><p id="ptw"></p><div id="ptl"></div></section>
   <div id="load" role="status"><img id="loadimg" alt=""><p id="loadt">טוען את הדגם</p><div class="bar"><i id="bar"></i></div><button id="retry" type="button" hidden>לנסות שוב</button></div>
 </main>
 <section id="panel" aria-label="שליטה">
@@ -62,6 +64,22 @@
   </div>
 </section>
 </div>
+
+<div id="plist" class="sheet tall" hidden><div role="dialog" aria-modal="true" aria-labelledby="plh">
+  <h2 id="plh">מדריכים לפי חלק</h2>
+  <p class="lead">בוחרים חלק מהרשימה, או מקישים עליו במודל.</p>
+  <input id="plq" type="search" placeholder="חיפוש חלק" aria-label="חיפוש חלק" autocomplete="off">
+  <div id="pll"></div>
+  <button class="main shut" type="button">סגירה</button>
+</div></div>
+
+<div id="tasks" class="sheet tall" hidden><div role="dialog" aria-modal="true" aria-labelledby="tsh">
+  <h2 id="tsh">תחזוקה לפי שעות</h2>
+  <div class="perday"><span>כמה שעות מדפיסים ביום?</span><button id="hless" class="round" type="button" aria-label="פחות שעות ביום">−</button><b id="hday" aria-live="polite"></b><button id="hmore" class="round" type="button" aria-label="יותר שעות ביום">+</button></div>
+  <p class="lead">Bambu Lab קובעת את המרווחים בשבועות ובחודשים, לא בשעות. השעות כאן הן חישוב שלנו לפי מספר השעות שמדפיסים ביום.</p>
+  <div id="tsl"></div>
+  <button class="main shut" type="button">סגירה</button>
+</div></div>
 
 <div id="about" class="sheet" hidden><div role="dialog" aria-modal="true" aria-labelledby="abt">
   <h2 id="abt"></h2>

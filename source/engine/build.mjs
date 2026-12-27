@@ -87,8 +87,14 @@ const cn=(f)=>items.filter(f).length; const about={doc:cn(i=>i.p.basis==='doc'),
 for(const p of parts) for(const k of p.src||[]) if(!SRC[k]) throw new Error(p.id+': unknown source '+k);
 const steps=def.steps; for(const p of parts) if(!p.step||!steps[p.step]) throw new Error(p.id+': bad step '+p.step);
 if(!byId[def.meta.first]) throw new Error('meta.first is not a part id');
+// repair guides and maintenance (printers/<id>/care.mjs, optional): every part gets the first guide that names it, or else the first whose assembly holds it
+const care=def.care&&(()=>{ const {wiki,video,guides,tasks}=def.care, used=new Set(), has=(o,k,at)=>{ if(!o[k]) throw new Error(`care: ${at}: no address "${k}"`); used.add(k); return k; };
+  for(const x of [...guides,...tasks]){ if(!x.w.length) throw new Error('care: no page for '+x.t); x.w.forEach(k=>has(wiki,k,x.t)); x.v.forEach(k=>has(video,k,x.t)); for(const id of x.parts||x.show) if(!byId[id]) throw new Error(`care: ${x.t}: no part "${id}"`); }
+  const map={}; for(const p of parts){ let g=guides.findIndex(x=>x.parts.includes(p.id)), own=1; if(g<0){ own=0; g=guides.findIndex(x=>x.also?.test(p.id)); } if(g<0) throw new Error('care: no guide for '+p.id); map[p.id]=[g,own]; }
+  const idle=[...Object.keys(wiki),...Object.keys(video)].filter(k=>!used.has(k)); if(idle.length) console.log('care: not used:',idle.join(' ')); console.log('care: own guide',Object.values(map).filter(m=>m[1]).length,'by assembly',Object.values(map).filter(m=>!m[1]).length);
+  return {wiki,video,guides:guides.map(({t,w,v})=>({t,w,v})),parts:map,tasks}; })();
 fs.mkdirSync(root+'/page/data',{recursive:true}); const dst=`${root}/page/data/${id_}.json`;
-fs.writeFileSync(dst,JSON.stringify({about,first:def.meta.first,cut:def.meta.cut,view:def.meta.view,steps,mats:mats.map(k=>MAT[k]),asm:AO.map(id=>({id,he:ASM[id].he,off:ASM[id].off.toArray().map(v=>+v.toFixed(1)),n:ASM[id].n})),parts:out,bin:bin.toString('base64')}));
+fs.writeFileSync(dst,JSON.stringify({about,first:def.meta.first,cut:def.meta.cut,view:def.meta.view,steps,mats:mats.map(k=>MAT[k]),asm:AO.map(id=>({id,he:ASM[id].he,off:ASM[id].off.toArray().map(v=>+v.toFixed(1)),n:ASM[id].n})),care,parts:out,bin:bin.toString('base64')}));
 // raw meshes for Blender: float positions, uint32 indices, material per vertex
 { fs.mkdirSync(root+'/out',{recursive:true}); const C=[]; let o=0; const add=(t)=>{const b=Buffer.from(t.buffer,t.byteOffset,t.byteLength);C.push(b);const r=[o,t.length];o+=b.length;return r;}; const L=raw.filter(r=>!r.hide).map(r=>({id:r.id,p:add(new Float32Array(r.pos)),i:add(new Uint32Array(r.idx)),m:add(new Uint32Array(r.mi)),at:r.at})); fs.writeFileSync(`${root}/out/${id_}.bin`,Buffer.concat(C)); fs.writeFileSync(`${root}/out/${id_}.json`,JSON.stringify({mats:mats.map(k=>[k,...MAT[k]]),view:def.meta.view,glow:def.meta.glow,parts:L})); }
 const bytes=fs.statSync(dst).size;

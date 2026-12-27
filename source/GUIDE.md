@@ -99,3 +99,11 @@ A part whose main dimensions you took from a published drawing, DXF, CAD file or
 ## Materials for Prusa
 `porange` printed orange, `pblack` / `pgalaxy` printed black, `powder` powder-coated steel, `oak` `oakdark`, `amber` `amberdeep` see-through orange lids (their own parts, like `smoke`), `resin`. Real colours first: a CORE One is mostly black with orange details, an XL's frame is dark, older i3 kits are orange and black.
 No logos: a name on a machine is plain letters (`shared/letters.mjs`) or left out.
+
+# Repair guides and maintenance (version 2.0)
+
+Optional, per printer: `printers/<id>/care.mjs`, exported from its `index.mjs` with `export * as care from './care.mjs'`. The build puts it in the printer's data and the app then shows the two buttons. `printers/a1mini/care.mjs` is the example.
+- `wiki` and `video` hold the addresses. Use only one that a search or a page gave you and that you then opened, and write the channel as YouTube shows it. A page or video about a sibling model says so.
+- `guides`: `parts` are the parts the guide is really about, `also` matches the rest of the assembly. The build stops if a part has no guide, or if a guide names a part or an address that does not exist.
+- Videos: Bambu Lab's own channel first. Without one, up to two makers.
+- `tasks`: `days` or `spools` only when the maker states that interval, with its words in `say`. The app turns days into hours and says that it did.

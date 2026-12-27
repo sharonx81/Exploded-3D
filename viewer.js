@@ -4,6 +4,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { MeshoptDecoder } from './meshopt.js';
 import { makeLaser } from './laser.js';
+import { makeCare } from './care.js';
 
 const $ = (id) => document.getElementById(id);
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -36,7 +37,7 @@ function assemble(d) {
   const ord = [...items].sort((x, y) => (y === first) - (x === first) || x.p.step - y.p.step || x.a - y.a || x.p.rk - y.p.rk || x.pi - y.pi || x.i - y.i);
   ord.forEach((t, k) => { t.t = k || -FLY; }); // the first screw is already in place
   const nr = d.asm.map((a, i) => { const ks = [...new Set(items.filter((t) => t.a === i).map((t) => t.p.rk))].sort((x, y) => x - y); return new Map(ks.map((k, j) => [k, ks.length > 1 ? j / (ks.length - 1) : 0])); });
-  const W = items.length, tex = new Float32Array(W * 3 * 4);
+  const W = items.length, tex = new Float32Array(W * 4 * 4); // the fourth row marks the chosen part
   items.forEach((t, id) => {
     t.id = id; t.s = 1 - nr[t.a].get(t.p.rk); // outer parts leave first
     const o = t.off, L = Math.hypot(...o), out = t.p.sc ? [t.m[3], t.m[4], t.m[5]] : L > 1 ? o.map((v) => v / L) : [0, 1, 0];
@@ -81,10 +82,10 @@ function start(d, info) {
   const rim = new THREE.DirectionalLight('#cfe6ff', .8); rim.position.set(-1, .6, -1.2); scene.add(rim);
 
   // ---------- materials ----------
-  const tx = keep(new THREE.DataTexture(A.tex, A.W, 3, THREE.RGBAFormat, THREE.FloatType)); tx.needsUpdate = true;
+  const tx = keep(new THREE.DataTexture(A.tex, A.W, 4, THREE.RGBAFormat, THREE.FloatType)); tx.needsUpdate = true;
   const NM = d.mats.length, U = {
     uD: { value: tx }, uE: { value: 0 }, uA: { value: 0 }, uT: { value: N + FLY }, uF: { value: FLY }, uVis: { value: new Array(NA).fill(1) },
-    uC: { value: d.mats.map((m) => new THREE.Color(m[0])) }, uR: { value: d.mats.map((m) => new THREE.Vector3(m[1], m[2], m[3] || 1)) }, uP: { value: new THREE.Vector4(1, 0, 0, 0) }, uCut: { value: 0 },
+    uC: { value: d.mats.map((m) => new THREE.Color(m[0])) }, uR: { value: d.mats.map((m) => new THREE.Vector3(m[1], m[2], m[3] || 1)) }, uP: { value: new THREE.Vector4(1, 0, 0, 0) }, uCut: { value: 0 }, uSel: { value: 0 },
   };
   const VH = `attribute float aId; attribute float aM; uniform sampler2D uD; uniform float uE,uA,uT,uF; uniform float uVis[${NA}]; varying vec3 vHome;
     float ez(float x){x=clamp(x,0.,1.);return x*x*(3.-2.*x);}
@@ -95,11 +96,12 @@ function start(d, info) {
   const FC = `if(uCut>.5&&dot(vHome,uP.xyz)>uP.w) discard;\n`;
   const hook = (mat, main) => { keep(mat); mat.onBeforeCompile = (s) => {
     Object.assign(s.uniforms, U);
-    s.vertexShader = VH + (main ? `uniform vec3 uC[${NM}]; uniform vec3 uR[${NM}]; varying vec3 vC; varying vec3 vR;\n` : '') + s.vertexShader.replace('#include <begin_vertex>', `vec3 transformed=mv(position);${main ? 'int mi=int(aM+.5); vC=uC[mi]; vR=uR[mi];' : ''}`);
-    s.fragmentShader = FH + (main ? 'varying vec3 vC; varying vec3 vR;\n' : '') + s.fragmentShader.replace('void main() {', 'void main() {\n' + FC);
+    s.vertexShader = VH + (main ? `uniform vec3 uC[${NM}]; uniform vec3 uR[${NM}]; varying vec3 vC; varying vec3 vR; varying float vS;\n` : '') + s.vertexShader.replace('#include <begin_vertex>', `vec3 transformed=mv(position);${main ? 'int mi=int(aM+.5); vC=uC[mi]; vR=uR[mi]; vS=texelFetch(uD,ivec2(int(aId+.5),3),0).x;' : ''}`);
+    s.fragmentShader = FH + (main ? 'varying vec3 vC; varying vec3 vR; varying float vS; uniform float uSel;\n' : '') + s.fragmentShader.replace('void main() {', 'void main() {\n' + FC);
     if (main) s.fragmentShader = s.fragmentShader.replace('#include <color_fragment>', 'diffuseColor.rgb=vC; diffuseColor.a*=vR.z;').replace('#include <roughnessmap_fragment>', 'float roughnessFactor=vR.x;').replace('#include <metalnessmap_fragment>', 'float metalnessFactor=vR.y;')
       .replace('#include <opaque_fragment>', `#include <opaque_fragment>
-        if(uCut>.5&&!gl_FrontFacing){ float h=smoothstep(.36,.5,abs(fract((gl_FragCoord.x+gl_FragCoord.y)/14.)-.5)); float lu=dot(vC,vec3(.3,.6,.1)); vec3 k=mix(vC,vec3(.95,.62,.34),.2)*(.62+.5*(1.-lu))+vec3(.045,.03,.02); gl_FragColor=vec4(mix(k,k*.66,h),max(vR.z,.55)); }`);
+        if(uCut>.5&&!gl_FrontFacing){ float h=smoothstep(.36,.5,abs(fract((gl_FragCoord.x+gl_FragCoord.y)/14.)-.5)); float lu=dot(vC,vec3(.3,.6,.1)); vec3 k=mix(vC,vec3(.95,.62,.34),.2)*(.62+.5*(1.-lu))+vec3(.045,.03,.02); gl_FragColor=vec4(mix(k,k*.66,h),max(vR.z,.55)); }
+        if(uSel>.5) gl_FragColor=vS>.5?vec4(vec3(1.,.2,.02)*(.3+.6*min(1.,dot(gl_FragColor.rgb,vec3(.3,.6,.1)))),1.):vec4(gl_FragColor.rgb*.55,gl_FragColor.a);`);
   }; mat.customProgramCacheKey = () => `${NA}:${NM}:${main}`; return mat; };
   const solidM = hook(new THREE.MeshStandardMaterial({ side: THREE.DoubleSide }), true);
   const clearM = hook(new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, transparent: true, depthWrite: false }), true);
@@ -213,6 +215,24 @@ function start(d, info) {
   const cs = { c: new THREE.Vector3(), d: 0 };
   function follow(k = 1) { if (touched && S.mode !== 'tour') { wake(true); return; } glide = null; layout(); dv.copy(cam.position).sub(ctl.target).normalize(); fit(dv, f1); const D = Math.max(f1.d, 90); if (!cs.d) { cs.d = D; cs.c.copy(f1.c); } cs.d += (D - cs.d) * k; cs.c.lerp(f1.c, k); ctl.target.copy(cs.c); cam.position.copy(cs.c).addScaledVector(dv, cs.d); wake(true); }
 
+  // ---------- choosing a part: the items are drawn as numbers into a few pixels around the finger, and the nearest one counts ----------
+  const PK = 13, pickT = keep(new THREE.WebGLRenderTarget(PK, PK, { magFilter: THREE.NearestFilter, minFilter: THREE.NearestFilter })), pickB = new Uint8Array(PK * PK * 4);
+  const pickM = keep(new THREE.ShaderMaterial({ uniforms: U, side: THREE.DoubleSide, vertexShader: VH + 'varying float vI; void main(){ vI=aId+1.; gl_Position=projectionMatrix*modelViewMatrix*vec4(mv(position),1.); }', fragmentShader: FH + 'varying float vI; void main(){ ' + FC + ' float n=floor(vI+.5); gl_FragColor=vec4(mod(n,256.)/255.,floor(n/256.)/255.,0.,1.); }' }));
+  function pick(x, y) {
+    const mats = [solid.material, clear.material], h = (PK - 1) / 2; solid.material = clear.material = pickM; floor.visible = false; cam.setViewOffset(vw, vh - vt - vb, x - h, y - vt - h, PK, PK);
+    gl.setRenderTarget(pickT); gl.clear(); gl.render(scene, cam); gl.readRenderTargetPixels(pickT, 0, 0, PK, PK, pickB); gl.setRenderTarget(null); [solid.material, clear.material] = mats; floor.visible = true; jitter(0, 0);
+    let best = -1, bd = 1e9; for (let j = 0; j < PK; j++) for (let i = 0; i < PK; i++) { const o = (j * PK + i) * 4, n = pickB[o] + pickB[o + 1] * 256, q = (i - h) ** 2 + (j - h) ** 2; if (n && q < bd) { bd = q; best = n - 1; } }
+    return best < 0 ? null : A.items[best];
+  }
+  const mark = (ids) => { const on = new Set(ids); A.items.forEach((t) => { A.tex[(3 * A.W + t.id) * 4] = on.has(t.p.id) ? 1 : 0; }); U.uSel.value = on.size ? 1 : 0; tx.needsUpdate = true; wake(); };
+  // brings parts into view: one assembly on its own, taken apart
+  const reveal = (ids) => { const as = new Set(A.items.filter((t) => ids.includes(t.p.id)).map((t) => t.a)); S.play = null; clearTimeout(nudge); if (S.mode !== 'explode') mode('explode'); S.focus = as.size === 1 ? [...as][0] : -1; S.e = 1; touched = true; apply(); goHome(HOME); text(); $('chips').children[S.focus + 1]?.scrollIntoView({ inline: 'center', block: 'nearest' }); };
+  const spare = (px) => { const v = Math.min(px, vh * .6); if (Math.abs(v - vb) < 2) return; vb = v; cam.aspect = vw / (vh - vt - vb); jitter(0, 0); wake(); }; // the card of a part never covers the model
+  const care = d.care ? makeCare(d, { mark, reveal, room: spare }) : null; let tap = null;
+  const down = (e) => { tap = e.isPrimary && care && S.mode !== 'tour' ? { x: e.clientX, y: e.clientY, t: e.timeStamp } : null; };
+  const up = (e) => { if (!tap || !e.isPrimary || Math.hypot(e.clientX - tap.x, e.clientY - tap.y) > 8 || e.timeStamp - tap.t > 450) return; tap = null; const b = canvas.getBoundingClientRect(), it = pick(e.clientX - b.left, e.clientY - b.top); if (it) care.open(it.p); else care.shut(); };
+  canvas.addEventListener('pointerdown', down); canvas.addEventListener('pointerup', up);
+
   // ---------- resting picture: many frames with moved lamps, averaged: soft shadows, shade in the gaps, smooth edges ----------
   const half = !!gl.getContext().getExtension('EXT_color_buffer_float') || !!gl.getContext().getExtension('EXT_color_buffer_half_float');
   const acc = keep(new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, depthBuffer: false, magFilter: THREE.NearestFilter, minFilter: THREE.NearestFilter })); let grab = null;
@@ -221,8 +241,8 @@ function start(d, info) {
   const addM = copyM({ transparent: true, blending: THREE.CustomBlending, blendSrc: THREE.ConstantAlphaFactor, blendDst: THREE.OneMinusConstantAlphaFactor, blendSrcAlpha: THREE.ConstantAlphaFactor, blendDstAlpha: THREE.OneMinusConstantAlphaFactor }), showM = copyM({ blending: THREE.NoBlending });
   const pass = (m, t, target) => { const ac = gl.autoClear; gl.autoClear = false; m.uniforms.t.value = t; fsq.material = m; gl.setRenderTarget(target); gl.render(fss, oc); gl.setRenderTarget(null); gl.autoClear = ac; };
   const hal = (i, b) => { let f = 1, r = 0; while (i > 0) { f /= b; r += f * (i % b); i = Math.floor(i / b); } return r; }, tmp = new THREE.Vector3();
-  let vw = 1, vh = 1, vt = 0;
-  const jitter = (x, y) => cam.setViewOffset(vw, vh - vt, x, -vt + y, vw, vh);
+  let vw = 1, vh = 1, vt = 0, vb = 0; // vt, vb: what the title above and the card of a part below keep free
+  const jitter = (x, y) => cam.setViewOffset(vw, vh - vt - vb, x, -vt + y, vw, vh);
   function sample(i) { // one of the averaged frames
     const a = hal(i, 3) * 2 * Math.PI, r = Math.sqrt(hal(i, 2)) * .13; tmp.copy(sunDir).add(new THREE.Vector3(Math.cos(a) * r, 0, Math.sin(a) * r)).normalize(); aim(sun, tmp);
     const y = hal(i, 5) * .97 + .03, q = hal(i, 7) * 2 * Math.PI, s = Math.sqrt(1 - y * y); aim(dome, tmp.set(Math.cos(q) * s, y, Math.sin(q) * s));
@@ -232,7 +252,7 @@ function start(d, info) {
 
   // ---------- size and loop ----------
   let dpr = Math.min(devicePixelRatio || 1, 2);
-  const size = () => { const w = stage.clientWidth, h = stage.clientHeight; if (!w || !h) return; gl.setPixelRatio(dpr); gl.setSize(w, h, false); const old = cam.aspect; vw = w; vh = h; vt = Math.min(92, h * .17); cam.aspect = w / (h - vt); jitter(0, 0);
+  const size = () => { const w = stage.clientWidth, h = stage.clientHeight; if (!w || !h) return; gl.setPixelRatio(dpr); gl.setSize(w, h, false); const old = cam.aspect; vw = w; vh = h; vt = Math.min(92, h * .17); cam.aspect = w / (h - vt - vb); jitter(0, 0);
     const bw = canvas.width, bh = canvas.height; acc.setSize(bw, bh); grab?.dispose(); grab = new THREE.FramebufferTexture(bw, bh); laser.size(bw, bh, dpr);
     if (S.mode !== 'tour' && Math.abs(old - cam.aspect) > .02) goHome(S.mode === 'section' ? secDir() : HOME, 1); wake(); };
   const ro = new ResizeObserver(size); ro.observe(stage);
@@ -270,8 +290,8 @@ function start(d, info) {
   if (calm || store.get('ebl-seen-' + info.id)) { cam.position.copy(HOME).multiplyScalar(2000); S.mode = 'explode'; document.body.dataset.mode = 'explode'; apply(); layout(); fit(HOME, f1); ctl.target.copy(f1.c); cam.position.copy(f1.c).addScaledVector(HOME, f1.d); wake(true); text(); }
   else { S.mode = document.body.dataset.mode = 'tour'; S.t = .999; S.play = { k: 't', stop: N + FLY }; cam.position.copy(HOME).applyAxisAngle(Y, -2.6).multiplyScalar(100); apply(); follow(); text(); }
   requestAnimationFrame(frame);
-  const dispose = () => { stop = true; clearTimeout(nudge); ro.disconnect(); ctl.dispose(); grab?.dispose(); trash.forEach((x) => x.dispose()); gl.setRenderTarget(null); gl.clear(); gl.renderLists.dispose(); };
-  return { dispose, api: { S, mode, goHome, apply, text, change, wake, A, laser, rd: gl, still: () => still, set: (o) => { Object.assign(S, o); apply(); goHome(o.dir ? new THREE.Vector3(...o.dir).normalize() : S.cut ? secDir() : HOME, 1); text(); } } };
+  const dispose = () => { stop = true; clearTimeout(nudge); ro.disconnect(); ctl.dispose(); care?.dispose(); canvas.removeEventListener('pointerdown', down); canvas.removeEventListener('pointerup', up); grab?.dispose(); trash.forEach((x) => x.dispose()); gl.setRenderTarget(null); gl.clear(); gl.renderLists.dispose(); };
+  return { dispose, api: { S, care, pick, mode, goHome, apply, text, change, wake, A, laser, rd: gl, still: () => still, set: (o) => { Object.assign(S, o); apply(); goHome(o.dir ? new THREE.Vector3(...o.dir).normalize() : S.cut ? secDir() : HOME, 1); text(); } } };
 }
 
 const sheet = $('about'), hideSheet = () => { sheet.hidden = true; };

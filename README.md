@@ -1,6 +1,6 @@
 # Exploded 3D
 
-**Current version / גרסה נוכחית: 1.0**
+**Current version / גרסה נוכחית: 2.0**
 
 **[Open the app / לפתיחת האפליקציה](https://sharonx81.github.io/Exploded-3D/)**
 
@@ -16,6 +16,8 @@
 - **Explode:** pull the printer apart and back together by hand, all of it or one assembly at a time.
 - **Build:** watch it being assembled, item after item and step by step.
 - **Laser cut:** slice it with a glowing laser line from the side, front to back or by height.
+- **Repair guides (A1 mini for now):** tap a part, or find it in the list, for its page in the Bambu Lab wiki and, where one was found, a video on replacing it.
+- **Maintenance (A1 mini for now):** what to clean, oil and grease, from the shortest interval to the longest.
 - Choose which printers to show in the settings. The info button of each printer lists its sources.
 
 **What is documented and what is estimated:** part names, quantities and many screw sizes come from the manufacturers' published guides. The shapes are our own models and most dimensions are estimates. The info button gives the numbers for each printer.
@@ -34,7 +36,7 @@ Then open `http://localhost:8000`. An internet connection is needed, because thr
 
 | Folder | Content |
 |---|---|
-| `index.html`, `app.js`, `viewer.js`, `laser.js`, `style.css` | The app |
+| `index.html`, `app.js`, `viewer.js`, `care.js`, `laser.js`, `style.css` | The app |
 | `data/`, `thumbs/`, `printers.json` | The built printers, their pictures and the list of them |
 | `fonts/`, `meshopt.js`, `preview.jpg`, `icon.png` | Fonts, the model decoder, the link picture and the icon |
 | `source/printers/` | The source of each printer: its parts, screws, steps and sources |
@@ -69,8 +71,8 @@ python3 -m venv ~/w/venv && ~/w/venv/bin/pip install bpy pillow
 Edit the app in `source/page/` and the printers in `source/printers/`, then, from `source/`:
 
 ```
-bash site/build.sh https://sharonx81.github.io/Exploded-3D/ out/site-1.1
-cp -r out/site-1.1/. ..
+bash site/build.sh https://sharonx81.github.io/Exploded-3D/ out/site-2.0
+cp -r out/site-2.0/. ..
 ```
 
 After a commit to `main`, GitHub Pages updates the site by itself.
@@ -100,6 +102,8 @@ This is an independent project. It is not connected to Bambu Lab, Prusa Research
 - **פיצוץ:** מפרקים את המדפסת ומחזירים אותה ביד, את כולה או מכלול אחד בכל פעם.
 - **הרכבה:** רואים אותה נבנית, פריט אחר פריט ושלב אחר שלב.
 - **חתך לייזר:** חותכים אותה בקו לייזר זוהר, מהצד, לעומק או לגובה.
+- **מדריכי תיקון (בינתיים ב־A1 mini):** מקישים על חלק, או מחפשים אותו ברשימה, ומקבלים את הדף שלו בוויקי של Bambu Lab, וסרטון החלפה אם נמצא.
+- **תחזוקה (בינתיים ב־A1 mini):** מה לנקות, לשמן ולגרז, מהמרווח הקצר לארוך.
 - בהגדרות בוחרים אילו מדפסות להציג. כפתור המידע של כל מדפסת מציג את המקורות שלה.
 
 **מה מתועד ומה משוער:** שמות החלקים, הכמויות והמידות של ברגים רבים מגיעים מהמדריכים שהיצרנים פרסמו. הצורות הן דגמים שלנו, ורוב המידות הן הערכה. כפתור המידע נותן את המספרים של כל מדפסת.
@@ -151,6 +155,26 @@ This is an independent project. It is not connected to Bambu Lab, Prusa Research
 
 <a id="changelog"></a>
 ## Changelog · יומן שינויים
+
+### 2.0 · 2026-12-27
+
+[Code of this version · הקוד של הגרסה](https://github.com/sharonx81/Exploded-3D/tree/version-2.0)
+
+**English**
+- Repair guides, on the A1 mini for now. Tap a part in the model, or find it in a searchable list, and get its page in the Bambu Lab wiki. Videos come from Bambu Lab where one was found, otherwise from up to two makers.
+- A part without a guide of its own, such as a single screw, shows the guides of its assembly and says so.
+- Maintenance, on the A1 mini for now: tasks by printing hours, then by rolls of filament, then as needed. Bambu Lab gives weeks and months, so the hours are worked out from the hours printed per day, which can be changed.
+- The chosen part is marked in orange on the model.
+
+<div dir="rtl">
+
+**עברית**
+- מדריכי תיקון, בינתיים ב־A1 mini. מקישים על חלק במודל, או מחפשים אותו ברשימה, ומקבלים את הדף שלו בוויקי של Bambu Lab. הסרטונים הם של Bambu Lab אם נמצאו, ואם לא, של עד שני מייקרים.
+- חלק שאין לו מדריך משלו, כמו בורג בודד, מציג את המדריכים של המכלול שלו ואומר זאת.
+- תחזוקה, בינתיים ב־A1 mini: משימות לפי שעות הדפסה, אחר כך לפי גלילים, ואחר כך לפי הצורך. Bambu Lab נותנת שבועות וחודשים, ולכן השעות מחושבות לפי מספר שעות ההדפסה ביום, שאפשר לשנות.
+- החלק שנבחר מסומן בכתום על המודל.
+
+</div>
 
 ### 1.0 · 2026-12-27
 
