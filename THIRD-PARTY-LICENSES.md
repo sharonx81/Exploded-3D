@@ -63,6 +63,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+## Marks
+
+They only show where a link leads, and this project is not affiliated with their owners.
+
+- **YouTube icon:** a trademark of Google LLC. File: https://commons.wikimedia.org/wiki/File:YouTube_full-color_icon_(2024).svg
+- **Wikipedia globe:** a trademark of the Wikimedia Foundation, CC BY-SA 3.0. File: https://commons.wikimedia.org/wiki/File:Wikipedia-logo-v2.svg
+
 ## Fonts
 
 - **Rubik:** Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik)
