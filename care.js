@@ -7,7 +7,7 @@ let hours = 5; try { hours = Math.min(24, Math.max(1, parseInt(localStorage.getI
 
 const link = (kind, href, title, sub) => el('a', { className: 'lk ' + kind, href, target: '_blank', rel: 'noopener' }, icon(kind), el('span', {}, el('b', { textContent: title }), el('small', { textContent: sub })));
 function links(c, w, v) {
-  const out = w.map((k) => { const [u, t, scope] = c.wiki[k]; return link('page', u, t, 'הוויקי של Bambu Lab' + (scope ? ` · ${scope}` : '')); });
+  const out = w.map((k) => { const [u, t, scope, film] = c.wiki[k]; return link('page', u, t, 'הוויקי של Bambu Lab' + (scope ? ` · ${scope}` : '') + (film ? ' · כולל סרטון בדף' : '')); });
   for (const k of v) { const [id, title, who, lang, own, about] = c.video[k]; out.push(link('video', 'https://www.youtube.com/watch?v=' + id, about || title, `${own ? 'סרטון רשמי' : 'סרטון של מייקר'} · ${who} · ${lang}`)); }
   return out;
 }
@@ -23,7 +23,7 @@ export function makeCare(d, view) {
   function open(p) {
     const [i, own] = c.parts[p.id], g = c.guides[i], n = count(p), kids = links(c, g.w, g.v);
     if (!own) kids.unshift(el('p', { className: 'nb', textContent: `אין מדריך נפרד לחלק הזה. אלה המדריכים של ${g.t}.` }));
-    if (!g.v.length) kids.push(el('p', { className: 'nb', textContent: 'לא נמצא סרטון מתאים לחלק הזה.' }));
+    if (!g.v.length && !g.w.some((k) => c.wiki[k][3])) kids.push(el('p', { className: 'nb', textContent: 'לא נמצא סרטון מתאים לחלק הזה.' }));
     card(p.he, `\u2067${asm[p.asm]}\u2069` + (n > 1 ? ` · ${n} יחידות` : ''), kids); view.mark([p.id]);
   }
 
