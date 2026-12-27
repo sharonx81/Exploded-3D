@@ -77,7 +77,10 @@ After a commit to `main`, GitHub Pages updates the site by itself.
 
 ### Versions
 
-`main` holds the current version. Every change to the app gets the next number, notes in both languages in the changelog below, and a branch of its own named `version-<number>`.
+- `main` holds the current version, and the site shows it.
+- **Sub-version** (1.1, 1.2, 1.3): goes up with every link that is given after changes.
+- **Main version** (2.0, 3.0): goes up only when the owner asks for it and then confirms the number.
+- Every version has notes in both languages in the changelog below. All the old versions stay, each on a branch of its own named `version-<number>`.
 
 ### Credits
 
@@ -131,7 +134,10 @@ This is an independent project. It is not connected to Bambu Lab, Prusa Research
 
 ### גרסאות
 
-ב־`main` נמצאת הגרסה הנוכחית. כל שינוי באפליקציה מקבל את המספר הבא, הערות בשתי השפות ביומן השינויים, וענף משלו בשם `version-<number>`.
+- ב־`main` נמצאת הגרסה הנוכחית, והיא זו שמוצגת באתר.
+- **תת־גרסה** (1.1, ‏1.2, ‏1.3): עולה עם כל קישור שנמסר אחרי שינויים.
+- **גרסה ראשית** (2.0, ‏3.0): עולה רק כשבעלי הפרויקט מבקשים, ואחרי שהם מאשרים את המספר.
+- לכל גרסה יש הערות בשתי השפות ביומן השינויים. כל הגרסאות הישנות נשמרות, כל אחת בענף משלה בשם `version-<number>`.
 
 ### קרדיטים
 
