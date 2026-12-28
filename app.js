@@ -63,7 +63,7 @@ async function route() {
   const h = at(); try { if (!history.state?.ebl) history.replaceState({ ebl: 1, prev: now }, ''); } catch { /* embedded page */ } now = h;
   const p = list.find((q) => q.id === h), was = body.dataset.screen; if (was === 'home') tops[co.id] = $('homes').scrollTop; delete $('open').dataset.go;
   const b = p ? BRANDS.find((q) => q.all.includes(p)) : BRANDS.find((q) => q.id === h) || (many ? null : BRANDS[0]); if (b && b !== co) { co = b; home(); }
-  if (p) { paint($('app'), p.theme); paint($('about'), p.theme); cfg.hidden = true; body.dataset.screen = 'printer'; body.dataset.mode = 'load'; mod ||= import('./viewer.js'); (await mod).open(p); return; }
+  if (p) { paint($('app'), p.theme); for (const s of ['about', 'plist', 'tasks']) paint($(s), p.theme); cfg.hidden = true; body.dataset.screen = 'printer'; body.dataset.mode = 'load'; mod ||= import('./viewer.js'); (await mod).open(p); return; }
   body.dataset.screen = b ? 'home' : 'open'; document.title = b ? b.name + ' · Exploded 3D' : title; if (b) $('homes').scrollTop = was === 'open' ? 0 : tops[b.id] || 0; else spark(); (await mod)?.close();
 }
 $('cos').addEventListener('click', (e) => { // the cut sweeps aside, then the company opens

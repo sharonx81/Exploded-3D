@@ -38,7 +38,7 @@ S('bed-cable-buckle-screw','בורג תפס כבל המיטה','Heatbed cable bu
 ctx({asm:'base',step:5,src:['base']});
 const px0=-30,px1=67,pz0=-46,pz1=101;
 const shell=box(px0,px1,16,46,pz0,pz1).subtract(box(px0+1.2,px1-1.2,14,44.8,pz0-1,pz1-1.2));
-P('psu-case','מארז ספק הכוח','Power supply case',{d:[0,-1,0],k:7,note:'בתמונת הוויקי נראה דגם MORNSUN LM150',src:['base','com']},[[shell,'zinc'],[box(px0,px1,16,17.4,pz0-14,pz0-.05).translate([0,28.6,0]),'zinc']]);
+P('psu-case','מארז ספק הכוח','Power supply case',{d:[0,-1,0],k:7,note:'בתמונת ה-wiki נראה דגם MORNSUN LM150',src:['base','com']},[[shell,'zinc'],[box(px0,px1,16,17.4,pz0-14,pz0-.05).translate([0,28.6,0]),'zinc']]);
 const g1=grid('y',px0+7,px1-7,14,pz0+6,pz1-6,22,2.3,10,20,6);
 P('psu-cover','מכסה מחורר של הספק','Power supply cover',{d:[0,-1,0],k:12,basis:'photo'},[box(px0+1.3,px1-1.3,14.8,15.95,pz0,pz1-1).subtract(g1),'mesh']);
 P('psu-board','לוח ספק הכוח','Power supply board',{d:[0,-1,0],k:8,basis:'est'},[box(px0+3,px1-3,41,42.6,pz0-13,pz1-3),'pcb']);

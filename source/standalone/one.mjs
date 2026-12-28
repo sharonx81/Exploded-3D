@@ -3,7 +3,7 @@ import fs from 'fs'; import path from 'path'; import zlib from 'zlib'; import { 
 const [,, SRC, OUT] = process.argv, rd = (f) => fs.readFileSync(path.join(SRC, f)), tx = (f) => rd(f).toString();
 const must = (s, a, b) => { if (!s.includes(a)) throw new Error('missing: ' + a.slice(0, 60)); return s.replaceAll(a, () => b); };
 fs.rmSync('src', { recursive: true, force: true }); fs.mkdirSync('src');
-for (const f of ['laser.js', 'meshopt.js']) fs.writeFileSync('src/' + f, rd(f));
+for (const f of ['laser.js', 'meshopt.js', 'care.js']) fs.writeFileSync('src/' + f, rd(f));
 const list = JSON.parse(tx('printers.json'));
 let app = tx('app.js');
 app = must(app, "await fetch('printers.json').then((r) => r.json())", JSON.stringify(list));

@@ -63,6 +63,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+## Marks
+
+They only show where a link leads, and this project is not affiliated with their owners.
+
+- **YouTube icon:** a trademark of Google LLC. File: https://commons.wikimedia.org/wiki/File:YouTube_full-color_icon_(2024).svg
+- **Bambu Lab mark:** a trademark of Bambu Lab. Redrawn from the logo at the top of https://wiki.bambulab.com
+
 ## Fonts
 
 - **Rubik:** Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik)

@@ -10,3 +10,4 @@ export const steps=['', 'שלד ציר Y', 'מנוע ורצועה של ציר Y'
 const TILT=new Set(['ams','feeder','spool']);
 export const dir=(it,v)=> TILT.has(it.p.asm)&&it.p.id!=='ams-stand' ? v.transformDirection(it.p.kind==='screw'?M:it.m) : v;
 export const layout=[['y',[0,0,0]],['base',[0,-1,0]],['z',[.35,0,-1]],['x',[0,1,0]],['head',[-.5,1,.25]],['ext',[0,.6,1]],['ams',[1,0,0]],['feeder',[.25,1,.1]],['spool',[.1,-.2,1]],['cable',[0,1,-.3]]];
+export * as care from './care.mjs'; // repair guides and maintenance
